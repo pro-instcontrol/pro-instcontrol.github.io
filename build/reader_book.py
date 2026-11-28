@@ -1153,6 +1153,7 @@ BOOKS = {
             18: "ch18-installations-in-explosive-atmospheres",
             19: "ch19-installation-of-pressurized-apparatus",
             20: "ch20-installation-of-intrinsically-safe-apparatus",
+            21: "ch21-documentation-inspection-test-and-maintenance",
         },
         "copyright_en": "Original work © 1998 Reed Educational and Professional Publishing Ltd.",
         "copyright_vi": "Bản gốc © 1998 Reed Educational and Professional Publishing Ltd.",
