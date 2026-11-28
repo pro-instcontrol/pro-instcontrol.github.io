@@ -8202,3 +8202,26 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   cache-busted check; live pages show 21 figs / 2 tables / 0 eq / 4 refs, TOC rows, `20 of 22`
   (EN) and `20/22` (VI) catalog badges, and 8 sitemap entries. McMillan is now **20/22** 🟠;
   next unit: Ch.21.
+
+## Session 2026-11-28 — McMillan Chapter 21 published (EN/VI, 18 source pages, 3 refs)
+- Source printed pp. 598–615 (PDF pp. 619–636, `PAGES_SRC = 18`, printed = PDF − 21), raw LF
+  48963–50320 in `work/mcmillan_raw.txt`; the old handoff anchor for `PAGE 619` at LF 25100 was
+  stale, and the verified start is LF 48963. 18 renders in `work/mcmillan_ch21_pages/p619.png`
+  … `p636.png`. No `MISSING PAGE` placeholders. Four verified surveys A–D cover all renders.
+  Verified splits: PDF 625 LF 49437, PDF 630 LF 49809, PDF 634 LF 50117, `References` LF 50281.
+- Coverage: documentation; initial, routine and visual inspection; inspection after repair and
+  classification changes; testing (voltage/current, insulation resistance, conductivity);
+  maintenance, equivalence conditions, eight repair methods, temporary repairs, modifications,
+  responsibility and 3 references. Zero figures, zero tables, zero body displayed equations.
+- Four prose modules `mcmillan_ch21a…d.py` were merged by `mcmillan_ch21.py`, which owns the
+  h2, references, glossary, source-quirk note and copyright. All eight prose bodies end with
+  `return "".join(b)`. The B→C and C→D boundaries join cleanly.
+- QA: both EN and VI pages PASS — 0 figures/tables/eq, 3 refs in printed order, 1 h2 / 4 h3 /
+  8 h4, Ch.20 nav link, 0 CJK / bare `&` / Spanish / VI-in-EN prose, 8 sitemap entries.
+  `check_links.py` pages 1,282, local references 37,154, broken 0; sitemap 1,280 URLs;
+  TOC 1 row per language; badge `21 of 22` (EN) / `21/22` (VI).
+- Pushed `abd9897f` ("Publish McMillan chapter 21: documentation, inspection, test and
+  maintenance (EN/VI, 18 source pages, 3 refs)"), 15 files / 2,281 insertions. Live EN/VI deep
+  URLs initially 404, then both HTTP 200 after Pages propagation; live pages, TOC rows,
+  21/22 catalog badges and 8 sitemap entries verified. McMillan is now **21/22** 🟠;
+  next unit: Ch.22.

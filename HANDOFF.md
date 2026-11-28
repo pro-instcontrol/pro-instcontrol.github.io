@@ -3,11 +3,11 @@
 **State now (2026-11-28):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the ongoing McMillan
-reader at **20/22**. **Live chapter HEAD `7f3cc487`**
-(McMillan Ch.20 “Installation of intrinsically safe apparatus/associated apparatus and
-intrinsically safe systems †”: 32 source pages / printed pp. 566–597, 21 vector figures, 2 tables,
-no body displayed equations, 4 refs).
-**Next unit: McMillan Ch.21** — see `TRANSLATION-STATUS.md`.
+reader at **21/22**. **Live chapter HEAD `abd9897f`**
+(McMillan Ch.21 “Documentation, inspection, test and maintenance of explosion protected
+apparatus, systems and installations”: 18 source pages / printed pp. 598–615, no figures,
+no tables, no body displayed equations, 3 refs).
+**Next unit: McMillan Ch.22** — see `TRANSLATION-STATUS.md`.
 Prior HEAD `07b9dfe6` was McMillan Ch.19 “Installation of pressurized apparatus and other uses of
 the pressurization technique” (28 source pages / printed pp. 538–565, 8 vector figures, 6 tables,
 3 displayed equations, 9 refs). Before that `adb7b30e` was McMillan Ch.18 “Installations in
@@ -84,7 +84,7 @@ that `cf190d85` was Baumann Ch.20 "Methods of Aerodynamic Valve Noise
 Reduction" (7 PDF pages / printed pp. 125–131, 5 vector figures, Equation 20-1 plus six
 unnumbered expressions, eight abatement bullets, two references). Live sitemap 1,278 URLs,
 catalog badges IIH 8/8, Emerson 15/15, IPC 8/8, PPIC 11/11, Baumann 32/32 and ExProtection
-6/6 all `full`, McMillan badge 🟠 20/22; McMillan, Baumann and ExProtection EN/VI deep URLs
+6/6 all `full`, McMillan badge 🟠 21/22; McMillan, Baumann and ExProtection EN/VI deep URLs
 **200** after Pages propagation, all TOCs list all units, `check_links.py` broken 0.
 Full tables in `report.md`.
 
@@ -95,8 +95,8 @@ were accidentally dropped by the Chapter 4 catalog rebuild. They are now emitted
 counts; live EN/VI catalogs show 21 translated cards, 21 in the translated pill, and all four
 links. Never hand-edit the generated `books/index.html` to add these cards again.
 
-**Next unit: McMillan Ch.21**. The older 15-book campaign is complete 🟢, and McMillan
-chapters 1–20 are live at 20/22;
+**Next unit: McMillan Ch.22**. The older 15-book campaign is complete 🟢, and McMillan
+chapters 1–21 are live at 21/22;
 continue one chapter at a time with the same brief → figures → prose → QA → push recipe. The
 McMillan 678-page source has eight literal “MISSING PAGE” pages (PDF 80–87 = printed 59–66):
 never invent the missing Figs 3.6–3.8 or Tables 3.5–3.10, and carry forward the source-gap note.
@@ -196,6 +196,33 @@ Knowledge*, 2nd ed., 511 pp).
   propagation. Live pages show 2 figs / 2 tables / 10 refs, TOC rows, 15/22 catalog badges in
   both languages and 8 sitemap entries; `check_links.py` broken 0, sitemap 1,268 URLs.
   **McMillan is 15/22 🟠. Next: Ch.16.**
+
+## 0.113 McMillan Ch.21 "Documentation, inspection, test and maintenance of explosion protected apparatus, systems and installations" published in `abd9897f`
+- Source: PDF pp. 619–636 = printed pp. 598–615, `PAGES_SRC = 18` (printed = PDF − 21), raw LF
+  48963–50320 in `work/mcmillan_raw.txt`, with 18 pypdfium2 renders in
+  `work/mcmillan_ch21_pages/`. No `MISSING PAGE` placeholders. The old handoff anchor
+  `=== PAGE 619 ===` LF 25100 was stale (Chapter 11 material); the verified start is LF 48963.
+  Four verified surveys A–D were assembled into `work/mcmillan_ch21_brief.md`, with
+  `work/mcmillan_ch21_writer_contract.md` and `work/mcmillan_ch21_module_map.md` fixing the
+  four-prose-module contracts. PDF 625 begins at LF 49437, PDF 630 at LF 49809, PDF 634 at
+  LF 50117 and the printed `References` heading at LF 50281.
+- Four prose modules `mcmillan_ch21a…d.py` were merged by `mcmillan_ch21.py`, which owns the
+  chapter h2, 3 references, glossary, source-quirk note and copyright. The B→C boundary at LF
+  49809 (not 49737) and the C→D mid-sentence split at LF 50117 join cleanly. Zero figures,
+  zero tables and zero displayed equations; the numbered inspection lists are prose, not tables.
+  All eight prose bodies end with `return "".join(b)`.
+- QA `work/qa_mcmillan_ch21.py`: both EN and VI pages PASS — 0 figures/tables/eq, 3 refs in
+  printed order, 1 h2 / 4 h3 / 8 h4, Ch.20 nav link, 0 CJK / bare `&` / Spanish / VI-in-EN
+  prose, 8 sitemap entries. Printed quirks kept with notes include `and stopper and cable
+  boxes`, `Bolts glands and stoppers`, `require close access be used`, `plus 0.05mm`,
+  `The pressure and flow of pressurizing gas is adequate`, `eqipotential bonding system`,
+  the `21.2.3` cross-reference for visual inspection, the visual-list numbering jump
+  1/10/11/12/13/15/16, `Earth Electrode`, `If this option chosen`, `principle among`,
+  `dimensional faculties`, `Metal Spraying`, `generates`, `is cases`, `2.5 cm approximately`,
+  `24 hours`, `IP rating`, and the BS 5345/4641/4758 superscripts.
+- Pushed `abd9897f`; live EN/VI deep URLs initially 404, then both HTTP 200 after Pages
+  propagation; live pages, TOC rows, 21/22 catalog badges and 8 sitemap entries verified.
+  `check_links.py` broken 0, sitemap 1,280 URLs. **McMillan is 21/22 🟠. Next: Ch.22.**
 
 ## 0.112 McMillan Ch.20 "Installation of intrinsically safe apparatus/associated apparatus and intrinsically safe systems †" published in `7f3cc487`
 - Source: printed pp. 566–597 = PDF pp. 587–618, `PAGES_SRC = 32` (printed = PDF − 21), raw LF
