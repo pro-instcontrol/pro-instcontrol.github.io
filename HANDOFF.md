@@ -1,13 +1,13 @@
-# HANDOFF — Campaign state 2026-11-28 (ALL REGISTERED BOOKS COMPLETE)
+# HANDOFF — Campaign state 2026-11-28 (ALL BOOKS COMPLETE)
 
 **State now (2026-11-28):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the ongoing McMillan
-reader at **21/22**. **Live chapter HEAD `abd9897f`**
-(McMillan Ch.21 “Documentation, inspection, test and maintenance of explosion protected
-apparatus, systems and installations”: 18 source pages / printed pp. 598–615, no figures,
-no tables, no body displayed equations, 3 refs).
-**Next unit: McMillan Ch.22** — see `TRANSLATION-STATUS.md`.
+reader now **complete at 22/22 🟢**. **Live chapter HEAD `b4fd3ffb`**
+(McMillan Ch.22 “Radio frequency radiation and static electricity”: 34 source pages /
+printed pp. 616–649 including the book Glossary and Index, 4 vector figures, 3 tables,
+no body displayed equations, 4 refs).
+**No further chapter is queued.** All registered books and the McMillan reader are complete.
 Prior HEAD `07b9dfe6` was McMillan Ch.19 “Installation of pressurized apparatus and other uses of
 the pressurization technique” (28 source pages / printed pp. 538–565, 8 vector figures, 6 tables,
 3 displayed equations, 9 refs). Before that `adb7b30e` was McMillan Ch.18 “Installations in
@@ -84,7 +84,7 @@ that `cf190d85` was Baumann Ch.20 "Methods of Aerodynamic Valve Noise
 Reduction" (7 PDF pages / printed pp. 125–131, 5 vector figures, Equation 20-1 plus six
 unnumbered expressions, eight abatement bullets, two references). Live sitemap 1,278 URLs,
 catalog badges IIH 8/8, Emerson 15/15, IPC 8/8, PPIC 11/11, Baumann 32/32 and ExProtection
-6/6 all `full`, McMillan badge 🟠 21/22; McMillan, Baumann and ExProtection EN/VI deep URLs
+6/6 all `full`, McMillan badge 🟢 22/22 `full`; McMillan, Baumann and ExProtection EN/VI deep URLs
 **200** after Pages propagation, all TOCs list all units, `check_links.py` broken 0.
 Full tables in `report.md`.
 
@@ -95,8 +95,8 @@ were accidentally dropped by the Chapter 4 catalog rebuild. They are now emitted
 counts; live EN/VI catalogs show 21 translated cards, 21 in the translated pill, and all four
 links. Never hand-edit the generated `books/index.html` to add these cards again.
 
-**Next unit: McMillan Ch.22**. The older 15-book campaign is complete 🟢, and McMillan
-chapters 1–21 are live at 21/22;
+**All queued units are complete**. The older 15-book campaign is complete 🟢, and McMillan
+chapters 1–22 are live and complete at 22/22 🟢. If the user registers another book,
 continue one chapter at a time with the same brief → figures → prose → QA → push recipe. The
 McMillan 678-page source has eight literal “MISSING PAGE” pages (PDF 80–87 = printed 59–66):
 never invent the missing Figs 3.6–3.8 or Tables 3.5–3.10, and carry forward the source-gap note.
@@ -196,6 +196,32 @@ Knowledge*, 2nd ed., 511 pp).
   propagation. Live pages show 2 figs / 2 tables / 10 refs, TOC rows, 15/22 catalog badges in
   both languages and 8 sitemap entries; `check_links.py` broken 0, sitemap 1,268 URLs.
   **McMillan is 15/22 🟠. Next: Ch.16.**
+
+## 0.114 McMillan Ch.22 "Radio frequency radiation and static electricity" published in `b4fd3ffb` — McMillan COMPLETE 22/22
+- Source: PDF pp. 637–670 = printed pp. 616–649, `PAGES_SRC = 34` (printed = PDF − 21), raw LF
+  25797–27847 in `work/mcmillan_raw.txt`, with 34 pypdfium2 renders in
+  `work/mcmillan_ch22_pages/`. This final unit includes the chapter (printed 616–627), the
+  book's complete Glossary (628–635, 125 terms) and Index (637–649, 55 main-entry groups).
+  PDF 657 and 671–677 are blank; PDF 678 is the publisher back cover and is excluded. No
+  `MISSING PAGE` placeholders. The two-column index text layer is scrambled; entry order and
+  page numbers were taken from the page renders.
+- Brief `work/mcmillan_ch22_brief.md`, writer contract and module map fixed the ten-module
+  contract. Four prose modules `mcmillan_ch22a…d.py`, `mcmillanfig22.py` + `mcmillanfig22_common.py`
+  (4 vector redraws), `mcmillan_tbl22.py` (Tables 22.1–22.3), two glossary modules
+  `mcmillan_gloss_a/b.py` and three index modules `mcmillan_idx_a/b/c.py` were merged by
+  `mcmillan_ch22.py`, which owns the h2, Glossary/Index h3s, 4 references, key terms,
+  source-quirk note and copyright. Integration fixed the figure/table import names in the
+  prose modules (`FIGS as F`, `import mcmillan_tbl22 as T`).
+- QA `work/qa_mcmillan_ch22.py`: both EN and VI pages PASS — 4/4 XML-valid SVGs with localized
+  captions, no off-canvas text, 3 tables, 0 eq, 4 refs in printed order, 1 h2 / 8 h3 / 8 h4,
+  Ch.21 nav link, 0 CJK / bare `&` / Spanish / VI-in-EN prose, 8 sitemap entries. Printed
+  quirks kept with notes include `to a some degree`, `the one which was there is in the right`,
+  `Lightening` in reference 3, `Zone Y`/`Zone Z`, `288.289`, `2a and, 2b`,
+  `starting current ration`, restored two-column index order, µs/µJ OCR fixes and the
+  BS 5958/6651/6656 superscripts.
+- Pushed `b4fd3ffb`; live EN/VI deep URLs, TOC rows, 22/22 full catalog badges and 8 sitemap
+  entries verified. `check_links.py` broken 0, sitemap 1,282 URLs. **McMillan is COMPLETE
+  22/22 🟢. No further chapter is queued.**
 
 ## 0.113 McMillan Ch.21 "Documentation, inspection, test and maintenance of explosion protected apparatus, systems and installations" published in `abd9897f`
 - Source: PDF pp. 619–636 = printed pp. 598–615, `PAGES_SRC = 18` (printed = PDF − 21), raw LF

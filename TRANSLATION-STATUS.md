@@ -8224,4 +8224,32 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   maintenance (EN/VI, 18 source pages, 3 refs)"), 15 files / 2,281 insertions. Live EN/VI deep
   URLs initially 404, then both HTTP 200 after Pages propagation; live pages, TOC rows,
   21/22 catalog badges and 8 sitemap entries verified. McMillan is now **21/22** 🟠;
-  next unit: Ch.22.
+  next unit was Ch.22.
+
+## Session 2026-11-28 — McMillan Chapter 22 published; McMillan COMPLETE 22/22
+- Source printed pp. 616–649 (PDF pp. 637–670, `PAGES_SRC = 34`, printed = PDF − 21), raw LF
+  25797–27847 in `work/mcmillan_raw.txt`, with 34 renders in `work/mcmillan_ch22_pages/`.
+  This final unit includes Chapter 22 (printed 616–627), the complete Glossary (628–635,
+  125 terms) and Index (637–649, 55 main-entry groups). PDF 657 and 671–677 are blank;
+  PDF 678 is the publisher back cover and excluded. No `MISSING PAGE` placeholders.
+  The two-column index text layer is scrambled; order and page numbers were read from renders.
+- Coverage: RF/static hazards; basic situation; static charge and lightning; six RF safety
+  criteria; prevention of sparking, reduction of aerial efficiency, de-tuning; four vector
+  figures (22.1–22.4), three tables (22.1–22.3), four references; plus the full book Glossary
+  and Index. No body displayed equations.
+- Brief, writer contract and module map fixed ten modules: four prose (`mcmillan_ch22a…d.py`),
+  `mcmillanfig22.py` + shared `mcmillanfig22_common.py`, `mcmillan_tbl22.py`, two glossary
+  modules (`mcmillan_gloss_a/b.py`, 57 + 68 terms) and three index modules
+  (`mcmillan_idx_a/b/c.py`). Merged by `mcmillan_ch22.py`, which owns the h2, Glossary/Index
+  h3s, references, key terms, source-quirk note and copyright. Integration fixed figure/table
+  import names (`FIGS as F`, `import mcmillan_tbl22 as T`).
+- QA: both EN and VI pages PASS — 4/4 XML-valid SVGs with localized captions and no off-canvas
+  text, 3 tables, 0 eq, 4 refs in printed order, 1 h2 / 8 h3 / 8 h4, Ch.21 nav link,
+  0 CJK / bare `&` / Spanish / VI-in-EN prose, 8 sitemap entries. `check_links.py` pages 1,284,
+  local references 37,204, broken 0; sitemap 1,282 URLs; TOC 1 row per language;
+  badge `22 of 22` (EN) / `22/22` (VI) with `data-level="full"`.
+- Pushed `b4fd3ffb` ("Publish McMillan chapter 22: radio frequency radiation and static
+  electricity (EN/VI, 4 figures, 3 tables, glossary and index)"), 23 files / 3,507 insertions.
+  Live EN/VI deep URLs, TOC rows, 22/22 full catalog badges and 8 sitemap entries verified.
+  **McMillan is COMPLETE at 22/22 🟢. No further chapter is queued; new books require user
+  registration/confirmation.**
