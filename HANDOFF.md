@@ -3,14 +3,16 @@
 **State now (2026-11-28):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the ongoing McMillan
-reader at **19/22**. **Live chapter HEAD `07b9dfe6`**
-(McMillan Ch.19 “Installation of pressurized apparatus and other uses of the pressurization
-technique”: 28 source pages / printed pp. 538–565, 8 vector figures, 6 tables, 3 displayed
-equations, 9 refs).
-**Next unit: McMillan Ch.20** — see `TRANSLATION-STATUS.md`.
-Prior HEAD `adb7b30e` was McMillan Ch.18 “Installations in explosive atmospheres of gas, vapour,
-mist and dust” (35 source pages / printed pp. 503–537, 17 vector figures, 4 tables, 14 refs, no
-numbered or displayed equations). Before that `b08f2d7a` was McMillan Ch.17 “Selection of power supply, apparatus and interconnecting
+reader at **20/22**. **Live chapter HEAD `7f3cc487`**
+(McMillan Ch.20 “Installation of intrinsically safe apparatus/associated apparatus and
+intrinsically safe systems †”: 32 source pages / printed pp. 566–597, 21 vector figures, 2 tables,
+no body displayed equations, 4 refs).
+**Next unit: McMillan Ch.21** — see `TRANSLATION-STATUS.md`.
+Prior HEAD `07b9dfe6` was McMillan Ch.19 “Installation of pressurized apparatus and other uses of
+the pressurization technique” (28 source pages / printed pp. 538–565, 8 vector figures, 6 tables,
+3 displayed equations, 9 refs). Before that `adb7b30e` was McMillan Ch.18 “Installations in
+explosive atmospheres of gas, vapour, mist and dust” (35 source pages / printed pp. 503–537,
+17 vector figures, 4 tables, 14 refs, no numbered or displayed equations). Before that `b08f2d7a` was McMillan Ch.17 “Selection of power supply, apparatus and interconnecting
 cabling system for both gas/vapour/mist risks and dust risks” (21 source pages / printed pp.
 482–502, 3 vector figures, no tables, 4 unnumbered display blocks, 10 refs).
 Prior HEAD `07dd6606` was McMillan Ch.15 “Protection concepts for apparatus for dust risks”
@@ -80,9 +82,9 @@ vector figures, equations (6.1)–(6.4), 13 worked examples, 14-question exercis
 printed pp. 107–124, 3 vector figures, 17 references, no tables or numbered equations — and before
 that `cf190d85` was Baumann Ch.20 "Methods of Aerodynamic Valve Noise
 Reduction" (7 PDF pages / printed pp. 125–131, 5 vector figures, Equation 20-1 plus six
-unnumbered expressions, eight abatement bullets, two references). Live sitemap 1,276 URLs,
+unnumbered expressions, eight abatement bullets, two references). Live sitemap 1,278 URLs,
 catalog badges IIH 8/8, Emerson 15/15, IPC 8/8, PPIC 11/11, Baumann 32/32 and ExProtection
-6/6 all `full`, McMillan badge 🟠 19/22; McMillan, Baumann and ExProtection EN/VI deep URLs
+6/6 all `full`, McMillan badge 🟠 20/22; McMillan, Baumann and ExProtection EN/VI deep URLs
 **200** after Pages propagation, all TOCs list all units, `check_links.py` broken 0.
 Full tables in `report.md`.
 
@@ -93,8 +95,8 @@ were accidentally dropped by the Chapter 4 catalog rebuild. They are now emitted
 counts; live EN/VI catalogs show 21 translated cards, 21 in the translated pill, and all four
 links. Never hand-edit the generated `books/index.html` to add these cards again.
 
-**Next unit: McMillan Ch.16**. The older 15-book campaign is complete 🟢, and McMillan
-chapters 1–15 are live at 15/22;
+**Next unit: McMillan Ch.21**. The older 15-book campaign is complete 🟢, and McMillan
+chapters 1–20 are live at 20/22;
 continue one chapter at a time with the same brief → figures → prose → QA → push recipe. The
 McMillan 678-page source has eight literal “MISSING PAGE” pages (PDF 80–87 = printed 59–66):
 never invent the missing Figs 3.6–3.8 or Tables 3.5–3.10, and carry forward the source-gap note.
@@ -194,6 +196,33 @@ Knowledge*, 2nd ed., 511 pp).
   propagation. Live pages show 2 figs / 2 tables / 10 refs, TOC rows, 15/22 catalog badges in
   both languages and 8 sitemap entries; `check_links.py` broken 0, sitemap 1,268 URLs.
   **McMillan is 15/22 🟠. Next: Ch.16.**
+
+## 0.112 McMillan Ch.20 "Installation of intrinsically safe apparatus/associated apparatus and intrinsically safe systems †" published in `7f3cc487`
+- Source: printed pp. 566–597 = PDF pp. 587–618, `PAGES_SRC = 32` (printed = PDF − 21), raw LF
+  lines 23853–25099 in `work/mcmillan_raw.txt`; `=== PAGE 619 ===` at LF 25100 begins Chapter 21
+  and is out of scope. 32 pypdfium2 renders in `work/mcmillan_ch20_pages/`. No `MISSING PAGE`
+  placeholders. Four verified surveys A–D cover all pages; split anchors `PAGE 595` LF 24189,
+  `PAGE 603` LF 24507 and `PAGE 611` LF 24814 were checked against the page markers. Brief,
+  writer contract and module map are `work/mcmillan_ch20_{brief,writer_contract,module_map}.md`.
+- Coverage: Standards and Codes, basic installation, cables/conduits/conductors, conductor
+  terminations, earthing and bonding, Zone 0/20 circuits, special circuits, and 4 references.
+  Twenty-one vector figures (20.1–20.21), two tables (20.1–20.2), no body displayed equations;
+  the `(V + v)/R` expression and Fig. 20.12 current symbols belong to figure caption/artwork only.
+- Four prose modules `mcmillan_ch20a…d.py`, four figure suppliers `mcmillanfig20_a…d.py` merged by
+  `mcmillanfig20.py`, and one table module `mcmillan_tbl20_1_2.py` were merged by
+  `mcmillan_ch20.py`, which owns the 4 references, glossary, source-quirk note and copyright.
+  Image readings override OCR: title dagger, `20.3.1` (not `20.3.7`), `must, be insulated`,
+  `rather, than`, `Type 9 multicore cables`, `374V` against `375V`, `Two Independent crimping
+  points`, `1Ω`, the `500 N insulation test` label, `collection box` versus `collection bar`,
+  `restraining harness or trunk`, `The effect of these two options are shown`,
+  `it is recommended, that`, `must be also be treated`, and `(1993)Electrical`.
+- QA `work/qa_mcmillan_ch20.py` and `work/qa_mcmillan_ch20_figs.py`: both EN and VI pages PASS —
+  21 XML-valid SVGs, 21/21 localized captions, 2 tables, 0 body eq blocks, 4 refs in printed
+  order, 1 h2 / 9 h3 / 17 h4, 0 CJK / bare `&` / Spanish / VI-in-EN prose, 0 off-canvas or
+  overlapping labels. `check_links.py` broken 0, sitemap 1,278 URLs.
+- Pushed `7f3cc487`; live EN/VI deep URLs returned HTTP 200 on the first cache-busted check.
+  Live pages show 21 figs / 2 tables / 0 eq / 4 refs, TOC rows, `20 of 22` (EN) and `20/22` (VI)
+  catalog badges, and 8 sitemap entries. **McMillan is 20/22 🟠. Next: Ch.21.**
 
 ## 0.111 McMillan Ch.19 "Installation of pressurized apparatus and other uses of the pressurization technique" published in `07b9dfe6`
 - Source: printed pp. 538–565 = PDF pp. 559–586, `PAGES_SRC = 28` (printed = PDF − 21), raw LF

@@ -8177,3 +8177,28 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   initially 404, then both HTTP 200 after Pages propagation; live pages show 8 figs / 6 tables /
   3 eq / 9 refs, TOC rows, 19/22 catalog badges and 8 sitemap entries. McMillan is now **19/22**
   🟠; next unit: Ch.20.
+
+## Session 2026-11-28 — McMillan Chapter 20 published (EN/VI, 21 vector figures, 2 tables, 4 refs)
+- Source printed pp. 566–597 (PDF pp. 587–618, `PAGES_SRC = 32`, printed = PDF − 21), raw LF
+  lines 23853–25099 in `work/mcmillan_raw.txt`; `=== PAGE 619 ===` at LF 25100 starts Chapter 21.
+  32 renders in `work/mcmillan_ch20_pages/p587.png` … `p618.png`. No `MISSING PAGE` placeholders.
+  Four verified surveys A–D cover all renders. Checked anchors: `PAGE 595` LF 24189, `PAGE 603`
+  LF 24507, `PAGE 611` LF 24814.
+- Coverage: Standards and Codes, basic installation, cables/conduits/conductors, conductor
+  terminations, earthing and bonding, Zone 0/20 circuits, special circuits, and 4 references.
+  Twenty-one vector figures (20.1–20.21) and two tables (20.1–20.2); no body displayed equations
+  (`(V + v)/R` and Fig. 20.12 current symbols are figure caption/artwork only).
+- Four prose modules `mcmillan_ch20a…d.py`, four figure suppliers `mcmillanfig20_a…d.py` merged by
+  `mcmillanfig20.py`, and one table module `mcmillan_tbl20_1_2.py` were merged by
+  `mcmillan_ch20.py`, which owns the references, glossary, source-quirk note and copyright.
+  All eight prose bodies end with `return "".join(b)`.
+- QA: both EN and VI pages PASS — fig ids 1–21, 21 XML-valid SVGs, 21/21 localized captions,
+  2 tables, 0 body eq blocks, 4 refs in printed order, 1 h2 / 9 h3 / 17 h4, 0 CJK / bare `&` /
+  Spanish / VI-in-EN prose, 0 off-canvas or overlapping labels. `check_links.py` pages 1,280,
+  local references 37,104, broken 0; sitemap 1,278 URLs with 8 Ch.20 entries; TOC 1 row per
+  language; badge `20 of 22` (EN) / `20/22` (VI).
+- Pushed `7f3cc487` ("Publish McMillan chapter 20: intrinsically safe apparatus and systems
+  (EN/VI, 21 vector figures, 2 tables)"). Live EN/VI deep URLs returned HTTP 200 on the first
+  cache-busted check; live pages show 21 figs / 2 tables / 0 eq / 4 refs, TOC rows, `20 of 22`
+  (EN) and `20/22` (VI) catalog badges, and 8 sitemap entries. McMillan is now **20/22** 🟠;
+  next unit: Ch.21.
