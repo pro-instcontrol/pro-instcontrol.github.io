@@ -5,10 +5,10 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the new ongoing McMillan reader at 17/22 (rows below;
+**Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the new ongoing McMillan reader at 18/22 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
-6/6). **Live chapter HEAD `b08f2d7a`** (McMillan Ch.17 "Selection of power supply, apparatus and interconnecting cabling system for both gas/vapour/mist risks and dust risks": 21 source pages / printed pp. 482–502, 3 vector figures, no tables, 4 unnumbered display blocks, 10 references). Prior chapter HEAD `3d1e77dd` was McMillan Ch.16 "Other methods of protection and future apparatus requirements" (8 source pages / printed pp. 474–481, 2 vector figures, no tables, 4 references, no displayed equations); prior chapter HEAD `07dd6606` was McMillan Ch.15 "Protection concepts for apparatus for dust risks" (18 source pages / printed pp. 456–473, 2 vector figures, 2 tables, 10 references, no displayed equations); prior chapter HEAD `11044175` was McMillan Ch.14 "Apparatus using protection concept 'N' ('n')" (29 source pages / printed pp. 427–455, 5 vector figures, 7 tables, 28 references, no displayed equations); before that `759e8f73` was McMillan Ch.13 "Apparatus and systems using protection concept intrinsic safety 'i'" (96 source pages / printed pp. 331–426, 45 vector figures, 12 tables, 17 references, 16 displayed formula/value blocks); before that `1bfe7067` was McMillan Ch.12 "Apparatus with protection concept increased safety 'e'" (35 source pages / printed pp. 296–330, 16 vector figures, 7 tables, 16 references, 2 unnumbered equation blocks); before that `3ddba55b` was McMillan Ch.11 "Apparatus using protection concept pressurization 'p'" (22 source pages, 8 vector figures, 2 tables, 10 references, no equations); before that `3edc08f0` was McMillan Ch.10 "Apparatus using protection concept flameproof enclosure 'd'" (49 source pages / printed pp. 226–274, 29 vector figures, 15 tables, 17 references, no equations); before that `10ecd23e` was McMillan Ch.9 "Apparatus using protection concepts encapsulation 'm', oil immersion 'o' and powder filling 'q'" (17 source pages / printed pp. 209–225, 2 vector figures, 3 tables, 30 references); before that `70ec088b`
+6/6). **Live chapter HEAD `adb7b30e`** (McMillan Ch.18 "Installations in explosive atmospheres of gas, vapour, mist and dust": 35 source pages / printed pp. 503–537, 17 vector figures, 4 tables, 14 references, no numbered or displayed equations). Prior chapter HEAD `b08f2d7a` was McMillan Ch.17 "Selection of power supply, apparatus and interconnecting cabling system for both gas/vapour/mist risks and dust risks" (21 source pages / printed pp. 482–502, 3 vector figures, no tables, 4 unnumbered display blocks, 10 references); prior chapter HEAD `3d1e77dd` was McMillan Ch.16 "Other methods of protection and future apparatus requirements" (8 source pages / printed pp. 474–481, 2 vector figures, no tables, 4 references, no displayed equations); prior chapter HEAD `07dd6606` was McMillan Ch.15 "Protection concepts for apparatus for dust risks" (18 source pages / printed pp. 456–473, 2 vector figures, 2 tables, 10 references, no displayed equations); prior chapter HEAD `11044175` was McMillan Ch.14 "Apparatus using protection concept 'N' ('n')" (29 source pages / printed pp. 427–455, 5 vector figures, 7 tables, 28 references, no displayed equations); before that `759e8f73` was McMillan Ch.13 "Apparatus and systems using protection concept intrinsic safety 'i'" (96 source pages / printed pp. 331–426, 45 vector figures, 12 tables, 17 references, 16 displayed formula/value blocks); before that `1bfe7067` was McMillan Ch.12 "Apparatus with protection concept increased safety 'e'" (35 source pages / printed pp. 296–330, 16 vector figures, 7 tables, 16 references, 2 unnumbered equation blocks); before that `3ddba55b` was McMillan Ch.11 "Apparatus using protection concept pressurization 'p'" (22 source pages, 8 vector figures, 2 tables, 10 references, no equations); before that `3edc08f0` was McMillan Ch.10 "Apparatus using protection concept flameproof enclosure 'd'" (49 source pages / printed pp. 226–274, 29 vector figures, 15 tables, 17 references, no equations); before that `10ecd23e` was McMillan Ch.9 "Apparatus using protection concepts encapsulation 'm', oil immersion 'o' and powder filling 'q'" (17 source pages / printed pp. 209–225, 2 vector figures, 3 tables, 30 references); before that `70ec088b`
 (McMillan Ch.8 "General requirements for explosion protected apparatus (gas, vapour and mist
 risks)": 31 source pages / printed pp. 178–208, 9 vector figures, 6 tables, 19 references, no
 equations). Prior chapter HEAD `11e932ca` (McMillan Ch.7 "Design
@@ -332,6 +332,9 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
 - Ch.17 EN/VI deep URLs → initially 404, then **HTTP 200** after Pages propagation; live TOC lists
   Ch.17, catalog badge shows "Translating · 17 of 22 chapters" (VI: "Đang dịch · 17/22 chương"),
   live sitemap includes all 8 Ch.17 URL entries.
+- Ch.18 EN/VI deep URLs → initially 404, then **HTTP 200** after Pages propagation; live TOC lists
+  Ch.18, catalog badge shows "Translating · 18 of 22 chapters" (VI: "Đang dịch · 18/22 chương"),
+  live sitemap includes all 8 Ch.18 URL entries.
 - Local build at `905dd942`: sitemap **1,066 URLs** (1,051 with language siblings);
   `check_links.py` **broken 0**; 1,068 pages / 31,814 local references.
 - IIH Ch.4 EN/VI deep URLs → **HTTP 200** after Pages propagation; live TOC lists Ch.4
@@ -1692,6 +1695,31 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   duplicated `(CSP)`, missing full stop after `60 V peak ac or dc`, and scrambled two-column
   reference order. Pushed `b08f2d7a`; live EN/VI deep URLs initially 404, then both HTTP 200 after
   Pages propagation; live pages, TOC rows, 17/22 catalog badges and 8 sitemap entries verified.
-  `check_links.py` broken 0, sitemap 1,272 URLs. Next unit: McMillan Chapter 18.
+  `check_links.py` broken 0, sitemap 1,272 URLs. Next unit at that point: McMillan Chapter 18.
+- Chapter 18 covers printed pp. 503–537 (PDF pp. 524–558, `PAGES_SRC = 35`): "Installations in
+  explosive atmospheres of gas, vapour, mist and dust" — Codes of Practice versus Standards,
+  legislation and enforcement, pre-installation/general/post-installation checks, earthing and
+  bonding, fault-current return and potential gradient, conduit and cable installation, additional
+  requirements and relaxations for flameproof ‘d’, increased safety ‘e’, Type ‘N’ and other
+  concepts, heating tapes, and 14 references. Seventeen vector figures (18.1–18.17), four tables
+  (18.1 termination glands, 18.2 flamepath separation, 18.3 thread engagement, 18.4 winding
+  insulation temperatures), no numbered or displayed equations. No `MISSING PAGE` placeholders.
+- Brief `work/mcmillan_ch18_brief.md` from five verified surveys A–E of all 35 renders, writer
+  contract `work/mcmillan_ch18_writer_contract.md`, fixed module map
+  `work/mcmillan_ch18_module_map.md`, five prose modules `mcmillan_ch18a…e.py`, three figure
+  suppliers `mcmillanfig18_a/b/c.py` merged by `mcmillanfig18.py`, and three table modules
+  `mcmillan_tbl18_*.py`, all merged by `mcmillan_ch18.py`. Verified anchors: `PAGE 530` LF 21681,
+  `PAGE 537` LF 21909, `PAGE 544` LF 22119, `PAGE 545` LF 22164, `PAGE 551` LF 22415, Chapter 19
+  start LF 22743. QA scripts `work/qa_mcmillan_ch18.py` and `work/qa_mcmillan_ch18_figs.py`: both
+  EN and VI pages PASS — 17/17 XML-valid SVGs with localized captions, 4 tables, 0 eq blocks, 14
+  refs in printed order, 1 h2 / 13 h3 / 25 h4, 0 CJK / bare `&` / Spanish / VI-in-EN prose, 0
+  off-canvas or overlapping labels. Printed quirks retained with notes include `4.5 cms`,
+  `a the enclosure`, `Non-amoured`, `equalisation`, the `60079–14` en dash, `BS 31,⁵`,
+  `IEC 614⁷`, `BS 229⁸/⁹`, `siezes`, `design maximum design gap`,
+  `Increased safety mill gland`, `Type 'N apparatus`, the Table 18.3 four-Notes/three-Notes
+  mismatch, `eg.,` and the unclosed parenthesis in Table 18.4 Note 2, and scrambled two-column
+  reference order. Pushed `adb7b30e`; live EN/VI deep URLs initially 404, then both HTTP 200 after
+  Pages propagation; live pages, TOC rows, 18/22 catalog badges and 8 sitemap entries verified.
+  `check_links.py` broken 0, sitemap 1,274 URLs. Next unit: McMillan Chapter 19.
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

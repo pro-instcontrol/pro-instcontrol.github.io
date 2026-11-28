@@ -8128,4 +8128,27 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 - Pushed `b08f2d7a` ("Publish McMillan chapter 17: power supply, apparatus and cabling (EN/VI,
   3 vector figures)"), 15 files / 3,009 insertions. Live EN/VI deep URLs initially 404, then both
   HTTP 200 after Pages propagation; live pages show 3 figs / 0 tables / 4 eq / 10 refs, TOC rows,
-  17/22 catalog badges and 8 sitemap entries. McMillan is now **17/22** 🟠; next unit: Ch.18.
+  17/22 catalog badges and 8 sitemap entries. McMillan was **17/22** 🟠 at that point; next unit was Ch.18.
+
+## Session 2026-11-28 — McMillan Chapter 18 published (EN/VI, 17 vector figures, 4 tables, 14 refs)
+- Source printed pp. 503–537 (PDF pp. 524–558, `PAGES_SRC = 35`, printed = PDF − 21), raw LF
+  lines 21453–22742 in `work/mcmillan_raw.txt`; `=== PAGE 559 ===` at LF 22743 starts Chapter 19.
+  35 renders in `work/mcmillan_ch18_pages/p524.png` … `p558.png`. No `MISSING PAGE` placeholders.
+  Five verified surveys A–E cover all pages. Verified anchors: `PAGE 530` LF 21681, `PAGE 537`
+  LF 21909, `PAGE 544` LF 22119, `PAGE 545` LF 22164, `PAGE 551` LF 22415.
+- Coverage: Codes of Practice versus Standards, legislation and enforcement, installation checks,
+  earthing/bonding, fault current and potential gradient, conduit/cable installation, flameproof
+  ‘d’, increased safety ‘e’, Type ‘N’, other concepts, heating tapes and 14 references. Seventeen
+  vector figures (18.1–18.17), four tables (18.1–18.4), no numbered or displayed equations.
+- Five prose modules `mcmillan_ch18a…e.py`, three figure suppliers and three table modules were
+  merged by `mcmillan_ch18.py`, which owns the references, glossary, source-quirk note and
+  copyright. All ten prose bodies end with `return "".join(b)`.
+- QA: both EN and VI pages PASS — fig ids 1–17, 17 XML-valid SVGs, 17/17 localized captions,
+  4 tables, 0 eq, 14 refs in printed order, 1 h2 / 13 h3 / 25 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN prose, 0 off-canvas or overlapping labels. `check_links.py` pages 1,276, local
+  references 37,004, broken 0; sitemap 1,274 URLs with 8 Ch.18 entries; TOC 1 row per language;
+  badge 18/22.
+- Pushed `adb7b30e` ("Publish McMillan chapter 18: installations in explosive atmospheres (EN/VI,
+  17 vector figures, 4 tables)"), 24 files / 5,362 insertions. Live EN/VI deep URLs initially 404,
+  then both HTTP 200 after Pages propagation; live pages show 17 figs / 4 tables / 0 eq / 14 refs,
+  TOC rows, 18/22 catalog badges and 8 sitemap entries. McMillan is now **18/22** 🟠; next unit: Ch.19.

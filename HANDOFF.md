@@ -3,13 +3,14 @@
 **State now (2026-11-28):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the ongoing McMillan
-reader at **17/22**. **Live chapter HEAD `b08f2d7a`**
-(McMillan Ch.17 “Selection of power supply, apparatus and interconnecting cabling system for both
-gas/vapour/mist risks and dust risks”: 21 source pages / printed pp. 482–502, 3 vector figures,
-no tables, 4 unnumbered display blocks, 10 refs).
-**Next unit: McMillan Ch.18** — see `TRANSLATION-STATUS.md`.
-Prior HEAD `3d1e77dd` was McMillan Ch.16 “Other methods of protection and future apparatus
-requirements” (8 source pages / printed pp. 474–481, 2 vector figures, no tables, 4 refs).
+reader at **18/22**. **Live chapter HEAD `adb7b30e`**
+(McMillan Ch.18 “Installations in explosive atmospheres of gas, vapour, mist and dust”: 35 source
+pages / printed pp. 503–537, 17 vector figures, 4 tables, 14 refs, no numbered or displayed
+equations).
+**Next unit: McMillan Ch.19** — see `TRANSLATION-STATUS.md`.
+Prior HEAD `b08f2d7a` was McMillan Ch.17 “Selection of power supply, apparatus and interconnecting
+cabling system for both gas/vapour/mist risks and dust risks” (21 source pages / printed pp.
+482–502, 3 vector figures, no tables, 4 unnumbered display blocks, 10 refs).
 Prior HEAD `07dd6606` was McMillan Ch.15 “Protection concepts for apparatus for dust risks”
 (18 source pages / printed pp. 456–473, 2 vector figures, 2 tables, 10 refs, no displayed equations);
 prior HEAD `11044175` was McMillan Ch.14 “Apparatus using protection concept 'N' ('n')”
@@ -192,6 +193,33 @@ Knowledge*, 2nd ed., 511 pp).
   both languages and 8 sitemap entries; `check_links.py` broken 0, sitemap 1,268 URLs.
   **McMillan is 15/22 🟠. Next: Ch.16.**
 
+## 0.110 McMillan Ch.18 "Installations in explosive atmospheres of gas, vapour, mist and dust" published in `adb7b30e`
+- Source: printed pp. 503–537 = PDF pp. 524–558, `PAGES_SRC = 35` (printed = PDF − 21), raw
+  LF lines 21453–22742 in `work/mcmillan_raw.txt`; `=== PAGE 559 ===` at LF 22743 begins Chapter 19
+  and is out of scope. 35 pypdfium2 renders in `work/mcmillan_ch18_pages/`. No `MISSING PAGE`
+  placeholders. Five verified surveys A–E cover all pages. Verified anchors: `PAGE 530` LF 21681,
+  `PAGE 537` LF 21909, `PAGE 544` LF 22119, `PAGE 545` LF 22164, `PAGE 551` LF 22415. Brief,
+  writer contract and module map are `work/mcmillan_ch18_{brief,writer_contract,module_map}.md`.
+- Coverage: Codes of Practice versus Standards, legislation, installation checks, earthing and
+  bonding, fault return/potential gradient, conduit and cable installation, flameproof ‘d’,
+  increased safety ‘e’, Type ‘N’, other protection concepts, heating tapes and 14 references.
+  Seventeen vector figures (18.1–18.17), four tables (18.1–18.4), no numbered or displayed
+  equations. Fig. artwork labels such as `V = Fault voltage` are not body equations.
+- Five prose modules `mcmillan_ch18a…e.py`, three figure suppliers `mcmillanfig18_a/b/c.py`
+  merged by `mcmillanfig18.py`, and three table modules `mcmillan_tbl18_*.py` were merged by
+  `mcmillan_ch18.py`, which owns the 14 references, glossary, source-quirk note and copyright.
+  Image readings override OCR: `4.5 cms`, `a the enclosure`, `Non-amoured`, `equalisation`,
+  `60079–14` en dash, `BS 31,⁵`, `IEC 614⁷`, `BS 229⁸/⁹`, `siezes`, `design maximum design gap`,
+  `Increased safety mill gland`, `Type 'N apparatus`, Table 18.3's four-Notes/three-Notes mismatch,
+  `eg.,` and the unclosed parenthesis in Table 18.4 Note 2.
+- QA `work/qa_mcmillan_ch18.py` and `work/qa_mcmillan_ch18_figs.py`: both EN and VI pages PASS —
+  17 XML-valid SVGs, 17/17 localized captions, 4 tables, 0 eq, 14 refs in printed order,
+  1 h2 / 13 h3 / 25 h4, 0 CJK / bare `&` / Spanish / VI-in-EN prose, 0 off-canvas or overlapping
+  labels. `check_links.py` broken 0, sitemap 1,274 URLs.
+- Pushed `adb7b30e`; live EN/VI deep URLs initially 404, then both HTTP 200 after Pages
+  propagation. Live pages show 17 figs / 4 tables / 0 eq / 14 refs, TOC rows, 18/22 catalog badges
+  in both languages and 8 sitemap entries. **McMillan is 18/22 🟠. Next: Ch.19.**
+
 ## 0.109 McMillan Ch.17 "Selection of power supply, apparatus and interconnecting cabling" published in `b08f2d7a`
 - Source: printed pp. 482–502 = PDF pp. 503–523, `PAGES_SRC = 21` (printed = PDF − 21), raw
   LF lines 20594–21452 in `work/mcmillan_raw.txt`; `=== PAGE 524 ===` at LF 21453 begins Chapter 18
@@ -218,7 +246,7 @@ Knowledge*, 2nd ed., 511 pp).
 - Pushed `b08f2d7a`; live EN/VI deep URLs initially 404, then both HTTP 200 after Pages
   propagation. Live pages show 3 figs / 0 tables / 4 eq / 10 refs, TOC rows, 17/22 catalog badges
   in both languages and 8 sitemap entries; `check_links.py` broken 0, sitemap 1,272 URLs.
-  **McMillan is 17/22 🟠. Next: Ch.18.**
+  **McMillan was 17/22 🟠 at that point; next was Ch.18.**
 
 ## 0.108 McMillan Ch.16 "Other methods of protection and future apparatus requirements" published in `3d1e77dd`
 - Source: printed pp. 474–481 = PDF pp. 495–502, `PAGES_SRC = 8` (printed = PDF − 21), raw
