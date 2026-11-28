@@ -1722,4 +1722,29 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   Pages propagation; live pages, TOC rows, 18/22 catalog badges and 8 sitemap entries verified.
   `check_links.py` broken 0, sitemap 1,274 URLs. Next unit: McMillan Chapter 19.
 
+- Chapter 19 covers printed pp. 538–565 (PDF pp. 559–586, `PAGES_SRC = 28`):
+  "Installation of pressurized apparatus and other uses of the pressurization technique" — standards
+  and certification for pressurization, basic installation approach, static/leakage-compensation/
+  continuous-dilution arrangements, spark arresters, safety devices and control systems, multiple
+  enclosures, pressurized rooms, and analyser houses, plus 9 references. Eight vector figures
+  (19.1–19.8), six tables (19.1–19.6) and three displayed equation blocks (purge time, turbulent
+  velocity, analyser-house airflow). No `MISSING PAGE` placeholders.
+- Brief `work/mcmillan_ch19_brief.md` from four verified surveys A–D of all 28 renders, writer
+  contract `work/mcmillan_ch19_writer_contract.md`, fixed module map
+  `work/mcmillan_ch19_module_map.md`, four prose modules `mcmillan_ch19a…d.py`, two figure
+  suppliers `mcmillanfig19_a/b.py` merged by `mcmillanfig19.py`, and two table modules
+  `mcmillan_tbl19_1_3.py` / `mcmillan_tbl19_4_6.py`, all merged by `mcmillan_ch19.py`. Verified
+  anchors: `PAGE 573` LF 23330, `PAGE 580` LF 23587, `PAGE 587` LF 23853 (Chapter 20 start).
+  QA scripts `work/qa_mcmillan_ch19.py` and `work/qa_mcmillan_ch19_figs.py`: both EN and VI pages
+  PASS — 8/8 XML-valid SVGs with localized captions, 6 tables, 3 eq blocks, 9 refs in printed
+  order, 1 h2 / 18 h3 / 20 h4, 0 CJK / bare `&` / Spanish / VI-in-EN prose, 0 off-canvas or
+  overlapping labels. Printed quirks retained with notes include `had it it been`,
+  `limits itself, to`, `with an possible internal release`, `10cm`, lowercase `reynolds`,
+  `in principal`, `should be not exceed`, `IP6X (for Zone 21) or IP5X for (Zone 22)`,
+  `These are not enclosure`, `50 V TFR+ Sockets`, `e.g flameproof`, the `< 50 N/m²` figure-label
+  versus prose-pressure contradiction, the dangling Table 19.4 Note 4, and the unmatched `)` in
+  reference 6. Pushed `07b9dfe6`; live EN/VI deep URLs initially 404, then both HTTP 200 after
+  Pages propagation; live pages, TOC rows, 19/22 catalog badges and 8 sitemap entries verified.
+  `check_links.py` broken 0, sitemap 1,276 URLs. Next unit: McMillan Chapter 20.
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

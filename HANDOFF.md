@@ -3,12 +3,14 @@
 **State now (2026-11-28):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the ongoing McMillan
-reader at **18/22**. **Live chapter HEAD `adb7b30e`**
-(McMillan Ch.18 “Installations in explosive atmospheres of gas, vapour, mist and dust”: 35 source
-pages / printed pp. 503–537, 17 vector figures, 4 tables, 14 refs, no numbered or displayed
-equations).
-**Next unit: McMillan Ch.19** — see `TRANSLATION-STATUS.md`.
-Prior HEAD `b08f2d7a` was McMillan Ch.17 “Selection of power supply, apparatus and interconnecting
+reader at **19/22**. **Live chapter HEAD `07b9dfe6`**
+(McMillan Ch.19 “Installation of pressurized apparatus and other uses of the pressurization
+technique”: 28 source pages / printed pp. 538–565, 8 vector figures, 6 tables, 3 displayed
+equations, 9 refs).
+**Next unit: McMillan Ch.20** — see `TRANSLATION-STATUS.md`.
+Prior HEAD `adb7b30e` was McMillan Ch.18 “Installations in explosive atmospheres of gas, vapour,
+mist and dust” (35 source pages / printed pp. 503–537, 17 vector figures, 4 tables, 14 refs, no
+numbered or displayed equations). Before that `b08f2d7a` was McMillan Ch.17 “Selection of power supply, apparatus and interconnecting
 cabling system for both gas/vapour/mist risks and dust risks” (21 source pages / printed pp.
 482–502, 3 vector figures, no tables, 4 unnumbered display blocks, 10 refs).
 Prior HEAD `07dd6606` was McMillan Ch.15 “Protection concepts for apparatus for dust risks”
@@ -78,9 +80,9 @@ vector figures, equations (6.1)–(6.4), 13 worked examples, 14-question exercis
 printed pp. 107–124, 3 vector figures, 17 references, no tables or numbered equations — and before
 that `cf190d85` was Baumann Ch.20 "Methods of Aerodynamic Valve Noise
 Reduction" (7 PDF pages / printed pp. 125–131, 5 vector figures, Equation 20-1 plus six
-unnumbered expressions, eight abatement bullets, two references). Live sitemap 1,268 URLs,
+unnumbered expressions, eight abatement bullets, two references). Live sitemap 1,276 URLs,
 catalog badges IIH 8/8, Emerson 15/15, IPC 8/8, PPIC 11/11, Baumann 32/32 and ExProtection
-6/6 all `full`, McMillan badge 🟠 15/22; McMillan, Baumann and ExProtection EN/VI deep URLs
+6/6 all `full`, McMillan badge 🟠 19/22; McMillan, Baumann and ExProtection EN/VI deep URLs
 **200** after Pages propagation, all TOCs list all units, `check_links.py` broken 0.
 Full tables in `report.md`.
 
@@ -192,6 +194,34 @@ Knowledge*, 2nd ed., 511 pp).
   propagation. Live pages show 2 figs / 2 tables / 10 refs, TOC rows, 15/22 catalog badges in
   both languages and 8 sitemap entries; `check_links.py` broken 0, sitemap 1,268 URLs.
   **McMillan is 15/22 🟠. Next: Ch.16.**
+
+## 0.111 McMillan Ch.19 "Installation of pressurized apparatus and other uses of the pressurization technique" published in `07b9dfe6`
+- Source: printed pp. 538–565 = PDF pp. 559–586, `PAGES_SRC = 28` (printed = PDF − 21), raw LF
+  lines 22744–23852 in `work/mcmillan_raw.txt`; `=== PAGE 587 ===` at LF 23853 begins Chapter 20
+  and is out of scope. 28 pypdfium2 renders in `work/mcmillan_ch19_pages/`. No `MISSING PAGE`
+  placeholders. Four verified surveys A–D cover all pages; corrected split points are LF 23330
+  (PDF 573) and LF 23587 (PDF 580). Brief, writer contract and module map are
+  `work/mcmillan_ch19_{brief,writer_contract,module_map}.md`.
+- Coverage: standards and certification, installation approach, static/leakage/continuous-dilution
+  pressurization, spark arresters, safety devices and controls, multiple enclosures, analyser
+  houses and pressurized rooms, plus 9 references. Eight vector figures (19.1–19.8), six tables
+  (19.1–19.6) and three displayed equations (purge time, turbulent velocity, analyser-house
+  airflow). No other displayed equations.
+- Four prose modules `mcmillan_ch19a…d.py`, two figure suppliers `mcmillanfig19_a/b.py` merged by
+  `mcmillanfig19.py`, and two table modules `mcmillan_tbl19_1_3.py` / `mcmillan_tbl19_4_6.py`
+  were merged by `mcmillan_ch19.py`, which owns the 9 references, glossary, source-quirk note and
+  copyright. Image readings override OCR: `had it it been`, `limits itself, to`,
+  `10 × 10⁵ N/m²`, `50 N/m²`, lowercase `reynolds`, `should be not exceed`, `in principal`,
+  `IP6X (for Zone 21) or IP5X for (Zone 22)`, `These are not enclosure`, `50 V TFR+ Sockets`,
+  `e.g flameproof`, Table 19.4's dangling Note 4, and the printed `< 50 N/m²` figure labels that
+  contradict the prose minimum-pressure requirement.
+- QA `work/qa_mcmillan_ch19.py` and `work/qa_mcmillan_ch19_figs.py`: both EN and VI pages PASS —
+  8 XML-valid SVGs, 8/8 localized captions, 6 tables, 3 eq blocks, 9 refs in printed order,
+  1 h2 / 18 h3 / 20 h4, 0 CJK / bare `&` / Spanish / VI-in-EN prose, 0 off-canvas or overlapping
+  labels. `check_links.py` broken 0, sitemap 1,276 URLs.
+- Pushed `07b9dfe6`; live EN/VI deep URLs initially 404, then both HTTP 200 after Pages
+  propagation. Live pages show 8 figs / 6 tables / 3 eq / 9 refs, TOC rows, 19/22 catalog badges
+  in both languages and 8 sitemap entries. **McMillan is 19/22 🟠. Next: Ch.20.**
 
 ## 0.110 McMillan Ch.18 "Installations in explosive atmospheres of gas, vapour, mist and dust" published in `adb7b30e`
 - Source: printed pp. 503–537 = PDF pp. 524–558, `PAGES_SRC = 35` (printed = PDF − 21), raw

@@ -8151,4 +8151,29 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 - Pushed `adb7b30e` ("Publish McMillan chapter 18: installations in explosive atmospheres (EN/VI,
   17 vector figures, 4 tables)"), 24 files / 5,362 insertions. Live EN/VI deep URLs initially 404,
   then both HTTP 200 after Pages propagation; live pages show 17 figs / 4 tables / 0 eq / 14 refs,
-  TOC rows, 18/22 catalog badges and 8 sitemap entries. McMillan is now **18/22** 🟠; next unit: Ch.19.
+  TOC rows, 18/22 catalog badges and 8 sitemap entries. McMillan is now **18/22** 🟠; next unit was Ch.19.
+
+## Session 2026-11-28 — McMillan Chapter 19 published (EN/VI, 8 vector figures, 6 tables, 3 equations, 9 refs)
+- Source printed pp. 538–565 (PDF pp. 559–586, `PAGES_SRC = 28`, printed = PDF − 21), raw LF
+  lines 22744–23852 in `work/mcmillan_raw.txt`; `=== PAGE 587 ===` at LF 23853 starts Chapter 20.
+  28 renders in `work/mcmillan_ch19_pages/p559.png` … `p586.png`. No `MISSING PAGE` placeholders.
+  Four verified surveys A–D cover all renders; LF split points corrected to 23330 (PDF 573) and
+  23587 (PDF 580) against the page markers.
+- Coverage: standards/certification, installation approach, static and compensated pressurization,
+  continuous dilution, spark arresters, safety devices, control systems, multiple enclosures,
+  analyser houses, pressurized rooms and 9 references. Eight vector figures (19.1–19.8), six
+  tables (19.1–19.6) and three displayed equation blocks.
+- Four prose modules `mcmillan_ch19a…d.py`, two figure suppliers `mcmillanfig19_a/b.py` and two
+  table modules `mcmillan_tbl19_1_3.py` / `mcmillan_tbl19_4_6.py` were merged by
+  `mcmillan_ch19.py`, which owns the references, glossary, source-quirk note and copyright.
+  All eight prose bodies end with `return "".join(b)`.
+- QA: both EN and VI pages PASS — fig ids 1–8, 8 XML-valid SVGs, 8/8 localized captions, 6 tables,
+  3 eq blocks, 9 refs in printed order, 1 h2 / 18 h3 / 20 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN prose, 0 off-canvas or overlapping labels. `check_links.py` pages 1,278, local
+  references 37,054, broken 0; sitemap 1,276 URLs with 8 Ch.19 entries; TOC 1 row per language;
+  badge 19/22.
+- Pushed `07b9dfe6` ("Publish McMillan chapter 19: installation of pressurized apparatus (EN/VI,
+  8 vector figures, 6 tables, 3 equations)"), 21 files / 4,314 insertions. Live EN/VI deep URLs
+  initially 404, then both HTTP 200 after Pages propagation; live pages show 8 figs / 6 tables /
+  3 eq / 9 refs, TOC rows, 19/22 catalog badges and 8 sitemap entries. McMillan is now **19/22**
+  🟠; next unit: Ch.20.
