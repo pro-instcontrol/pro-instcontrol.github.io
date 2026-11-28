@@ -512,6 +512,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch21-documentation-inspection-test-and-maintenance/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch22-radio-frequency-radiation-and-static-electricity/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch22-radio-frequency-radiation-and-static-electricity/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/electrical-installations-hazardous-areas/ch22-radio-frequency-radiation-and-static-electricity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch22-radio-frequency-radiation-and-static-electricity/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/exprotection-global-america-basics/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/exprotection-global-america-basics/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/exprotection-global-america-basics/"/>
@@ -4371,6 +4377,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch21-documentation-inspection-test-and-maintenance/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/electrical-installations-hazardous-areas/ch21-documentation-inspection-test-and-maintenance/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch21-documentation-inspection-test-and-maintenance/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/electrical-installations-hazardous-areas/ch22-radio-frequency-radiation-and-static-electricity/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch22-radio-frequency-radiation-and-static-electricity/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/electrical-installations-hazardous-areas/ch22-radio-frequency-radiation-and-static-electricity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch22-radio-frequency-radiation-and-static-electricity/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/exprotection-global-america-basics/</loc>

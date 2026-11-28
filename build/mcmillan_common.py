@@ -47,6 +47,7 @@ SLUGS["mcmillan"] = {
     19: "ch19-installation-of-pressurized-apparatus",
     20: "ch20-installation-of-intrinsically-safe-apparatus",
     21: "ch21-documentation-inspection-test-and-maintenance",
+    22: "ch22-radio-frequency-radiation-and-static-electricity",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
