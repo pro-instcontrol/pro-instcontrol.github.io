@@ -494,6 +494,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch18-installations-in-explosive-atmospheres/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch19-installation-of-pressurized-apparatus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch19-installation-of-pressurized-apparatus/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/electrical-installations-hazardous-areas/ch19-installation-of-pressurized-apparatus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch19-installation-of-pressurized-apparatus/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/exprotection-global-america-basics/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/exprotection-global-america-basics/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/exprotection-global-america-basics/"/>
@@ -4335,6 +4341,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch18-installations-in-explosive-atmospheres/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/electrical-installations-hazardous-areas/ch18-installations-in-explosive-atmospheres/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch18-installations-in-explosive-atmospheres/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/electrical-installations-hazardous-areas/ch19-installation-of-pressurized-apparatus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch19-installation-of-pressurized-apparatus/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/electrical-installations-hazardous-areas/ch19-installation-of-pressurized-apparatus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/electrical-installations-hazardous-areas/ch19-installation-of-pressurized-apparatus/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/exprotection-global-america-basics/</loc>
