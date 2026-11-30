@@ -2044,7 +2044,31 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   that had inserted `None` into the EN page; it was dedented before the final build. Live
   EN/VI deep URLs initially 404 from Pages negative caching, then returned 200; live TOC
   rows, `5 of 39` / `5/39` badges and 8 sitemap entries verified.
-  **Next unit: 6 “Control system documentation”, PDF p. 83 / printed p. 75 onward — survey
-  exact span before writing.**
+  **Next unit: 6 “Control system documentation”; the survey confirmed PDF pp. 83–96 /
+  printed pp. 75–88.**
+
+- Unit 6 (`PAGES_SRC = 14`) was published in `115c2571`: Topic 6 “Control System
+  Documentation” by Fred Meier, PDF pp. 83–96 / printed pp. 75–88. Printed page = PDF page − 9
+  continues from Unit 5. Topic 7 “Control Equipment” starts at PDF p. 97 / printed p. 89, so this
+  unit ends at PDF p. 96 / printed p. 88; printed p. 89 is a chapter opener without a folio.
+  The unit covers 6.1–6.12 and the author bio: reasons for documentation, PFDs, P&IDs, loop
+  numbering, instrument lists, specification forms, binary logic, location plans, installation
+  details, loop diagrams, mandatory and consensus standards, and operating instructions.
+- New files: `build/abok_ch06.py` and `build/abokfig06.py`. Thirteen vector figures 6-1–6-13
+  redraw the instrument drawing schedule, knockout-drum PFD, P&ID for D-001, level loop LIC-100,
+  instrument numbering examples, instrument list, ISA Form S20.26 for LT-100, AND/OR and
+  NOT/MEMORY symbols, motor-start logic, location plan, D/P flow-transmitter installation detail
+  and the FIC-301 electronic loop diagram. There are no numbered tables or equations. Two
+  references are retained; the source-note box records `A&C` versus `I&C`, the extra hyphens in
+  `ISA-5.1-1984-(R1992)`, `ISA-20-1981` beside `TR20.00.01-2001`, `0.9 @ 60 F`, `24Vdc`,
+  `BY PIPING` / `BY INSTR` and `FRESH FEED FLOW CONTROL TO UNIT 3`.
+- QA for unit 6: `work/qa_abok_fig06.py` PASS for all 13 figures; `work/qa_abok_unit06.py`
+  PASS EN/VI — 13/13 XML-valid in-bounds SVGs, captions `Figure 6-` / `Hình 6-`, fig ids 1–13,
+  0 tables, 0 equations, 2 refs, 1 h2 / 1 h3 / 17 h4, 0 CJK / bare `&` / Spanish / VI-in-EN
+  prose, 39 TOC rows with 6 done, badge 6/39, 8 sitemap entries. `check_links.py` broken 0;
+  sitemap 1,338 URLs. Live EN/VI deep URLs initially 404 from Pages negative caching, then
+  returned 200; live TOC rows, `6 of 39` / `6/39` badges and 8 sitemap entries verified.
+  **Next unit: 7 “Control equipment”, PDF p. 97 / printed p. 89 onward — survey exact span
+  before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

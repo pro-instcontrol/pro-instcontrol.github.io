@@ -8568,4 +8568,38 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 - Pushed `fea89871` (12 files / 1,081 insertions). Live EN/VI deep URLs initially 404 from
   Pages negative caching, then 200 with correctly localized captions and both source notes;
   both TOC rows, `5 of 39` / `5/39` badges and 8 live sitemap entries verified. **ABOK is
-  5/39 🟠; next unit is 6 “Control system documentation”, PDF p. 83 / printed p. 75 onward.**
+  5/39 🟠; next unit is 6 “Control system documentation”; the survey confirmed PDF pp. 83–96 /
+  printed pp. 75–88.**
+
+## Session 2026-11-30 — Automation Body of Knowledge Unit 6 published; ABOK 6/39
+- Unit 6 covers Topic 6 “Control System Documentation” by Fred Meier, PDF pp. 83–96 =
+  printed pp. 75–88. The offset stays at printed page = PDF page − 9. Topic 7 “Control
+  Equipment” starts at PDF p. 97 / printed p. 89, so this unit ends at PDF p. 96 / printed
+  p. 88; printed p. 89 is a chapter opener without a folio. Extracted
+  `work/abok_ch06_text.txt` with local `qalib/pypdf`, rendered all fourteen pages with
+  `pypdfium2` to `work/abok_p083.png`–`abok_p096.png` plus `work/abok_ch06_grid1.png` and
+  the rotated `work/abok_p094_rot.png`, and viewed every page. Survey saved to
+  `work/abok_ch06_survey.md`.
+- Added `build/abok_ch06.py` and `build/abokfig06.py`. Registration edits:
+  `abok_common.SLUGS[6]`, `reader_book.py` `done[6]`, and `books_site.py` badge
+  `("progress", 39, 6)`.
+- The bilingual prose covers 6.1–6.12 and the author bio. All 13 figures are simplified
+  labelled vectors: instrument drawing schedule, knockout-drum PFD, P&ID for D-001, level
+  loop LIC-100, numbering examples, instrument list, ISA Form S20.26 for LT-100, AND/OR and
+  NOT/MEMORY symbols, motor-start logic, location plan, D/P flow-transmitter installation
+  detail and the FIC-301 loop diagram. There are no numbered tables or equations. Two
+  references are retained, and the source-note box carries `A&C` versus `I&C`, the extra
+  hyphens in `ISA-5.1-1984-(R1992)`, `ISA-20-1981` beside `TR20.00.01-2001`, `Ibid., pg. 299`,
+  `0.9 @ 60 F`, `90–150 F`, `24Vdc`, `50 PSI 4 PSI`, `© 1981 ISA`, `LATER`, `BY PIPING` /
+  `BY INSTR`, `ES 115V 60HZ 2W CKT.18` and `FRESH FEED FLOW CONTROL TO UNIT 3`.
+- Build chain: `python build/reader_abok.py 6`, `reader_book.py abok`, `books_site.py`,
+  `make_sitemap.py`, `check_links.py` (pages 1,340, local references 38,602, broken 0).
+  `work/qa_abok_fig06.py` PASS for all figures; `work/qa_abok_unit06.py` PASS EN/VI — 13/13
+  XML-valid in-bounds SVGs, localized captions, fig ids 1–13, 0 tables, 0 equations, 2 refs,
+  1 h2 / 1 h3 / 17 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with 6 done,
+  badge 6/39, sitemap 1,338 URLs with 8 unit entries. The `books_site.py` invalid-escape
+  warning remains pre-existing.
+- Pushed `115c2571` (12 files / 1,280 insertions). Live EN/VI deep URLs initially 404 from
+  Pages negative caching, then 200 with correctly localized captions and both source notes;
+  both TOC rows, `6 of 39` / `6/39` badges and 8 live sitemap entries verified. **ABOK is
+  6/39 🟠; next unit is 7 “Control equipment”, PDF p. 97 / printed p. 89 onward.**

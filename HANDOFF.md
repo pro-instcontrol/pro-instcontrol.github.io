@@ -1,16 +1,18 @@
-# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 4 published)
+# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 6 published)
 
 **State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `fea89871`** is the new
-*Automation Body of Knowledge* reader, **Unit 5 at 5/39 🟠**
-(“Analog communications”: 13 source pages / printed pp. 61–73, 9 vector figures,
-4 HTML tables, numbered Equation 5-1, 2 refs). **Next unit: 6 “Control system
-documentation”, PDF p. 83 / printed p. 75 onward (survey exact span before writing).**
+(final unit `1559e9de`). **Live chapter HEAD `115c2571`** is the new
+*Automation Body of Knowledge* reader, **Unit 6 at 6/39 🟠**
+(“Control system documentation”: 14 source pages / printed pp. 75–88, 13 vector
+figures, no numbered tables or equations, 2 refs). **Next unit: 7 “Control equipment”,
+PDF p. 97 / printed p. 89 onward (survey exact span before writing).**
 All other registered books are complete.
-Prior HEAD `c870fdae` was ABOK Unit 4 “Control valves” (11 source pages /
+Prior HEAD `fea89871` was ABOK Unit 5 “Analog communications” (13 source pages /
+printed pp. 61–73, 9 vector figures, 4 HTML tables, numbered Equation 5-1, 2 refs).
+Before that `c870fdae` was ABOK Unit 4 “Control valves” (11 source pages /
 printed pp. 49–59, 9 vector figures, one unnumbered Cv equation, 6 refs).
 Before that `477bbf8d` was ABOK Unit 3 “Continuous control” (20 source pages /
 printed pp. 29–48, 17 vector figures, Tables 3-1/3-2, 12 numbered equations, 6 refs).
@@ -211,7 +213,35 @@ Full tables in `report.md`.
   page. Live EN/VI deep URLs initially 404 from Pages negative caching, then 200 with
   localized captions and both source notes; live TOC rows, `5 of 39` / `5/39` badges and
   8 sitemap entries verified. **ABOK is 5/39 🟠. Next: unit 6 “Control system
-  documentation”, PDF p. 83 / printed p. 75 onward.**
+  documentation”; the survey confirmed PDF pp. 83–96 / printed pp. 75–88.**
+
+## 0.120 ABOK Unit 6 "Control system documentation" published in `115c2571`
+- Source span PDF pp. 83–96 = printed pp. 75–88; **printed page = PDF page − 9**, continuing
+  Unit 5. Topic 7 “Control Equipment” starts at PDF p. 97 / printed p. 89, so Unit 6 ends at
+  PDF p. 96 / printed p. 88. Printed p. 89 is a chapter opener without a folio. Topic by
+  Fred Meier.
+- Files added: `build/abok_ch06.py`, `build/abokfig06.py`, plus `work/abok_ch06_text.txt`,
+  `work/abok_ch06_survey.md`, page renders and contact sheet, `work/qa_abok_fig06.py` and
+  `work/qa_abok_unit06.py`. Registration edits: `abok_common.SLUGS[6]`, `reader_book.py`
+  `done[6]` and `books_site.py` badge `("progress", 39, 6)`.
+- Unit 6 covers 6.1–6.12 and the author bio: reasons for documentation, PFDs, P&IDs, loop
+  numbering, instrument lists, specification forms, binary logic diagrams, location plans,
+  installation details, loop diagrams, mandatory and consensus standards, and operating
+  instructions. All 13 figures are simplified labelled vectors, including the drawing
+  schedule, knockout-drum PFD, dense P&ID, LT-100 specification form, logic symbols,
+  motor-start logic, location plan, flow-transmitter installation detail and the FIC-301
+  electronic loop diagram. There are no numbered tables or equations. Two references and
+  the printed quirks (`A&C` versus `I&C`, the extra hyphens in `ISA-5.1-1984-(R1992)`,
+  `ISA-20-1981` beside `TR20.00.01-2001`, `0.9 @ 60 F`, `24Vdc`, `BY PIPING` / `BY INSTR`,
+  `FRESH FEED FLOW CONTROL TO UNIT 3`) are retained in the source-note box.
+- QA: `work/qa_abok_fig06.py` PASS for all 13 figures; `work/qa_abok_unit06.py` PASS EN/VI —
+  13 XML-valid in-bounds SVGs, localized captions, fig ids 1–13, 0 tables, 0 equations,
+  2 refs, 1 h2 / 1 h3 / 17 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with
+  6 done, badge 6/39, sitemap 1,338 URLs with 8 unit entries, `check_links.py` broken 0.
+  Live EN/VI deep URLs initially 404 from Pages negative caching, then 200 with correctly
+  localized captions and both source notes; live TOC rows, `6 of 39` / `6/39` badges and
+  8 sitemap entries verified. **ABOK is 6/39 🟠. Next: unit 7 “Control equipment”,
+  PDF p. 97 / printed p. 89 onward.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)
