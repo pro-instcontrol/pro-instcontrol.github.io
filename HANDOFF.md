@@ -1,17 +1,18 @@
-# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 7 published)
+# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 8 published)
 
 **State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `7ff7c256`** is the new
-*Automation Body of Knowledge* reader, **Unit 7 at 7/39 🟠**
-(“Control equipment”: 12 source pages / printed pp. 89–100, 5 vector figures,
-no numbered tables or equations, 3 refs). **Next unit: 8 “Discrete input/output devices
-and general manufacturing measurements”, PDF p. 109 / printed p. 103 onward (survey exact
-span before writing).**
+(final unit `1559e9de`). **Live chapter HEAD `fcea673e`** is the new
+*Automation Body of Knowledge* reader, **Unit 8 at 8/39 🟠**
+(“Discrete input/output devices and general manufacturing measurements”: 13 source pages /
+printed pp. 103–115, 4 vector figures, Equation 8-1, 12 refs). **Next unit: 9 “Discrete and
+sequencing control”, PDF p. 122 / printed p. 117 onward (survey exact span before writing).**
 All other registered books are complete.
-Prior HEAD `115c2571` was ABOK Unit 6 “Control system documentation” (14 source pages /
+Prior HEAD `7ff7c256` was ABOK Unit 7 “Control equipment” (12 source pages /
+printed pp. 89–100, 5 vector figures, no numbered tables or equations, 3 refs).
+Before that `115c2571` was ABOK Unit 6 “Control system documentation” (14 source pages /
 printed pp. 75–88, 13 vector figures, no numbered tables or equations, 2 refs).
 Before that `fea89871` was ABOK Unit 5 “Analog communications” (13 source pages /
 printed pp. 61–73, 9 vector figures, 4 HTML tables, numbered Equation 5-1, 2 refs).
@@ -100,9 +101,9 @@ vector figures, equations (6.1)–(6.4), 13 worked examples, 14-question exercis
 printed pp. 107–124, 3 vector figures, 17 references, no tables or numbered equations — and before
 that `cf190d85` was Baumann Ch.20 "Methods of Aerodynamic Valve Noise
 Reduction" (7 PDF pages / printed pp. 125–131, 5 vector figures, Equation 20-1 plus six
-unnumbered expressions, eight abatement bullets, two references). Live sitemap 1,340 URLs,
+unnumbered expressions, eight abatement bullets, two references). Live sitemap 1,342 URLs,
 catalog badges IIH 8/8, Emerson 15/15, IPC 8/8, PPIC 11/11, Baumann 32/32 and ExProtection
-6/6 all `full`, McMillan badge 🟢 22/22 `full`, ABOK badge 🟠 7/39 `progress`; McMillan,
+6/6 all `full`, McMillan badge 🟢 22/22 `full`, ABOK badge 🟠 8/39 `progress`; McMillan,
 Baumann, ExProtection and ABOK EN/VI deep URLs
 **200** after Pages propagation, all TOCs list all units, `check_links.py` broken 0.
 Full tables in `report.md`.
@@ -278,6 +279,37 @@ Full tables in `report.md`.
   localized captions and both source notes; live TOC rows, `7 of 39` / `7/39` badges and
   8 sitemap entries verified. **ABOK is 7/39 🟠. Next: unit 8 “Discrete input/output
   devices and general manufacturing measurements”, PDF p. 109 / printed p. 103 onward.**
+
+## 0.122 ABOK Unit 8 "Discrete input/output devices and general manufacturing measurements" published in `fcea673e`
+- Source span PDF pp. 109–121 = printed pp. 103–115. **Printed page = PDF page − 6** from this
+  topic onward (Unit 7 used − 8). Printed pp. 101–102 are absent; PDF p. 122 carries printed
+  p. 117 and starts Topic 9, so printed p. 116 is absent and Unit 8 ends at PDF p. 121 /
+  printed p. 115. Topic by Kenneth C. Crater; running head `BASIC DISCRETE, SEQUENCING, AND
+  MANUFACTURING CONTROL – II`.
+- Files added: `build/abok_ch08.py`, `build/abokfig08.py`, plus `work/abok_ch08_text.txt`,
+  `work/abok_ch08_survey.md`, `work/abok_ch08_brief.md`, page renders and contact sheet,
+  `work/qa_abok_fig08.py` and `work/qa_abok_unit08.py`. Registration edits:
+  `abok_common.SLUGS[8]`, `reader_book.py` `done[8]` and `books_site.py` badge
+  `("progress", 39, 8)`.
+- Unit 8 covers 8.1–8.5 and the author bio: cam-driven machines and electromechanical relays,
+  flexible actuation and sensing, pneumatic force and limitations, two/three/four-way solenoid
+  valves, proportionate valves, motor starters and VFDs, DC/open-collector/AC outputs and
+  their precautions, limit switches and position sensing, RFID and machine vision, and remote
+  and networked I/O. Equation (8-1) `F = PA` is displayed with all three definition lines.
+  The four figures are simplified labelled vectors: manifold/board assemblies, sourcing and
+  sinking open-collector circuits, triac/snubber/leakage circuit and Omron limit switches.
+  There are no tables. Twelve reference lines are retained, including the IEC 61131 parent
+  and seven parts; the source-note box carries the offset change, missing printed pp. 101–102
+  and 116, the unspaced `▪DC motors` bullet quirk, `0 to ±10 VDC`, `voicecoil actuators`,
+  `back EMF` / `back-EMF` and the reference punctuation.
+- QA: `work/qa_abok_fig08.py` PASS for all 4 figures; `work/qa_abok_unit08.py` PASS EN/VI —
+  4 XML-valid in-bounds SVGs, localized captions, fig ids 1–4, 0 tables, equation (8-1),
+  12 refs, 1 h2 / 1 h3 / 24 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with
+  8 done, badge 8/39, sitemap 1,342 URLs with 8 unit entries, `check_links.py` broken 0.
+  Live EN/VI deep URLs initially 404 from Pages negative caching, then 200 with correctly
+  localized captions and both source notes; live TOC rows, `8 of 39` / `8/39` badges and
+  8 sitemap entries verified. **ABOK is 8/39 🟠. Next: unit 9 “Discrete and sequencing
+  control”, PDF p. 122 / printed p. 117 onward.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)

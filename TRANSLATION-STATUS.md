@@ -8640,3 +8640,39 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   both TOC rows, `7 of 39` / `7/39` badges and 8 live sitemap entries verified. **ABOK is
   7/39 🟠; next unit is 8 “Discrete input/output devices and general manufacturing
   measurements”, PDF p. 109 / printed p. 103 onward.**
+
+## Session 2026-11-30 — Automation Body of Knowledge Unit 8 published; ABOK 8/39
+- Unit 8 covers Topic 8 “Discrete Input & Output Devices and General Manufacturing
+  Measurements” by Kenneth C. Crater, PDF pp. 109–121 = printed pp. 103–115. The offset
+  changes from printed = PDF − 8 to **PDF − 6**; printed pp. 101–102 are absent and PDF p. 122
+  / printed p. 117 starts Topic 9, so printed p. 116 is absent. Extracted
+  `work/abok_ch08_text.txt` with local `qalib/pypdf`, rendered all thirteen pages with
+  `pypdfium2` to `work/abok_p109.png`–`abok_p121.png` plus `work/abok_ch08_grid1.png`, and
+  viewed every page. Survey saved to `work/abok_ch08_survey.md`; writer contract saved to
+  `work/abok_ch08_brief.md`.
+- Added `build/abok_ch08.py` and `build/abokfig08.py` from two parallel writers against a
+  fixed `fig_f801()`–`fig_f804()` contract. Registration edits: `abok_common.SLUGS[8]`,
+  `reader_book.py` `done[8]`, and `books_site.py` badge `("progress", 39, 8)`.
+- The bilingual prose covers 8.1–8.5 and the author bio: cam-driven machines and relays,
+  flexible actuation and sensing, pneumatic force, two/three/four-way and piloted valves,
+  proportionate valves, motor starters, VFDs and DC motors, DC/open-collector/AC outputs and
+  precautions, limit switches, position sensing, RFID, machine vision and remote/networked
+  I/O. Equation (8-1) `F = PA` is displayed with its three definition lines; there are no
+  tables. Four figures are simplified labelled vectors: manifold boards, sourcing/sinking
+  outputs, triac/snubber/leakage circuit and limit switches. Twelve reference lines are
+  retained, including the IEC 61131 parent and seven parts. The source-note box carries the
+  offset change, missing printed pp. 101–102 and 116, the inconsistent `▪` bullet spacing,
+  `0 to ±10 VDC`, `voicecoil actuators`, both `back EMF` spellings and the reference
+  punctuation.
+- Build chain: `python build/reader_abok.py 8`, `reader_book.py abok`, `books_site.py`,
+  `make_sitemap.py`, `check_links.py` (pages 1,344, local references 38,702, broken 0).
+  `work/qa_abok_fig08.py` PASS for all figures; `work/qa_abok_unit08.py` PASS EN/VI — 4/4
+  XML-valid in-bounds SVGs, localized captions, fig ids 1–4, 0 tables, equation (8-1),
+  12 refs, 1 h2 / 1 h3 / 24 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with
+  8 done, badge 8/39, sitemap 1,342 URLs with 8 unit entries. The `books_site.py`
+  invalid-escape warning remains pre-existing.
+- Pushed `fcea673e` (12 files / 1,780 insertions). Live EN/VI deep URLs initially 404 from
+  Pages negative caching, then 200 with correctly localized captions and both source notes;
+  both TOC rows, `8 of 39` / `8/39` badges and 8 live sitemap entries verified. **ABOK is
+  8/39 🟠; next unit is 9 “Discrete and sequencing control”, PDF p. 122 / printed p. 117
+  onward.**

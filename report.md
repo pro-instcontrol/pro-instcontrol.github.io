@@ -2102,4 +2102,34 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 8 “Discrete input/output devices and general manufacturing measurements”;
   survey PDF p. 109 / printed p. 103 onward before writing.**
 
+- Unit 8 (`PAGES_SRC = 13`) was published in `fcea673e`: Topic 8 “Discrete Input & Output
+  Devices and General Manufacturing Measurements” by Kenneth C. Crater, PDF pp. 109–121 /
+  printed pp. 103–115. From this topic onward **printed page = PDF page − 6** (Unit 7 used
+  − 8). Printed pp. 101–102 are absent; PDF p. 122 is printed p. 117 and starts Topic 9, so
+  printed p. 116 is absent and this unit ends at PDF p. 121 / printed p. 115. The unit covers
+  8.1–8.5 and the author bio: cam-driven machines and relays, flexible actuation and sensing,
+  pneumatic force and limitations, two/three/four-way and piloted valves, proportionate
+  valves, motor starters, VFDs and DC motors, open-collector sourcing/sinking outputs and
+  output precautions, AC outputs and triac leakage, limit switches and position sensing, RFID
+  and machine vision, and remote/networked I/O.
+- New files: `build/abok_ch08.py` and `build/abokfig08.py`. Equation (8-1) `F = PA` is
+  displayed with its three definition lines; there are no tables. The four vector figures
+  8-1–8-4 redraw the Clippard manifold/board photograph, the sourcing and sinking
+  open-collector circuits, the triac/snubber/leakage circuit and the Omron limit-switch
+  photograph, keeping printed labels such as `+24 V.D.C.`, `PNP TRANSISTOR`,
+  `SINKING CONFIGURATION`, `R-C SNUBBER NETWORK` and `LEAKAGE PATH`. Twelve reference lines
+  are retained (the IEC 61131 parent plus seven parts); the source-note box records the
+  offset change, missing printed pp. 101–102 and 116, the inconsistent `▪` bullet spacing,
+  `0 to ±10 VDC`, `voicecoil actuators`, both `back EMF` spellings and the reference
+  punctuation.
+- QA for unit 8: `work/qa_abok_fig08.py` PASS for all 4 figures; `work/qa_abok_unit08.py`
+  PASS EN/VI — 4/4 XML-valid in-bounds SVGs, captions `Figure 8-` / `Hình 8-`, fig ids 1–4,
+  0 tables, equation (8-1), 12 refs, 1 h2 / 1 h3 / 24 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN prose, 39 TOC rows with 8 done, badge 8/39, 8 sitemap entries. `check_links.py`
+  broken 0; sitemap 1,342 URLs. Live EN/VI deep URLs initially 404 from Pages negative
+  caching, then returned 200 with correct localized captions and both source notes; live
+  TOC rows, `8 of 39` / `8/39` badges and 8 live sitemap entries verified.
+  **Next unit: 9 “Discrete and sequencing control”; survey PDF p. 122 / printed p. 117
+  onward before writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
