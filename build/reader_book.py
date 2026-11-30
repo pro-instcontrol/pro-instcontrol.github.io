@@ -1241,6 +1241,8 @@ BOOKS = {
             7: "ch07-process-applications-f-fccu",
             8: "ch08-process-applications-f-fractionator",
             9: "ch09-process-applications-g",
+            10: "ch10-process-applications-h",
+            11: "ch11-process-applications-l",
         },
         "copyright_en": "Original work © 2005 Hydrocarbon Processing.",
         "copyright_vi": "Bản gốc © 2005 Hydrocarbon Processing.",

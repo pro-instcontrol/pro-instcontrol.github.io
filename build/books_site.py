@@ -514,7 +514,7 @@ TRANSLATED = {
     "instrumentation and process control": ("full", 8, 8),
     "exprotection global-america-basics": ("full", 6, 6),
     "electrical installations in hazardous areas": ("full", 22, 22),
-    "hydrocarbon processing": ("progress", 19, 9),
+    "hydrocarbon processing": ("progress", 19, 11),
 }
 
 # level -> (vietnamese format, english format); %d/%d are done/total
