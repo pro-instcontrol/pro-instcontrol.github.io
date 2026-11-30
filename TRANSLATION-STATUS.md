@@ -8371,3 +8371,26 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   deployment; after Pages propagation both EN/VI deep URLs returned 200 with 8 correctly
   localized captions each, both TOC rows were present, both catalogs showed `17 of 19` /
   `17/19`, and the live sitemap had 8 unit entries. **HP is 17/19 🟠; next units are 18–19.**
+
+## Session 2026-11-29 — Hydrocarbon Processing unit 18 published; book at 18/19
+- Unit 18 covers PDF pp. 206–214 (`PAGES_SRC = 9`), from `Syngas generation plant` through
+  `Vinyl chloride monomer`; p. 215 starts unit 19. The pre-existing `work/hp_ch18_brief.md`
+  fixed the four-figure inventory and the raw LF 9346–9840 split. Two prose writers against
+  that brief produced `hp_ch18a.py` (pp. 206–209, figs 1–3) and `hp_ch18b.py` (pp. 210–214,
+  fig 4); `hpfig18.py` supplied four vector redrawings and `hp_ch18.py` joined the bodies
+  with the h2, key terms, source-quirk note and copyright.
+- Four printed diagrams/screenshots were redrawn as vector SVGs from the page images: the
+  syngas/MVC train (p. 206), TA/PTA block flow (p. 208), dehydrator with fuzzy-logic tags
+  (p. 209) and utilities cogeneration topology (p. 211). Private-use glyph labels on p. 211
+  were read from the render. Three consecutive `Terephthalic acid` entries and two
+  consecutive `Utilities` entries remain separate. Printed quirks such as `5 and12 months`,
+  `15-50%`, `Karlsruhe,1982`, `INTER PEC CHINA ‘91` and `Splitter Operations,“` are retained.
+- Preflight: 4/4 SVGs XML-valid and in bounds with localized captions/aria, 1 h2, fig ids
+  1–4, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN prose. Build chain:
+  `reader_hp.py 18`, `reader_book.py hp`, `books_site.py`, `make_sitemap.py`, `check_links.py`
+  (pages 1,324, local references 38,204, broken 0). `work/qa_hp_unit.py 18 ... 18` PASS
+  EN/VI; sitemap 1,322 URLs with 8 unit entries; catalog badge 18/19.
+- Pushed `253a9fe6` (14 files / 924 insertions). Live EN/VI deep URLs initially 404 due to
+  Pages negative caching; after propagation both returned 200 with 4 correctly localized
+  captions each, both TOC rows were present, both catalogs showed `18 of 19` / `18/19`,
+  and the live sitemap had 8 unit entries. **HP is 18/19 🟠; remaining unit: 19 (W).**

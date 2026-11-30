@@ -1831,8 +1831,8 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   3 (`ec44f350`, 6 figures), 4–5 (`be82aa2d`, 10 figures), 6–7 (`08649143`, 5 figures),
   8–9 (`0728409c`, 9 figures), 10–11 (`d65973a6`, 6 figures), 12–13 (`86f7908a`,
   4 figures), 14 (`4bf8825a`, 6 figures and 1 table), 15 (`32470853`, 6 figures), 16
-  (`1c683bb3`, 16 figures), then 17 (`de6b7349`, 8 figures). **HP is 17/19 🟠; remaining
-  units are 18–19** (S–V, W).
+  (`1c683bb3`, 16 figures), 17 (`de6b7349`, 8 figures), then 18 (`253a9fe6`,
+  4 figures). **HP is 18/19 🟠; remaining unit is 19** (W).
 - Source: `work/hp_pages.txt` (`=== PDFPAGE N ===` markers; all 19 unit titles are already in
   `BOOKS["hp"]["chapters"]`). The reader groups the 215-page alphabetical application
   directory into 19 editorial units; `build/reader_hp.py` maps unit → module and
@@ -1903,6 +1903,17 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   `check_links.py` broken 0, sitemap 1,320 URLs. Pushed `de6b7349`; live EN/VI deep URLs,
   TOC rows, `17 of 19` / `17/19` catalog badges and 8 live sitemap entries verified after
   propagation.
+- Unit 18 (PDF pp. 206–214, `PAGES_SRC = 9`): `hp_ch18.py` integrates `hp_ch18a.py` and
+  `hp_ch18b.py` with `hpfig18.py` — every printed S–V entry from `Syngas generation plant`
+  through `Vinyl chloride monomer`, including three separate `Terephthalic acid` entries,
+  the fuzzy-logic dehydrator entry, two separate `Utilities` entries, `Urea`,
+  `Value chain management` and VCM. Four vector redrawings cover the printed diagrams on
+  pp. 206, 208, 209 and 211; private-use glyph labels on p. 211 were read from the renders.
+- QA for unit 18: `work/qa_hp_unit.py 18 ch18-process-applications-s-v fig-1,fig-2,fig-3,fig-4 18`
+  PASS EN/VI — 4/4 XML-valid in-bounds SVGs, localized captions/aria, 1 h2, unique fig ids
+  1–4, TOC rows, badges 18/19, 8 sitemap entries. `check_links.py` broken 0, sitemap 1,322
+  URLs. Pushed `253a9fe6` (14 files / 924 insertions); live EN/VI deep URLs, TOC rows,
+  `18 of 19` / `18/19` catalog badges and 8 live sitemap entries verified after propagation.
 - Reusable QA gate: `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <badge-count>`.
   Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide
   done count, not the unit number.

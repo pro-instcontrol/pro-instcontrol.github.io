@@ -1,13 +1,15 @@
-# HANDOFF — Campaign state 2026-11-28 (ALL BOOKS COMPLETE)
+# HANDOFF — Campaign state 2026-11-29 (HP reader at 18/19)
 
-**State now (2026-11-28):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
+**State now (2026-11-29):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the ongoing McMillan
 reader now **complete at 22/22 🟢**. **Live chapter HEAD `b4fd3ffb`**
 (McMillan Ch.22 “Radio frequency radiation and static electricity”: 34 source pages /
 printed pp. 616–649 including the book Glossary and Index, 4 vector figures, 3 tables,
 no body displayed equations, 4 refs).
-**No further chapter is queued.** All registered books and the McMillan reader are complete.
+The new Hydrocarbon Processing reader is at **18/19 🟠** (unit 18 pushed in `253a9fe6`).
+**Next unit: Hydrocarbon Processing unit 19** (W — waste incinerator load optimization,
+PDF p. 215); all previously registered books and the McMillan reader remain complete.
 Prior HEAD `07b9dfe6` was McMillan Ch.19 “Installation of pressurized apparatus and other uses of
 the pressurization technique” (28 source pages / printed pp. 538–565, 8 vector figures, 6 tables,
 3 displayed equations, 9 refs). Before that `adb7b30e` was McMillan Ch.18 “Installations in
@@ -1024,10 +1026,10 @@ TOC row present, badge 8/11. **PPIC is 8/11 🟠; Ch.9–11 remain.**
    suppliers against `work/ipc6_brief.md`, merged by `ipcfig6.py` and `ipc_ch06.py`. Remaining
    ch7–8 — source **`work/ipc_decoded.txt`** (NOT the raw dump — glyph codes). The Spanish guard
    must exclude "con" (Vietnamese "nhóm con").
-6. ~~Hydrocarbon Processing `hp` units 1–17~~ — **published** (`6eaae39d`, `675a93ad`,
+6. ~~Hydrocarbon Processing `hp` units 1–18~~ — **published** (`6eaae39d`, `675a93ad`,
    `ec44f350`, `be82aa2d`, `08649143`, `0728409c`, `d65973a6`, `86f7908a`, `4bf8825a`,
-   `32470853`, `1c683bb3`, `de6b7349`): 215-page application directory grouped into 19
-   editorial units, 81 vector figures and 1 table so far. Remaining units 18–19 (S–V, W).
+   `32470853`, `1c683bb3`, `de6b7349`, `253a9fe6`): 215-page application directory grouped
+   into 19 editorial units, 85 vector figures and 1 table so far. Remaining unit 19 (W).
    Source `work/hp_pages.txt`;
    runner `build/reader_hp.py`; shell/slugs `build/hp_common.py`; QA gate
    `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <book-wide-done-count>`.
