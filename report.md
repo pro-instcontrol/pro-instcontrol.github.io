@@ -1929,4 +1929,35 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide
   done count, not the unit number.
 
+## 8. ISA Automation Body of Knowledge (new book, 39 editorial units)
+
+- Book 16 `abok` — *A Guide to the Automation Body of Knowledge*, 2nd ed. — was registered on
+  2026-11-30 and its **Unit 1 was published in `1481d057`**. The 511-page source is grouped into
+  39 editorial units: preface plus Topic 1 in Unit 1, Topics 2–37 in Units 2–37, Appendix A in
+  Unit 38 and the Index in Unit 39. `BOOKS["abok"]` carries all 39 chapter titles;
+  `SLUGS["abok"]` currently registers Unit 1 only. Catalog badge is 🟠 `1 of 39` / `1/39`.
+- Source: `D:/Ebooks/Process Control and Automation/A Guide to the Automation Body of Knowledge.pdf`.
+  Printed p. 3 starts at PDF p. 14, so printed page = PDF page − 11 in the main text; the preface
+  is printed xv–xvii on PDF pp. 3–5. Text was extracted to `work/abok_ch01_text.txt` and all
+  twenty source pages were rendered to `work/abok_pNNN.png` plus contact sheets.
+- Unit 1 (`PAGES_SRC = 20`) covers PDF pp. 1–5 and 14–28: both prefaces, the full Topic 1
+  “Process Instrumentation” (measurement concepts, pressure, level, flow, temperature and smart
+  instruments), eight printed references, the acknowledgment and author note. `abokfig01.py`
+  redraws all twelve printed figures — 1-1 through 1-12, including the Endress+Hauser photographs
+  — as simplified labelled vectors with localized captions and aria labels. The Reynolds-number
+  equation is reset as (1-1) with ρ and μ.
+- New files: `build/abok_common.py`, `build/reader_abok.py`, `build/abok_ch01.py` and
+  `build/abokfig01.py`. Registration edits: `reader_book.py` `BOOKS["abok"]` (39 chapters,
+  1 done), `books_site.py` `TRANSLATED["automation body of knowledge"] = ("progress", 39, 1)`
+  and `BOOK_SLUG["automation body of knowledge"] = "guide-automation-body-of-knowledge"`.
+  The `DESC` entry for this title already existed.
+- QA: `work/qa_abok_unit01.py` PASS in EN and VI — 12/12 XML-valid in-bounds SVGs, localized
+  captions `Figure 1-` / `Hình 1-`, fig ids 1–12, 0 CJK, 0 bare `&`, 0 Spanish, 0 VI-in-EN prose,
+  1 h2 / 3 h3 / 16 h4, 1 equation, 0 tables, 8 references, TOC row and 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,328 URLs. Both TOCs list 39 rows with 1 done.
+- Pushed `1481d057` (531 files / 2,254 insertions). Live EN/VI deep URLs initially 404 from
+  Pages negative caching, then returned 200 with correct localized captions; live TOC rows,
+  `1 of 39` / `1/39` catalog badges and 8 live sitemap entries verified. **Next unit: 2
+  “Analytical instrumentation”, PDF pp. 29–38 / printed pp. 19–28.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

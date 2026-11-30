@@ -8418,3 +8418,38 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   captions, both TOC rows were present, both catalogs showed the full
   `19 of 19` / `19/19` badges, and the live sitemap had 8 unit entries.
   **HP is 19/19 complete 🟢; no further unit is queued.**
+
+## Session 2026-11-30 — Automation Body of Knowledge Unit 1 published; ABOK 1/39
+- The user selected *A Guide to the Automation Body of Knowledge*, 2nd ed. as the next
+  unregistered book. Source PDF:
+  `D:/Ebooks/Process Control and Automation/A Guide to the Automation Body of Knowledge.pdf`
+  (511 pages). Printed p. 3 = PDF p. 14, so printed page = PDF page − 11 for the main text;
+  the preface is printed xv–xvii on PDF pp. 3–5.
+- Extracted PDF pp. 1–5 and 14–28 to `work/abok_ch01_text.txt` with the local `qalib/pypdf`
+  (logging suppressed), then rendered all twenty pages with `pypdfium2` to
+  `work/abok_pNNN.png` plus `work/abok_grid1.png`–`grid5.png`. Every page was inspected before
+  writing. The book is grouped into 39 editorial units: preface + Topic 1, Topics 2–37,
+  Appendix A and Index.
+- New files: `build/abok_common.py`, `build/reader_abok.py`, `build/abok_ch01.py` and
+  `build/abokfig01.py`. Registration edits: `reader_book.py` `BOOKS["abok"]` with all 39 chapter
+  titles and `done = {1: ...}`; `books_site.py` `TRANSLATED` badge `("progress", 39, 1)` and a
+  `BOOK_SLUG` entry (the `DESC` entry already existed).
+- Unit 1 includes both prefaces and the full Topic 1 “Process Instrumentation”: measurement
+  concepts, pressure, level, flow (Reynolds equation (1-1) with ρ and μ), temperature and smart
+  instruments, eight references, acknowledgment and author note. `abokfig01.py` redraws all 12
+  printed figures — differential-pressure assembly, remote-diaphragm dP transmitter, tuning-fork
+  switch, pipe-fitting distortion, orifice pressure profile, magnetic-flowmeter principle and
+  large meters, vortex shedding, turbine meter, clamp-on ultrasonic meter, straight-tube Coriolis
+  meter and thermocouple circuits — as simplified labelled vectors with localized captions and
+  aria text. Endress+Hauser credits are retained. Source quirks (35 topics in the preface vs 37
+  in the TOC, “tubing pluggauge”, “Nobel metal thermocouples”) are recorded in the source note.
+- Preflight and build: `python build/reader_abok.py 1`, `reader_book.py abok`, `books_site.py`,
+  `make_sitemap.py`, `check_links.py` (pages 1,330, local references 38,352, broken 0).
+  `work/qa_abok_unit01.py` PASS EN/VI — 12/12 XML-valid in-bounds SVGs, `Figure 1-` / `Hình 1-`
+  captions 12/12, fig ids 1–12, 1 equation, 8 refs, 0 tables, 1 h2 / 3 h3 / 16 h4, 0 CJK /
+  bare `&` / Spanish / VI-in-EN prose, 39 TOC rows with 1 done, badge 1/39, sitemap 1,328 URLs
+  with 8 unit entries. The `books_site.py` invalid-escape `SyntaxWarning` remains pre-existing.
+- Pushed `1481d057` (531 files / 2,254 insertions). Live EN/VI deep URLs initially returned 404
+  from Pages negative caching, then 200 with correctly localized captions; both TOC rows, the
+  `1 of 39` / `1/39` catalog badges and 8 live sitemap entries were verified. **ABOK is 1/39 🟠;
+  next unit is 2 “Analytical instrumentation”, PDF pp. 29–38 / printed pp. 19–28.**

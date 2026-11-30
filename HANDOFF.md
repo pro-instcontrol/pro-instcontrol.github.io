@@ -1,15 +1,17 @@
-# HANDOFF — Campaign state 2026-11-29 (ALL BOOKS COMPLETE)
+# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 1 published)
 
-**State now (2026-11-29):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
+**State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
-11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the ongoing McMillan
-reader now **complete at 22/22 🟢**. **Live chapter HEAD `b4fd3ffb`**
-(McMillan Ch.22 “Radio frequency radiation and static electricity”: 34 source pages /
-printed pp. 616–649 including the book Glossary and Index, 4 vector figures, 3 tables,
-no body displayed equations, 4 refs).
-The new Hydrocarbon Processing reader is **complete at 19/19 🟢** (final unit pushed in
-`1559e9de`). **No further unit is queued.** All registered books, the McMillan reader and
-the Hydrocarbon Processing reader are complete.
+11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
+reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
+(final unit `1559e9de`). **Live chapter HEAD `1481d057`** is the new
+*Automation Body of Knowledge* reader, **Unit 1 at 1/39 🟠**
+(“Preface and process instrumentation”: 20 source pages / printed xv–xvii and 3–17, 12 vector
+figures, 1 equation, 0 tables, 8 refs). **Next unit: 2 “Analytical instrumentation”, PDF
+pp. 29–38 / printed pp. 19–28.** All other registered books are complete.
+Prior HEAD `b4fd3ffb` was McMillan Ch.22 “Radio frequency radiation and static electricity”
+(34 source pages / printed pp. 616–649 including the book Glossary and Index, 4 vector figures,
+3 tables, no body displayed equations, 4 refs).
 Prior HEAD `07b9dfe6` was McMillan Ch.19 “Installation of pressurized apparatus and other uses of
 the pressurization technique” (28 source pages / printed pp. 538–565, 8 vector figures, 6 tables,
 3 displayed equations, 9 refs). Before that `adb7b30e` was McMillan Ch.18 “Installations in
@@ -89,6 +91,27 @@ catalog badges IIH 8/8, Emerson 15/15, IPC 8/8, PPIC 11/11, Baumann 32/32 and Ex
 6/6 all `full`, McMillan badge 🟢 22/22 `full`; McMillan, Baumann and ExProtection EN/VI deep URLs
 **200** after Pages propagation, all TOCs list all units, `check_links.py` broken 0.
 Full tables in `report.md`.
+
+## 0.115 ABOK Unit 1 "Preface and process instrumentation" published in `1481d057`
+- New book key `abok`, slug `guide-automation-body-of-knowledge`, 511 source pages, 39 editorial
+  units (preface + Topic 1, Topics 2–37, Appendix A, Index). `reader_book.py` has all 39 titles
+  and `done = {1: ...}`; `abok_common.SLUGS` has only unit 1. `books_site.py` has the progress
+  badge `("progress", 39, 1)` and the `BOOK_SLUG` entry; the `DESC` entry already existed.
+- Source span PDF pp. 1–5 and 14–28 = printed xv–xvii and 3–17; printed p. 3 = PDF p. 14, so
+  printed page = PDF page − 11. Extracted text: `work/abok_ch01_text.txt`; page renders:
+  `work/abok_pNNN.png` and `work/abok_gridN.png`. Unit 2 starts at PDF p. 29 / printed p. 19
+  and ends at PDF p. 38 / printed p. 28; Topic 3 starts at PDF p. 39.
+- Files added: `build/abok_common.py` (shell/slug map), `build/reader_abok.py` (39-unit runner),
+  `build/abok_ch01.py` (bilingual prose), `build/abokfig01.py` (12 vector figures). The prose
+  retains source quirks: the preface says 35 topics while the TOC lists 37, plus the printed
+  “tubing pluggauge” and “Nobel metal thermocouples” spellings.
+- Build chain: `python build/reader_abok.py 1` → `reader_book.py abok` → `books_site.py` →
+  `make_sitemap.py` → `check_links.py`. QA: `work/qa_abok_unit01.py` PASS EN/VI — 12 XML-valid
+  in-bounds SVGs, localized captions/aria, fig ids 1–12, eq (1-1), 8 refs, 1 h2 / 3 h3 / 16 h4,
+  0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with 1 done, badge 1/39, sitemap 1,328 URLs
+  with 8 unit entries, `check_links.py` broken 0. Live EN/VI deep URLs initially 404 from Pages
+  negative caching, then 200; TOC rows, `1 of 39` / `1/39` badges and 8 live sitemap entries
+  verified. **ABOK is 1/39 🟠. Next: unit 2.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)
