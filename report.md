@@ -1830,8 +1830,9 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   2026-11-29: unit 1 (`6eaae39d`, front matter and indexes), 2 (`675a93ad`, 5 figures),
   3 (`ec44f350`, 6 figures), 4–5 (`be82aa2d`, 10 figures), 6–7 (`08649143`, 5 figures),
   8–9 (`0728409c`, 9 figures), 10–11 (`d65973a6`, 6 figures), 12–13 (`86f7908a`,
-  4 figures),   14 (`4bf8825a`, 6 figures and 1 table), 15 (`32470853`, 6 figures), then 16
-  (`1c683bb3`, 16 figures). **HP is 16/19 🟠; remaining units are 17–19** (P3, S–V, W).
+  4 figures), 14 (`4bf8825a`, 6 figures and 1 table), 15 (`32470853`, 6 figures), 16
+  (`1c683bb3`, 16 figures), then 17 (`de6b7349`, 8 figures). **HP is 17/19 🟠; remaining
+  units are 18–19** (S–V, W).
 - Source: `work/hp_pages.txt` (`=== PDFPAGE N ===` markers; all 19 unit titles are already in
   `BOOKS["hp"]["chapters"]`). The reader groups the 215-page alphabetical application
   directory into 19 editorial units; `build/reader_hp.py` maps unit → module and
@@ -1887,6 +1888,20 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   captions/aria, 1 h2, unique fig ids 1–16, TOC row, badge 16/19, 8 sitemap entries;
   `check_links.py` broken 0, sitemap 1,318 URLs. Pushed `1c683bb3`; live EN/VI deep URLs, TOC
   rows, `16 of 19` / `16/19` catalog badges and 8 live sitemap entries verified after
+  propagation.
+- Unit 17 (PDF pp. 175–205, `PAGES_SRC = 31`): `hp_ch17.py` integrates `hp_ch17a/b/c/d.py`
+  and `hpfig17.py` — every printed process-index entry from `Plant operations` through
+  `Sulfur complex`, including plant operations/performance/production management, FORWARD
+  scheduling, polycarbonate and polyethylene applications, production accounting and S-TMS.
+  Eight vector redrawings replace the printed diagrams and Gantt screenshot; private-use
+  glyph labels were read from page renders. A source audit corrected the continuation map:
+  printed markers occur on pp. 177, 178, 179, 184, 185, 189, 190, 197 and 198; the named
+  labels on 177/179/185/190/197/198 are kept and the bare navigation markers on
+  178/184/189 are omitted.
+- QA for unit 17: `work/qa_hp_unit.py` PASS EN/VI — 8/8 XML-valid in-bounds SVGs, localized
+  captions/aria, 1 h2, unique fig ids 1–8, TOC row, badge 17/19, 8 sitemap entries;
+  `check_links.py` broken 0, sitemap 1,320 URLs. Pushed `de6b7349`; live EN/VI deep URLs,
+  TOC rows, `17 of 19` / `17/19` catalog badges and 8 live sitemap entries verified after
   propagation.
 - Reusable QA gate: `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <badge-count>`.
   Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide

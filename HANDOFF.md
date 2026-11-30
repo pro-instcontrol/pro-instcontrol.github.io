@@ -1024,15 +1024,18 @@ TOC row present, badge 8/11. **PPIC is 8/11 🟠; Ch.9–11 remain.**
    suppliers against `work/ipc6_brief.md`, merged by `ipcfig6.py` and `ipc_ch06.py`. Remaining
    ch7–8 — source **`work/ipc_decoded.txt`** (NOT the raw dump — glyph codes). The Spanish guard
    must exclude "con" (Vietnamese "nhóm con").
-6. ~~Hydrocarbon Processing `hp` units 1–16~~ — **published** (`6eaae39d`, `675a93ad`,
+6. ~~Hydrocarbon Processing `hp` units 1–17~~ — **published** (`6eaae39d`, `675a93ad`,
    `ec44f350`, `be82aa2d`, `08649143`, `0728409c`, `d65973a6`, `86f7908a`, `4bf8825a`,
-   `32470853`, `1c683bb3`): 215-page application directory grouped into 19 editorial units,
-   73 vector figures and 1 table so far. Remaining units 17–19 (P3, S–V, W). Source `work/hp_pages.txt`;
+   `32470853`, `1c683bb3`, `de6b7349`): 215-page application directory grouped into 19
+   editorial units, 81 vector figures and 1 table so far. Remaining units 18–19 (S–V, W).
+   Source `work/hp_pages.txt`;
    runner `build/reader_hp.py`; shell/slugs `build/hp_common.py`; QA gate
    `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <book-wide-done-count>`.
    The Spanish guard allowlists the printed proper noun “Los Angeles”. For long units, use a
    figure supplier plus three prose writers with fixed `body_vi()`/`body_en()` contracts
-   (see `work/hp_ch14_brief.md`), then integrate in `hp_chNN.py`. Register Book 11 / Book 12
+   (see `work/hp_ch14_brief.md`), then integrate in `hp_chNN.py`. For unit 17, printed
+   continuation markers occur on pp. 177/178/179/184/185/189/190/197/198; keep the named
+   labels and the p. 197 marker, omit the bare navigation markers on 178/184/189. Register Book 11 / Book 12
    from the two located PDFs only when the user confirms.
 
 Per-chapter flow: survey source span + figures → delegate writing to a background agent with a

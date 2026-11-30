@@ -8348,3 +8348,26 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 - Pushed `1c683bb3` (18 files / 2,495 insertions) and status docs in `c7198ae0`. Live EN/VI
   deep URLs returned 200 after propagation, with TOC rows, `16 of 19` / `16/19` catalog badges
   and 8 live sitemap entries. **HP is 16/19 🟠; next units are 17–19.**
+
+## Session 2026-11-29 — Hydrocarbon Processing unit 17 published; book at 17/19
+- Unit 17 covers PDF pp. 175–205 (`PAGES_SRC = 31`), from `Plant operations` through
+  `Sulfur complex`. Four parallel writers against `work/hp_ch17_brief.md` produced
+  `hpfig17.py` (figs 1–8), `hp_ch17a.py` (pp. 175–182, figs 1–2), `hp_ch17b.py`
+  (pp. 183–190, figs 3–4), `hp_ch17c.py` (pp. 191–198, figs 5–7) and `hp_ch17d.py`
+  (pp. 199–205, fig 8); `hp_ch17.py` integrates the four bodies with the h2, key terms,
+  source-quirk note and copyright.
+- Eight printed diagrams/screenshots were redrawn as vector SVGs from rendered pages, including
+  the p. 187 FORWARD Gantt screenshot rendered as a legible vector panel. Private-use glyph
+  labels were read from the page images. A source audit corrected the integrator note: printed
+  continuation markers occur on pp. 177, 178, 179, 184, 185, 189, 190, 197 and 198; the named
+  labels on 177/179/185/190/197/198 are kept, while the bare navigation markers on
+  178/184/189 are omitted.
+- Preflight: 8/8 SVGs XML-valid and in bounds with localized captions/aria, 1 h2, fig ids
+  1–8, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN prose. Build chain:
+  `reader_hp.py 17`, `reader_book.py hp`, `books_site.py`, `make_sitemap.py`, `check_links.py`
+  (pages 1,322, local references 38,154, broken 0). `work/qa_hp_unit.py 17 ... 17` PASS
+  EN/VI; sitemap 1,320 URLs with 8 unit entries; catalog badge 17/19.
+- Pushed `de6b7349` (16 files / 1,666 insertions). The first live check still showed the old
+  deployment; after Pages propagation both EN/VI deep URLs returned 200 with 8 correctly
+  localized captions each, both TOC rows were present, both catalogs showed `17 of 19` /
+  `17/19`, and the live sitemap had 8 unit entries. **HP is 17/19 🟠; next units are 18–19.**
