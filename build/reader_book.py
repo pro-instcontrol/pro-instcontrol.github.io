@@ -1351,6 +1351,7 @@ BOOKS = {
             6: "ch06-control-system-documentation",
             7: "ch07-control-equipment",
             8: "ch08-discrete-input-output-devices",
+            9: "ch09-discrete-and-sequencing-control",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
