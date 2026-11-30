@@ -8276,3 +8276,26 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 - Pushed `86f7908a` (18 files / 889 insertions) and status docs in `989a6cdc`. The four live
   EN/VI deep URLs returned 200 after Pages propagation, with TOC rows, `13 of 19` / `13/19`
   catalog badges and 8 live sitemap entries per unit. **HP is 13/19 🟠; next units are 14–19.**
+
+## Session 2026-11-29 — Hydrocarbon Processing unit 14 published; book at 14/19
+- Unit 14 covers PDF pp. 106–127 (`PAGES_SRC = 22`), from `Oil movement management` through
+  `FCCU/ROC/DCC`: 13 printed entries across oil movements, olefins, controller maintenance,
+  operational excellence and OSA FCCU/ROC/DCC. Four parallel writers produced
+  `hpfig14.py` (6 figures), `hp_ch14a.py` (pp. 106–113, figures 1–4 and the p112 table),
+  `hp_ch14b.py` (pp. 114–120, figure 5 and 15 references) and `hp_ch14c.py` (pp. 121–127,
+  figure 6 and 5 references), against `work/hp_ch14_brief.md`; `hp_ch14.py` integrates them
+  with the h2, key terms, source-quirk note and copyright.
+- The printed diagrams on pp. 106, 108, 109, 111, 115 and 123 were redrawn as simplified
+  vector SVGs from rendered page images because the PDF text layer encodes their labels as
+  private-use glyphs. The unnumbered four-row Honeywell optimization hierarchy on p. 112 was
+  rendered as a bilingual table captioned Table/Bảng 14.1. All 20 reference list items stay
+  in printed order, including the 14-item Dr. Warren Huang list split from the source's
+  semicolon/period string.
+- Preflight: 6/6 SVGs XML-valid and in viewBox bounds, localized captions/aria, 1 h2,
+  sequential fig ids 1–6, 1 table, 20 references, 0 CJK / bare `&` / named entities / Spanish /
+  VI-in-EN prose. The QA guard now allowlists “Los Angeles”, a printed proper noun in the
+  FCCU/ROC/DCC reference list. Build chain: `reader_hp.py 14`, `reader_book.py hp`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py` (pages 1,316, local references 38,004,
+  broken 0). `work/qa_hp_unit.py 14 ch14-process-applications-o ... 14` PASS EN/VI;
+  sitemap 1,314 URLs with 8 unit entries; catalog badge 14/19.
+- Pushed `4bf8825a` (15 files / 1,215 insertions). **HP is 14/19 🟠; next units are 15–19.**

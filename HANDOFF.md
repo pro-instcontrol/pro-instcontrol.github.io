@@ -1024,13 +1024,16 @@ TOC row present, badge 8/11. **PPIC is 8/11 🟠; Ch.9–11 remain.**
    suppliers against `work/ipc6_brief.md`, merged by `ipcfig6.py` and `ipc_ch06.py`. Remaining
    ch7–8 — source **`work/ipc_decoded.txt`** (NOT the raw dump — glyph codes). The Spanish guard
    must exclude "con" (Vietnamese "nhóm con").
-6. ~~Hydrocarbon Processing `hp` units 1–13~~ — **published** (`6eaae39d`, `675a93ad`,
-   `ec44f350`, `be82aa2d`, `08649143`, `0728409c`, `d65973a6`, `86f7908a`): 215-page
-   application directory grouped into 19 editorial units, 45 vector figures so far. Remaining
-   units 14–19 (O, P1, P2, P3, S–V, W). Source `work/hp_pages.txt`; runner
-   `build/reader_hp.py`; shell/slugs `build/hp_common.py`; QA gate
+6. ~~Hydrocarbon Processing `hp` units 1–14~~ — **published** (`6eaae39d`, `675a93ad`,
+   `ec44f350`, `be82aa2d`, `08649143`, `0728409c`, `d65973a6`, `86f7908a`, `4bf8825a`):
+   215-page application directory grouped into 19 editorial units, 51 vector figures and
+   1 table so far. Remaining units 15–19 (P1, P2, P3, S–V, W). Source `work/hp_pages.txt`;
+   runner `build/reader_hp.py`; shell/slugs `build/hp_common.py`; QA gate
    `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <book-wide-done-count>`.
-   Register Book 11 / Book 12 from the two located PDFs only when the user confirms.
+   The Spanish guard allowlists the printed proper noun “Los Angeles”. For long units, use a
+   figure supplier plus three prose writers with fixed `body_vi()`/`body_en()` contracts
+   (see `work/hp_ch14_brief.md`), then integrate in `hp_chNN.py`. Register Book 11 / Book 12
+   from the two located PDFs only when the user confirms.
 
 Per-chapter flow: survey source span + figures → delegate writing to a background agent with a
 brief modeled on the IIH/PPIC/IPC briefs (architecture pointers, constants, QA commands) →

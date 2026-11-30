@@ -1826,28 +1826,42 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
 ## 7. Hydrocarbon Processing advanced-control handbook (new book, 19 editorial units)
 
 - Book 15 `hp` — *Hydrocarbon Processing's Advanced Process Control & Information Systems
-  Handbook* (2005, 215 PDF pages) — was registered and published in seven batches on
+  Handbook* (2005, 215 PDF pages) — was registered and published in batches on
   2026-11-29: unit 1 (`6eaae39d`, front matter and indexes), 2 (`675a93ad`, 5 figures),
   3 (`ec44f350`, 6 figures), 4–5 (`be82aa2d`, 10 figures), 6–7 (`08649143`, 5 figures),
-  8–9 (`0728409c`, 9 figures), 10–11 (`d65973a6`, 6 figures), then 12–13 (`86f7908a`,
-  4 figures). **HP is 13/19 🟠; remaining units are 14–19** (O, P1, P2, P3, S–V, W).
+  8–9 (`0728409c`, 9 figures), 10–11 (`d65973a6`, 6 figures), 12–13 (`86f7908a`,
+  4 figures), then 14 (`4bf8825a`, 6 figures and 1 table). **HP is 14/19 🟠; remaining
+  units are 15–19** (P1, P2, P3, S–V, W).
 - Source: `work/hp_pages.txt` (`=== PDFPAGE N ===` markers; all 19 unit titles are already in
   `BOOKS["hp"]["chapters"]`). The reader groups the 215-page alphabetical application
   directory into 19 editorial units; `build/reader_hp.py` maps unit → module and
   `build/hp_common.py` owns the bilingual shell and slug map. Short units use one prose
   module plus one vector figure supplier (`hpfigNN.py`); longer units split prose across
-  `hp_chNNa/b.py`. Printed web-navigation strips and sponsor banners are noted, not translated.
+  `hp_chNNa/b/c.py`. Printed web-navigation strips and sponsor banners are noted, not translated.
 - Unit 12 (PDF pp. 100–103): `hp_ch12.py`/`hp_ch12a.py` plus `hpfig12.py` — Methanol plant
   (continued label), Middle distillate pool management and MTBE; three simplified vector
   redrawings (MVC-module diagram, TOPNIR NIR chart, MTBE reactor/fractionator schematic).
   Unit 13 (PDF pp. 104–105): `hp_ch13.py`/`hp_ch13a.py` plus `hpfig13.py` — NGL plant and its
   continued portion, with one simplified vector flowsheet.
+- Unit 14 (PDF pp. 106–127, `PAGES_SRC = 22`): `hp_ch14.py` integrates `hp_ch14a/b/c.py`
+  and `hpfig14.py` — oil movement management, oil movements/blending, nine olefins entries
+  through the production optimizer, controller maintenance, operational excellence
+  operations/safety solutions and FCCU/ROC/DCC. Six vector redrawings cover the printed
+  diagrams on pp. 106, 108, 109, 111, 115 and 123; the unnumbered p. 112 Honeywell hierarchy
+  is a bilingual four-row table. The 14 printed references in the predictive-control entry,
+  1 in the production-optimizer entry and 5 in FCCU/ROC/DCC are kept in printed order.
 - QA for units 12–13: all four SVGs XML-valid, in-bounds, localized captions and aria labels;
   1 h2 per page, sequential figure ids, 0 CJK / bare `&` / named HTML entities / Spanish /
   VI-in-EN prose; `work/qa_hp_unit.py` PASS both languages; `check_links.py` broken 0,
   sitemap 1,312 URLs with 8 entries per unit; catalog badge 13/19. The four live EN/VI deep
   URLs returned 200 after Pages propagation, with TOC rows, `13 of 19` / `13/19` catalog
   badges and 8 live sitemap entries per unit.
+- QA for unit 14: `work/qa_hp_unit.py` PASS in EN and VI — 6/6 XML-valid in-bounds SVGs with
+  localized captions and aria labels, 1 table, 20 list-item references, 1 h2, unique fig ids
+  1–6, TOC row, badge 14/19, 8 sitemap entries. `check_links.py` broken 0, sitemap 1,314 URLs.
+  All figures came from the rendered source pages because the PDF text layer garbles the
+  private-use labels. The reusable Spanish guard now allowlists the printed proper noun
+  “Los Angeles” in the reference list.
 - Reusable QA gate: `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <badge-count>`.
   Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide
   done count, not the unit number.
