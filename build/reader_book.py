@@ -1353,6 +1353,7 @@ BOOKS = {
             8: "ch08-discrete-input-output-devices",
             9: "ch09-discrete-and-sequencing-control",
             10: "ch10-motor-and-drive-control",
+            11: "ch11-motion-control",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),

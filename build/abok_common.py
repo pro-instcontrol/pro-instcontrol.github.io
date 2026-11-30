@@ -34,6 +34,7 @@ SLUGS["abok"] = {
     8: "ch08-discrete-input-output-devices",
     9: "ch09-discrete-and-sequencing-control",
     10: "ch10-motor-and-drive-control",
+    11: "ch11-motion-control",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
