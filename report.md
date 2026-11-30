@@ -1973,6 +1973,27 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   Spanish / VI-in-EN prose, 39 TOC rows with 2 done, badge 2/39, 8 sitemap entries.
   `check_links.py` broken 0; sitemap 1,330 URLs. Live EN/VI deep URLs, TOC rows, `2 of 39` /
   `2/39` catalog badges and 8 live sitemap entries verified after Pages propagation.
-  **Next unit: 3 “Continuous control”, PDF pp. 39–58 / printed pp. 29–48.**
+- Unit 3 (`PAGES_SRC = 20`) was published in `477bbf8d`: Topic 3 “Continuous Control” by Harold
+  Wade, PDF pp. 39–58 / printed pp. 29–48, with printed page = PDF page − 10. It covers 3.1–3.6
+  and the author note: continuous versus discrete information, feedback-loop components, ISA-5.1
+  symbols and P&IDs, process characteristics, ideal / interactive / parallel / time-proportioning
+  PID, manual-automatic and direct/reverse action, discrete position and velocity forms, open-
+  and closed-loop tuning, lambda tuning, the relay method, intelligent trial-and-error and
+  self-tuning, then ratio, cascade, feedforward, decoupling and selector control.
+- New files: `build/abok_ch03.py` and `build/abokfig03.py`. `abokfig03.py` redraws all 17 printed
+  figures 3-1–3-17 — the feedback loop, heat-exchanger P&ID, ISA symbol matrix, step and decay
+  plots, five PID block diagrams, relay and FOPDT plots, and six P&ID/block diagrams for advanced
+  regulatory control — as labelled vectors with localized captions and aria labels. Equations
+  3-1–3-12 are reset in HTML notation (3-3 is a three-line group), Tables 3-1 and 3-2 are HTML,
+  and the six references retain the printed lower-case article title. Printed quirks such as the
+  missing space in `ISA-5.1-1984 (R1992) -Instrumentation…`, `15o` and the Figure 3-5 en dash are
+  noted in the source-note box.
+- QA for unit 3: `work/qa_abok_fig03.py` PASS for all 17 figures; `work/qa_abok_unit03.py` PASS
+  EN/VI — 17/17 XML-valid in-bounds SVGs, captions `Figure 3-` / `Hình 3-`, fig ids 1–17, eqs
+  3-1–3-12, 2 tables, 6 refs, 1 h2 / 1 h3 / 25 h4, 0 CJK / bare `&` / Spanish / VI-in-EN prose,
+  39 TOC rows with 3 done, badge 3/39, 8 sitemap entries. `check_links.py` broken 0; sitemap
+  1,332 URLs. Live EN/VI deep URLs initially 404 from Pages negative caching, then returned 200;
+  live TOC rows, `3 of 39` / `3/39` badges and 8 sitemap entries verified.
+  **Next unit: 4 “Control valves”, PDF p. 59 onward (survey the exact printed span first).**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

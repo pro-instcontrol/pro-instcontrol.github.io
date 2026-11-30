@@ -8480,3 +8480,31 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   negative caching, then 200 with correctly localized captions; both TOC rows, `2 of 39` /
   `2/39` badges and 8 live sitemap entries verified. **ABOK is 2/39 🟠; next unit is 3
   “Continuous control”, PDF pp. 39–58 / printed pp. 29–48.**
+
+## Session 2026-11-30 — Automation Body of Knowledge Unit 3 published; ABOK 3/39
+- Unit 3 covers Topic 3 “Continuous Control” by Harold Wade, PDF pp. 39–58 = printed pp. 29–48;
+  printed page = PDF page − 10 throughout. Topic 4 begins at PDF p. 59. Extracted
+  `work/abok_ch03_text.txt` with local `qalib/pypdf`, rendered all twenty pages with `pypdfium2`
+  to `work/abok_p039.png`–`abok_p058.png` plus `work/abok_ch03_grid1.png`–`grid4.png`, and viewed
+  every page against the text layer. Survey saved to `work/abok_ch03_survey.md`.
+- Added `build/abok_ch03.py` and `build/abokfig03.py`. Registration edits: `abok_common.SLUGS[3]`,
+  `reader_book.py` `done[3]`, and `books_site.py` badge `("progress", 39, 3)`.
+- The bilingual prose covers 3.1–3.6 and the author note. All 17 figures 3-1–3-17 are simplified
+  labelled vectors: the feedback loop, heat-exchanger P&ID, ISA-5.1 symbol matrix, step response,
+  five PID block diagrams, decay-ratio and FOPDT plots, relay test, ratio/cascade diagrams,
+  feedforward and generic structures, the 2x2 decoupler and the low-signal selector. Tables 3-1
+  and 3-2 are HTML; the fractions in Table 3-1 were read from the rendered page because the text
+  layer drops them. Equations 3-1–3-12 are reset in HTML, with 3-3 as a numbered three-line group.
+  Quirks retained in the source note: missing space in `ISA-5.1-1984 (R1992) -Instrumentation…`,
+  printed `15o`, lower-case “error” in reference 5, and the en dash in the Figure 3-5 caption.
+- Build chain: `python build/reader_abok.py 3`, `reader_book.py abok`, `books_site.py`,
+  `make_sitemap.py`, `check_links.py` (pages 1,334, local references 38,452, broken 0).
+  `work/qa_abok_fig03.py` PASS for all figures; `work/qa_abok_unit03.py` PASS EN/VI — 17/17
+  XML-valid in-bounds SVGs, localized captions, fig ids 1–17, eqs 3-1–3-12, 2 tables, 6 refs,
+  1 h2 / 1 h3 / 25 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with 3 done, badge
+  3/39, sitemap 1,332 URLs with 8 unit entries. The `books_site.py` invalid-escape warning
+  remains pre-existing.
+- Pushed `477bbf8d` (12 files / 1,768 insertions). Live EN/VI deep URLs initially 404 from Pages
+  negative caching, then 200 with correctly localized captions; both TOC rows, `3 of 39` /
+  `3/39` badges and 8 live sitemap entries verified. **ABOK is 3/39 🟠; next unit is 4
+  “Control valves”, PDF p. 59 onward.**

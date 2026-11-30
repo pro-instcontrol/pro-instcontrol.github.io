@@ -1,15 +1,18 @@
-# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 1 published)
+# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 3 published)
 
 **State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `d49df633`** is the new
-*Automation Body of Knowledge* reader, **Unit 2 at 2/39 🟠**
-(“Analytical instrumentation”: 10 source pages / printed pp. 19–28, 5 vector figures, Table 2-1,
-no equations, 5 refs). **Next unit: 3 “Continuous control”, PDF pp. 39–58 / printed pp. 29–48.**
+(final unit `1559e9de`). **Live chapter HEAD `477bbf8d`** is the new
+*Automation Body of Knowledge* reader, **Unit 3 at 3/39 🟠**
+(“Continuous control”: 20 source pages / printed pp. 29–48, 17 vector figures, Tables 3-1/3-2,
+12 numbered equations, 6 refs). **Next unit: 4 “Control valves”, PDF pp. 59 onward**
+(the exact printed-page span must be surveyed before writing).
 All other registered books are complete.
-Prior HEAD `1481d057` was ABOK Unit 1 “Preface and process instrumentation” (20 source pages /
+Prior HEAD `d49df633` was ABOK Unit 2 “Analytical instrumentation” (10 source pages /
+printed pp. 19–28, 5 vector figures, Table 2-1, no equations, 5 refs). Before that `1481d057`
+was ABOK Unit 1 “Preface and process instrumentation” (20 source pages /
 printed xv–xvii and 3–17, 12 vector figures, 1 equation, 8 refs); before that `b4fd3ffb` was
 McMillan Ch.22 “Radio frequency radiation and static electricity” (34 source pages / printed
 pp. 616–649 including the book Glossary and Index, 4 vector figures, 3 tables, no body displayed
@@ -132,6 +135,27 @@ Full tables in `report.md`.
   39 TOC rows with 2 done, badge 2/39, sitemap 1,330 URLs with 8 unit entries, `check_links.py`
   broken 0. Live EN/VI deep URLs, TOC rows, `2 of 39` / `2/39` badges and 8 sitemap entries
   verified after Pages propagation. **ABOK is 2/39 🟠. Next: unit 3.**
+
+## 0.117 ABOK Unit 3 "Continuous control" published in `477bbf8d`
+- Source span PDF pp. 39–58 = printed pp. 29–48; **printed page = PDF page − 10** throughout.
+  Topic 4 begins at PDF p. 59, so this unit ends at PDF p. 58. Topic by Harold Wade; printed
+  running head is `BASIC CONTINUOUS CONTROL – I`.
+- Files added: `build/abok_ch03.py`, `build/abokfig03.py`, plus `work/abok_ch03_text.txt`,
+  `work/abok_ch03_survey.md`, page renders and contact sheets, `work/qa_abok_fig03.py` and
+  `work/qa_abok_unit03.py`. Registration edits: `abok_common.SLUGS[3]`, `reader_book.py`
+  `done[3]` and `books_site.py` badge `("progress", 39, 3)`.
+- Unit 3 covers 3.1–3.6 and the author note: feedback loops, ISA-5.1/P&ID symbols, ideal /
+  interactive / parallel / discrete PID, open- and closed-loop tuning, lambda and relay methods,
+  intelligent trial-and-error, ratio / cascade / feedforward / decoupling / selector control.
+  All 17 figures 3-1–3-17 are simplified labelled vectors; both tuning tables are HTML. Equation
+  3-3 numbers a three-line group; the missing space in `ISA-5.1-1984 (R1992) -Instrumentation…`,
+  `15o`, the lower-case reference title and the Figure 3-5 en dash are retained and noted.
+- QA: `work/qa_abok_unit03.py` PASS EN/VI — 17 XML-valid in-bounds SVGs with localized captions
+  and aria, fig ids 1–17, eqs 3-1–3-12, 2 tables, 6 refs, 1 h2 / 1 h3 / 25 h4, 0 CJK / bare `&`
+  / Spanish / VI-in-EN, 39 TOC rows with 3 done, badge 3/39, sitemap 1,332 URLs with 8 unit
+  entries, `check_links.py` broken 0. Live EN/VI deep URLs initially 404 from Pages negative
+  caching, then 200; live TOC rows, `3 of 39` / `3/39` badges and 8 sitemap entries verified.
+  **ABOK is 3/39 🟠. Next: unit 4 “Control valves” — survey PDF p. 59 onward.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)
