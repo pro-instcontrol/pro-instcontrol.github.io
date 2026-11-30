@@ -680,6 +680,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch07-process-applications-f-fccu/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch08-process-applications-f-fractionator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch08-process-applications-f-fractionator/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch08-process-applications-f-fractionator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch08-process-applications-f-fractionator/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch09-process-applications-g/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch09-process-applications-g/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch09-process-applications-g/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch09-process-applications-g/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/illustrated-handbook-industrial-instrumentation-control/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/illustrated-handbook-industrial-instrumentation-control/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/illustrated-handbook-industrial-instrumentation-control/"/>
@@ -4599,6 +4611,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch07-process-applications-f-fccu/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch07-process-applications-f-fccu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch07-process-applications-f-fccu/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch08-process-applications-f-fractionator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch08-process-applications-f-fractionator/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch08-process-applications-f-fractionator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch08-process-applications-f-fractionator/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch09-process-applications-g/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch09-process-applications-g/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch09-process-applications-g/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch09-process-applications-g/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/illustrated-handbook-industrial-instrumentation-control/</loc>
