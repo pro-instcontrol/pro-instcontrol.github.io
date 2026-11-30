@@ -8253,3 +8253,26 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   Live EN/VI deep URLs, TOC rows, 22/22 full catalog badges and 8 sitemap entries verified.
   **McMillan is COMPLETE at 22/22 🟢. No further chapter is queued; new books require user
   registration/confirmation.**
+
+## Session 2026-11-29 — Hydrocarbon Processing units 1–13 published; book at 13/19
+- New book 15 `hp` — *Hydrocarbon Processing's Advanced Process Control & Information Systems
+  Handbook* (2005, 215 PDF pages, no numbered chapters) — was registered in `reader_book.py`,
+  `hp_common.py` and `books_site.py` and published as 19 editorial units matching the printed
+  alphabetical process index. Units 1–11 landed in seven batches (`6eaae39d`, `675a93ad`,
+  `ec44f350`, `be82aa2d`, `08649143`, `0728409c`, `d65973a6`); units 12–13 landed in `86f7908a`.
+- Unit 12 covers PDF pp. 100–103 (`PAGES_SRC = 4`): Methanol plant with its continued heading,
+  Middle distillate pool management and MTBE, with three simplified vector figure redrawings
+  (`hpfig12.py`, figures 12.1–12.3). Unit 13 covers PDF pp. 104–105 (`PAGES_SRC = 2`): NGL plant
+  and its continued portion, with one simplified vector flowsheet (`hpfig13.py`, figure 13.1).
+  Prose modules `hp_ch12.py`/`hp_ch12a.py` and `hp_ch13.py`/`hp_ch13a.py` keep the printed
+  licensor lines, economics figures and quirks (`stream reformer firing rates`, `S-ratio`,
+  `Rvp`, the `is` grammar in the NGL benefits line) with source-quirk notes in both languages.
+- Preflight: 4/4 SVGs XML-valid and in viewBox bounds, localized captions and aria labels,
+  0 CJK / bare `&` / named entities / Spanish. Build chain: `reader_hp.py 12/13`,
+  `reader_book.py hp`, `books_site.py`, `make_sitemap.py`, `check_links.py` (pages 1,314,
+  local references 37,954, broken 0). `work/qa_hp_unit.py` PASS for both units in EN and VI:
+  sequential unique figure ids, one h2, caption prefixes `Figure/Hình 12.x` and `13.1`,
+  TOC row present, catalog badge 13/19, 8 sitemap entries per unit; sitemap 1,312 URLs.
+- Pushed `86f7908a` (18 files / 889 insertions). GitHub raw returns 200 for the pushed unit
+  pages; the live Pages deep URLs and sitemap still showed the previous deployment on the
+  immediate check, so recheck after propagation. **HP is 13/19 🟠; next units are 14–19.**

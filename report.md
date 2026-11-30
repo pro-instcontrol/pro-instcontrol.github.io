@@ -1823,4 +1823,32 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   TOC rows, 22/22 full catalog badges and 8 sitemap entries verified. **McMillan is complete
   at 22/22 🟢; no further chapter is queued.**
 
+## 7. Hydrocarbon Processing advanced-control handbook (new book, 19 editorial units)
+
+- Book 15 `hp` — *Hydrocarbon Processing's Advanced Process Control & Information Systems
+  Handbook* (2005, 215 PDF pages) — was registered and published in seven batches on
+  2026-11-29: unit 1 (`6eaae39d`, front matter and indexes), 2 (`675a93ad`, 5 figures),
+  3 (`ec44f350`, 6 figures), 4–5 (`be82aa2d`, 10 figures), 6–7 (`08649143`, 5 figures),
+  8–9 (`0728409c`, 9 figures), 10–11 (`d65973a6`, 6 figures), then 12–13 (`86f7908a`,
+  4 figures). **HP is 13/19 🟠; remaining units are 14–19** (O, P1, P2, P3, S–V, W).
+- Source: `work/hp_pages.txt` (`=== PDFPAGE N ===` markers; all 19 unit titles are already in
+  `BOOKS["hp"]["chapters"]`). The reader groups the 215-page alphabetical application
+  directory into 19 editorial units; `build/reader_hp.py` maps unit → module and
+  `build/hp_common.py` owns the bilingual shell and slug map. Short units use one prose
+  module plus one vector figure supplier (`hpfigNN.py`); longer units split prose across
+  `hp_chNNa/b.py`. Printed web-navigation strips and sponsor banners are noted, not translated.
+- Unit 12 (PDF pp. 100–103): `hp_ch12.py`/`hp_ch12a.py` plus `hpfig12.py` — Methanol plant
+  (continued label), Middle distillate pool management and MTBE; three simplified vector
+  redrawings (MVC-module diagram, TOPNIR NIR chart, MTBE reactor/fractionator schematic).
+  Unit 13 (PDF pp. 104–105): `hp_ch13.py`/`hp_ch13a.py` plus `hpfig13.py` — NGL plant and its
+  continued portion, with one simplified vector flowsheet.
+- QA for units 12–13: all four SVGs XML-valid, in-bounds, localized captions and aria labels;
+  1 h2 per page, sequential figure ids, 0 CJK / bare `&` / named HTML entities / Spanish /
+  VI-in-EN prose; `work/qa_hp_unit.py` PASS both languages; `check_links.py` broken 0,
+  sitemap 1,312 URLs with 8 entries per unit; catalog badge 13/19. Live deep URLs were still
+  propagating at check time (raw GitHub 200 for pushed files), so recheck after Pages catches up.
+- Reusable QA gate: `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <badge-count>`.
+  Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide
+  done count, not the unit number.
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
