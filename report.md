@@ -1861,7 +1861,8 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   1–6, TOC row, badge 14/19, 8 sitemap entries. `check_links.py` broken 0, sitemap 1,314 URLs.
   All figures came from the rendered source pages because the PDF text layer garbles the
   private-use labels. The reusable Spanish guard now allowlists the printed proper noun
-  “Los Angeles” in the reference list.
+  “Los Angeles” in the reference list. Pushed `4bf8825a`; live EN/VI deep URLs, TOC rows,
+  `14 of 19` / `14/19` catalog badges and 8 live sitemap entries verified after propagation.
 - Reusable QA gate: `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <badge-count>`.
   Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide
   done count, not the unit number.

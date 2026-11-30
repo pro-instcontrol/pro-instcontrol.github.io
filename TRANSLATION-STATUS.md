@@ -8298,4 +8298,6 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   `books_site.py`, `make_sitemap.py`, `check_links.py` (pages 1,316, local references 38,004,
   broken 0). `work/qa_hp_unit.py 14 ch14-process-applications-o ... 14` PASS EN/VI;
   sitemap 1,314 URLs with 8 unit entries; catalog badge 14/19.
-- Pushed `4bf8825a` (15 files / 1,215 insertions). **HP is 14/19 🟠; next units are 15–19.**
+- Pushed `4bf8825a` (15 files / 1,215 insertions) and status docs in `ca9368cb`. Live EN/VI
+  deep URLs returned 200, with TOC rows, `14 of 19` / `14/19` catalog badges and 8 live sitemap
+  entries. **HP is 14/19 🟠; next units are 15–19.**
