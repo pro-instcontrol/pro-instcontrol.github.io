@@ -1345,6 +1345,7 @@ BOOKS = {
         "done": {
             1: "ch01-preface-and-process-instrumentation",
             2: "ch02-analytical-instrumentation",
+            3: "ch03-continuous-control",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
