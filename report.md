@@ -2132,4 +2132,35 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 9 “Discrete and sequencing control”; survey PDF p. 122 / printed p. 117
   onward before writing.**
 
+- Unit 9 (`PAGES_SRC = 16`) was published in `ef865637`: Topic 9 “Discrete and Sequencing
+  Control” by Bob Kretschmann and Jim Christensen, PDF pp. 122–137 / printed pp. 117–132.
+  From this topic onward **printed page = PDF page − 5** (Unit 8 used − 6); PDF p. 138 /
+  printed p. 133 starts Topic 10. The unit covers 9.1–9.7: PLC functional structure and
+  hardware/port descriptions, system-description information flow, selection criteria for
+  the main processing unit and the human-machine interface, and all eight IEC 61131
+  programming-language subsections with their SFC, IL, ST, ladder and FBD figures and
+  application examples. Thirteen reference lines and both author bios are retained.
+- New files: `build/abok_ch09.py` and `build/abokfig09.py`, produced by two parallel writers
+  against a fixed `fig_f901()`–`fig_f912()` contract. The twelve vector figures redraw the
+  PLC block/hardware/port diagrams, information flow, SFC editor, IL and ST code listings,
+  ladder and FBD screenshots, and the three application examples, keeping printed code and
+  callouts verbatim. Table 9-1 (main processing unit selection) and Table 9-2 (HMI selection)
+  are localized HTML tables; there are no numbered equations. The source-note box carries
+  the offset change, the trailing period in `9.4.4. Alarms`, unhyphenated `human machine
+  interface` beside `Human-Machine Interface`, `IEC 61131` / `IEC 1131`, `PADT`,
+  `ANSI/ISA-77.44.01 &.02-1995`, `Manual over-ride`, the Figure 9-4 `contactor` and
+  `Specifications , need` quirks, inconsistent `▪` spacing, `get/put`, `two out of three`,
+  `on-line/off-line`, the language list and the printed bio oddities. The survey/brief were
+  corrected from eleven to twelve port definitions after the figure writer verified all
+  printed rows.
+- QA for unit 9: `work/qa_abok_fig09.py` PASS for all 12 figures; `work/qa_abok_unit09.py`
+  PASS EN/VI — 12/12 XML-valid in-bounds SVGs, captions `Figure 9-` / `Hình 9-`, fig ids 1–12,
+  2 tables, 0 equations, 13 refs, 1 h2 / 1 h3 / 26 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN prose, 39 TOC rows with 9 done, badge 9/39, 8 sitemap entries. `check_links.py`
+  broken 0; sitemap 1,344 URLs. Live EN/VI deep URLs initially 404 from Pages negative
+  caching, then returned 200 with correct localized captions and both source notes; live
+  TOC rows, `9 of 39` / `9/39` badges and 8 live sitemap entries verified.
+  **Next unit: 10 “Motor and drive control”; survey PDF p. 138 / printed p. 133 onward
+  before writing (title to confirm from the source).**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

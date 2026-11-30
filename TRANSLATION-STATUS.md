@@ -8676,3 +8676,37 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   both TOC rows, `8 of 39` / `8/39` badges and 8 live sitemap entries verified. **ABOK is
   8/39 🟠; next unit is 9 “Discrete and sequencing control”, PDF p. 122 / printed p. 117
   onward.**
+
+## Session 2026-11-30 — Automation Body of Knowledge Unit 9 published; ABOK 9/39
+- Unit 9 covers Topic 9 “Discrete and Sequencing Control” by Bob Kretschmann and Jim
+  Christensen, PDF pp. 122–137 = printed pp. 117–132. The offset changes from printed = PDF − 6
+  to **PDF − 5**; PDF p. 138 / printed p. 133 starts Topic 10. Extracted
+  `work/abok_ch09_text.txt` with local `qalib/pypdf`, rendered all sixteen pages with
+  `pypdfium2` to `work/abok_p122.png`–`abok_p137.png` plus `work/abok_ch09_grid1.png`, and
+  viewed every page. Survey saved to `work/abok_ch09_survey.md`; writer contract saved to
+  `work/abok_ch09_brief.md`. The port-definition count for Figure 9-3 was corrected from
+  eleven to twelve after the figure writer verified all printed rows.
+- Added `build/abok_ch09.py` and `build/abokfig09.py` from two parallel writers against a
+  fixed `fig_f901()`–`fig_f912()` contract. Registration edits: `abok_common.SLUGS[9]`,
+  `reader_book.py` `done[9]`, and `books_site.py` badge `("progress", 39, 9)`.
+- The bilingual prose covers 9.1–9.7, 9.2.1, 9.4.1–9.4.7, 9.5.1–9.5.2, 9.6.1–9.6.8 and both
+  author bios: PLC functional structure and hardware/port descriptions, information flow,
+  MPU and HMI selection criteria, IEC 61131 languages and scan cycle, I/O processing,
+  interlocks and alarms, and the SFC/IL/ST/ladder/FBD examples. Twelve figures are simplified
+  labelled vectors with printed code and callouts retained. Tables 9-1 and 9-2 are localized
+  HTML tables; there are no equations. Thirteen reference lines are retained. The source-note
+  box carries the offset change, `9.4.4. Alarms` with its trailing period, hyphenation
+  variants, `IEC 61131` / `IEC 1131`, `PADT`, `ANSI/ISA-77.44.01 &.02-1995`,
+  `Manual over-ride`, Figure 9-4 quirks, inconsistent `▪` spacing and the printed bio oddities.
+- Build chain: `python build/reader_abok.py 9`, `reader_book.py abok`, `books_site.py`,
+  `make_sitemap.py`, `check_links.py` (pages 1,346, local references 38,752, broken 0).
+  `work/qa_abok_fig09.py` PASS for all figures; `work/qa_abok_unit09.py` PASS EN/VI — 12/12
+  XML-valid in-bounds SVGs, localized captions, fig ids 1–12, 2 tables, 0 equations, 13 refs,
+  1 h2 / 1 h3 / 26 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with 9 done,
+  badge 9/39, sitemap 1,344 URLs with 8 unit entries. The `books_site.py` invalid-escape
+  warning remains pre-existing.
+- Pushed `ef865637` (12 files / 1,950 insertions). Live EN/VI deep URLs initially 404 from
+  Pages negative caching, then 200 with correctly localized captions and both source notes;
+  both TOC rows, `9 of 39` / `9/39` badges and 8 live sitemap entries verified. **ABOK is
+  9/39 🟠; next unit is 10 “Motor and drive control”, PDF p. 138 / printed p. 133 onward
+  (confirm the title from the source).**

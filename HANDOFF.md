@@ -1,16 +1,18 @@
-# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 8 published)
+# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 9 published)
 
 **State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `fcea673e`** is the new
-*Automation Body of Knowledge* reader, **Unit 8 at 8/39 🟠**
-(“Discrete input/output devices and general manufacturing measurements”: 13 source pages /
-printed pp. 103–115, 4 vector figures, Equation 8-1, 12 refs). **Next unit: 9 “Discrete and
-sequencing control”, PDF p. 122 / printed p. 117 onward (survey exact span before writing).**
+(final unit `1559e9de`). **Live chapter HEAD `ef865637`** is the new
+*Automation Body of Knowledge* reader, **Unit 9 at 9/39 🟠**
+(“Discrete and sequencing control”: 16 source pages / printed pp. 117–132, 12 vector figures,
+2 tables, no equations, 13 refs). **Next unit: 10 “Motor and drive control”, PDF p. 138 /
+printed p. 133 onward (survey exact span and confirm the title before writing).**
 All other registered books are complete.
-Prior HEAD `7ff7c256` was ABOK Unit 7 “Control equipment” (12 source pages /
+Prior HEAD `fcea673e` was ABOK Unit 8 “Discrete input/output devices and general manufacturing
+measurements” (13 source pages / printed pp. 103–115, 4 vector figures, Equation 8-1, 12 refs).
+Before that `7ff7c256` was ABOK Unit 7 “Control equipment” (12 source pages /
 printed pp. 89–100, 5 vector figures, no numbered tables or equations, 3 refs).
 Before that `115c2571` was ABOK Unit 6 “Control system documentation” (14 source pages /
 printed pp. 75–88, 13 vector figures, no numbered tables or equations, 2 refs).
@@ -310,6 +312,35 @@ Full tables in `report.md`.
   localized captions and both source notes; live TOC rows, `8 of 39` / `8/39` badges and
   8 sitemap entries verified. **ABOK is 8/39 🟠. Next: unit 9 “Discrete and sequencing
   control”, PDF p. 122 / printed p. 117 onward.**
+
+## 0.123 ABOK Unit 9 "Discrete and sequencing control" published in `ef865637`
+- Source span PDF pp. 122–137 = printed pp. 117–132. **Printed page = PDF page − 5** from this
+  topic onward (Unit 8 used − 6). PDF p. 138 / printed p. 133 starts Topic 10. Topic by Bob
+  Kretschmann and Jim Christensen; running head `BASIC DISCRETE, SEQUENCING, AND
+  MANUFACTURING CONTROL – II`.
+- Files added: `build/abok_ch09.py`, `build/abokfig09.py`, plus `work/abok_ch09_text.txt`,
+  `work/abok_ch09_survey.md`, `work/abok_ch09_brief.md`, page renders and contact sheet,
+  `work/qa_abok_fig09.py` and `work/qa_abok_unit09.py`. Registration edits:
+  `abok_common.SLUGS[9]`, `reader_book.py` `done[9]` and `books_site.py` badge
+  `("progress", 39, 9)`.
+- Unit 9 covers 9.1–9.7 (including 9.2.1, 9.4.1–9.4.7, 9.5.1–9.5.2 and 9.6.1–9.6.8) and both
+  author bios: PLC functional structure and hardware/port descriptions, the system-description
+  information flow, MPU and HMI selection criteria, IEC 61131 languages, scan cycle, I/O
+  processing, interlocks, alarms and the SFC/IL/ST/ladder/FBD examples. The twelve figures are
+  simplified labelled vectors with printed code and callouts retained. Table 9-1 and Table 9-2
+  are localized HTML tables; there are no equations. Thirteen reference lines are retained.
+  The source-note box carries the offset change, `9.4.4. Alarms` with its trailing period,
+  hyphenation variants, `IEC 61131` / `IEC 1131`, `PADT`, `ANSI/ISA-77.44.01 &.02-1995`,
+  `Manual over-ride`, Figure 9-4 quirks, inconsistent `▪` spacing and the printed bio oddities.
+  The survey and brief were corrected from eleven to twelve port definitions for Figure 9-3.
+- QA: `work/qa_abok_fig09.py` PASS for all 12 figures; `work/qa_abok_unit09.py` PASS EN/VI —
+  12 XML-valid in-bounds SVGs, localized captions, fig ids 1–12, 2 tables, 0 equations,
+  13 refs, 1 h2 / 1 h3 / 26 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with
+  9 done, badge 9/39, sitemap 1,344 URLs with 8 unit entries, `check_links.py` broken 0.
+  Live EN/VI deep URLs initially 404 from Pages negative caching, then 200 with correctly
+  localized captions and both source notes; live TOC rows, `9 of 39` / `9/39` badges and
+  8 sitemap entries verified. **ABOK is 9/39 🟠. Next: unit 10 “Motor and drive control”,
+  PDF p. 138 / printed p. 133 onward (confirm the title from the source).**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)
