@@ -1830,8 +1830,8 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   2026-11-29: unit 1 (`6eaae39d`, front matter and indexes), 2 (`675a93ad`, 5 figures),
   3 (`ec44f350`, 6 figures), 4–5 (`be82aa2d`, 10 figures), 6–7 (`08649143`, 5 figures),
   8–9 (`0728409c`, 9 figures), 10–11 (`d65973a6`, 6 figures), 12–13 (`86f7908a`,
-  4 figures), 14 (`4bf8825a`, 6 figures and 1 table), then 15 (`32470853`, 6 figures).
-  **HP is 15/19 🟠; remaining units are 16–19** (P2, P3, S–V, W).
+  4 figures),   14 (`4bf8825a`, 6 figures and 1 table), 15 (`32470853`, 6 figures), then 16
+  (`1c683bb3`, 16 figures). **HP is 16/19 🟠; remaining units are 17–19** (P3, S–V, W).
 - Source: `work/hp_pages.txt` (`=== PDFPAGE N ===` markers; all 19 unit titles are already in
   `BOOKS["hp"]["chapters"]`). The reader groups the 215-page alphabetical application
   directory into 19 editorial units; `build/reader_hp.py` maps unit → module and
@@ -1875,6 +1875,17 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   `check_links.py` broken 0, sitemap 1,316 URLs. Pushed `32470853`; live EN/VI deep URLs, TOC
   rows, `15 of 19` / `15/19` catalog badges and 8 live sitemap entries verified after
   propagation.
+- Unit 16 (PDF pp. 143–174, `PAGES_SRC = 32`): `hp_ch16.py` integrates `hp_ch16a/b/c/d.py`
+  and the merged `hpfig16.py` registry — all `Plant information`, `Plant information
+  integration` and `Plant information management` entries (benchmarking, alarms, critical
+  conditions, data reconciliation, chemical/KPI/inventory management, GERA/GPC/RESOLUTION/
+  ProcessNet tools, ERP/SCM/CRM integration and Exaquantum PIMS). Sixteen vector redrawings
+  replace printed diagrams/dashboards/screenshots; the p. 169 product photograph is not
+  redrawn and numbering stays contiguous through the p. 173 PIMS architecture. All printed
+  `continued` headings are restored.
+- QA for unit 16: `work/qa_hp_unit.py` PASS EN/VI — 16/16 XML-valid in-bounds SVGs, localized
+  captions/aria, 1 h2, unique fig ids 1–16, TOC row, badge 16/19, 8 sitemap entries;
+  `check_links.py` broken 0, sitemap 1,318 URLs. Pushed `1c683bb3`.
 - Reusable QA gate: `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <badge-count>`.
   Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide
   done count, not the unit number.

@@ -8323,3 +8323,26 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 - Pushed `32470853` (15 files / 991 insertions) and status docs in `d5960c72`. Live EN/VI
   deep URLs returned 200 after propagation, with TOC rows, `15 of 19` / `15/19` catalog badges
   and 8 live sitemap entries. **HP is 15/19 🟠; next units are 16–19.**
+
+## Session 2026-11-29 — Hydrocarbon Processing unit 16 published; book at 16/19
+- Unit 16 covers PDF pp. 143–174 (`PAGES_SRC = 32`): every `Plant information`,
+  `Plant information integration` and `Plant information management` entry from
+  operational-performance benchmarking through Exaquantum/Batch. Six parallel writers
+  against `work/hp_ch16_brief.md` produced `hpfig16_a.py` (figs 1–8), `hpfig16_b.py`
+  (figs 9–16), four prose modules `hp_ch16a…d.py`, and `hpfig16.py` merged the two figure
+  registries into one `fig_f16N()` namespace; `hp_ch16.py` integrated the four bodies.
+- Sixteen printed diagrams/dashboards/screenshots were redrawn from the page images because
+  their labels are garbled in the text layer. The p. 169 product photograph was deliberately
+  not redrawn; figure numbering stays contiguous through the p. 173 Exaquantum PIMS
+  architecture. Printed `continued` headings on pp. 144, 149, 156, 158, 160, 162, 164, 170,
+  172 and 174 were restored as separate bold labels.
+- A figure-number mismatch in the initial brief (supplier B's p155/p157 figures were
+  initially assigned to the wrong prose range) was corrected before build: supplier B owns
+  figures 9 (p155) and 10 (p157), prose C owns figures 11–14 (pp159–166), prose D owns
+  figures 15–16 (pp167/p173).
+- Preflight: 16/16 SVGs XML-valid and in bounds with localized captions/aria, 1 h2, fig ids
+  1–16, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN prose. Build chain:
+  `reader_hp.py 16`, `reader_book.py hp`, `books_site.py`, `make_sitemap.py`, `check_links.py`
+  (pages 1,320, local references 38,104, broken 0). `work/qa_hp_unit.py 16 ... 16` PASS
+  EN/VI; sitemap 1,318 URLs with 8 unit entries; catalog badge 16/19.
+- Pushed `1c683bb3` (18 files / 2,495 insertions). **HP is 16/19 🟠; next units are 17–19.**
