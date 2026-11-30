@@ -36,6 +36,8 @@ SLUGS["hp"] = {
     9: "ch09-process-applications-g",
     10: "ch10-process-applications-h",
     11: "ch11-process-applications-l",
+    12: "ch12-process-applications-m",
+    13: "ch13-process-applications-n",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
