@@ -4,13 +4,15 @@
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `c870fdae`** is the new
-*Automation Body of Knowledge* reader, **Unit 4 at 4/39 🟠**
-(“Control valves”: 11 source pages / printed pp. 49–59, 9 vector figures, one unnumbered
-Cv equation, 6 refs). **Next unit: 5 “Analog communications”, PDF pp. 70–84 /
-printed pp. 61–74** (Topic 6 starts at printed p. 75; survey exact span before writing).
+(final unit `1559e9de`). **Live chapter HEAD `fea89871`** is the new
+*Automation Body of Knowledge* reader, **Unit 5 at 5/39 🟠**
+(“Analog communications”: 13 source pages / printed pp. 61–73, 9 vector figures,
+4 HTML tables, numbered Equation 5-1, 2 refs). **Next unit: 6 “Control system
+documentation”, PDF p. 83 / printed p. 75 onward (survey exact span before writing).**
 All other registered books are complete.
-Prior HEAD `477bbf8d` was ABOK Unit 3 “Continuous control” (20 source pages /
+Prior HEAD `c870fdae` was ABOK Unit 4 “Control valves” (11 source pages /
+printed pp. 49–59, 9 vector figures, one unnumbered Cv equation, 6 refs).
+Before that `477bbf8d` was ABOK Unit 3 “Continuous control” (20 source pages /
 printed pp. 29–48, 17 vector figures, Tables 3-1/3-2, 12 numbered equations, 6 refs).
 Before that `d49df633` was ABOK Unit 2 “Analytical instrumentation” (10 source pages /
 printed pp. 19–28, 5 vector figures, Table 2-1, no equations, 5 refs). Before that `1481d057`
@@ -179,7 +181,37 @@ Full tables in `report.md`.
   badge 4/39, sitemap 1,334 URLs with 8 unit entries, `check_links.py` broken 0. Live EN/VI deep
   URLs initially 404 from Pages negative caching, then 200; live TOC rows, `4 of 39` / `4/39`
   badges and 8 sitemap entries verified. **ABOK is 4/39 🟠. Next: unit 5 “Analog
-  communications”, PDF pp. 70–84 / printed pp. 61–74.**
+  communications”; the Unit 5 survey corrected the span to PDF pp. 70–82 / printed pp. 61–74.**
+
+## 0.119 ABOK Unit 5 "Analog communications" published in `fea89871`
+- Source span PDF pp. 70–82 = printed pp. 61–73; **printed page = PDF page − 9** from this
+  topic onward (Topic 4 used − 10). Printed pp. 60 and 74 are both absent; Topic 6 starts at
+  PDF p. 83 / printed p. 75. The earlier 70–84 / 61–74 pointer was corrected by the survey.
+  Topic by Richard Caro and Lawrence (Larry) M. Thompson.
+- Files added: `build/abok_ch05.py`, `build/abokfig05.py`, plus `work/abok_ch05_text.txt`,
+  `work/abok_ch05_survey.md`, page renders and contact sheets, `work/qa_abok_fig05.py` and
+  `work/qa_abok_unit05.py`. Registration edits: `abok_common.SLUGS[5]`, `reader_book.py`
+  `done[5]` and `books_site.py` badge `("progress", 39, 5)`.
+- Unit 5 covers 5.1–5.7 and both author bios: self-actuating controllers, 3–15 psig /
+  20–100 kPa pneumatic transmission, 4–20 mA DC versus 10–50 mA, live zero, two-wire loops,
+  I/P conversion, HART, zero suppression and elevation, wet legs, voice channels, binary
+  codes, weighted-resistor and R-2R D/A networks, successive approximation and flash A/D.
+  All 9 figures are simplified labelled vectors; Tables 5-1–5-4 are HTML (Table 5-1 keeps the
+  four split bit columns plus the unlabeled reduced-fraction column). Equation 5-1 is
+  numbered and retains the printed denominator “No. of bits.” Two standards are referenced.
+  Source quirks include the offset change, missing printed pp. 60 and 74, the `0000 = -8/8`
+  mapping in Table 5-3, the missing apostrophe in the Table 5-4 header, the 1975-versus-1982
+  standard citations, `3 KHz`, `error inherent`, `Switch = 1, 5V`, 4–6 V, 90 VDC ringing at
+  ~20/s and 600 ohms (500 in some cases).
+- QA: `work/qa_abok_fig05.py` PASS for all 9 figures; `work/qa_abok_unit05.py` PASS EN/VI —
+  9 XML-valid in-bounds SVGs, localized captions, fig ids 1–9, 4 tables, eq 5-1, 2 refs,
+  1 h2 / 1 h3 / 21 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with 5 done,
+  badge 5/39, sitemap 1,336 URLs with 8 unit entries, `check_links.py` broken 0. A QA catch
+  fixed an unreachable EN return in `_source_note()` that had rendered `None` on the English
+  page. Live EN/VI deep URLs initially 404 from Pages negative caching, then 200 with
+  localized captions and both source notes; live TOC rows, `5 of 39` / `5/39` badges and
+  8 sitemap entries verified. **ABOK is 5/39 🟠. Next: unit 6 “Control system
+  documentation”, PDF p. 83 / printed p. 75 onward.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)

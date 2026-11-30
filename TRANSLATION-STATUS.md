@@ -8535,4 +8535,37 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 - Pushed `c870fdae` (12 files / 866 insertions). Live EN/VI deep URLs initially 404 from Pages
   negative caching, then 200 with correctly localized captions; both TOC rows, `4 of 39` /
   `4/39` badges and 8 live sitemap entries verified. **ABOK is 4/39 🟠; next unit is 5
-  “Analog communications”, PDF pp. 70–84 / printed pp. 61–74.**
+  “Analog communications”; the Unit 5 survey corrected the span to PDF pp. 70–82 /
+  printed pp. 61–74.**
+
+## Session 2026-11-30 — Automation Body of Knowledge Unit 5 published; ABOK 5/39
+- Unit 5 covers Topic 5 “Analog Communications” by Richard Caro and Lawrence (Larry) M.
+  Thompson, PDF pp. 70–82 = printed pp. 61–73. The offset changes here to printed page =
+  PDF page − 9 (Topic 4 used − 10); printed pp. 60 and 74 are absent, and Topic 6 starts at
+  PDF p. 83 / printed p. 75. Extracted `work/abok_ch05_text.txt`, rendered all thirteen pages
+  with `pypdfium2` to `work/abok_p070.png`–`abok_p082.png` plus `work/abok_ch05_grid1.png`–
+  `grid3.png`, and viewed every page. Survey saved to `work/abok_ch05_survey.md`.
+- Added `build/abok_ch05.py` and `build/abokfig05.py`. Registration edits:
+  `abok_common.SLUGS[5]`, `reader_book.py` `done[5]`, and `books_site.py` badge
+  `("progress", 39, 5)`.
+- The bilingual prose covers 5.1–5.7 and both author bios. All 9 figures are simplified
+  labelled vectors: self-actuating controller, pneumatic and electronic analog transmission,
+  a two-wire loop, a wet leg, weighted-resistor and R-2R D/A networks, successive approximation
+  and flash A/D. Tables 5-1–5-4 are HTML; Table 5-1 separates the four bit columns and keeps
+  the unlabeled reduced-fraction column. Equation 5-1 is numbered and retains the printed
+  “No. of bits” denominator. Two standards are referenced, and the source-note box carries the
+  offset change, missing printed pages, `0000 = -8/8`, the missing apostrophe in the Table 5-4
+  header, the 1975-versus-1982 citation difference, `3 KHz`, `error inherent`, `Switch = 1, 5V`,
+  4–6 V, 90 VDC ringing and 600 ohms (500 in some cases).
+- Build chain: `python build/reader_abok.py 5`, `reader_book.py abok`, `books_site.py`,
+  `make_sitemap.py`, `check_links.py` (pages 1,338, local references 38,552, broken 0).
+  `work/qa_abok_fig05.py` PASS for all figures; `work/qa_abok_unit05.py` PASS EN/VI — 9/9
+  XML-valid in-bounds SVGs, localized captions, fig ids 1–9, 4 tables, eq (5-1), 2 refs,
+  1 h2 / 1 h3 / 21 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with 5 done,
+  badge 5/39, sitemap 1,336 URLs with 8 unit entries. QA caught an unreachable English
+  return in `_source_note()` that had rendered `None`; it was dedented and both source notes
+  were confirmed present. The `books_site.py` invalid-escape warning remains pre-existing.
+- Pushed `fea89871` (12 files / 1,081 insertions). Live EN/VI deep URLs initially 404 from
+  Pages negative caching, then 200 with correctly localized captions and both source notes;
+  both TOC rows, `5 of 39` / `5/39` badges and 8 live sitemap entries verified. **ABOK is
+  5/39 🟠; next unit is 6 “Control system documentation”, PDF p. 83 / printed p. 75 onward.**

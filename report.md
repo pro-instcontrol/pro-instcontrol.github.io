@@ -2014,6 +2014,37 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   VI-in-EN prose, 39 TOC rows with 4 done, badge 4/39, 8 sitemap entries. `check_links.py`
   broken 0; sitemap 1,334 URLs. Live EN/VI deep URLs initially 404 from Pages negative caching,
   then returned 200; live TOC rows, `4 of 39` / `4/39` badges and 8 sitemap entries verified.
-  **Next unit: 5 “Analog communications”, PDF pp. 70–84 / printed pp. 61–74.**
+  **Next unit: 5 “Analog communications”; the Unit 5 survey corrected the span to PDF pp.
+  70–82 / printed pp. 61–74.**
+
+- Unit 5 (`PAGES_SRC = 13`) was published in `fea89871`: Topic 5 “Analog Communications” by
+  Richard Caro and Lawrence (Larry) M. Thompson, PDF pp. 70–82 / printed pp. 61–73. From this
+  topic onward **printed page = PDF page − 9** rather than − 10. Printed pp. 60 and 74 are
+  absent from the file; Topic 6 starts at PDF p. 83 / printed p. 75. The earlier 70–84 /
+  61–74 pointer was corrected by the survey before writing. The unit covers 5.1–5.7 and both
+  author bios: self-actuating controllers, pneumatic transmission at 3–15 psig / 20–100 kPa,
+  4–20 mA DC versus 10–50 mA, live zero, two-wire loops, I/P conversion, HART, zero
+  suppression and elevation, wet legs, voice channels, binary codes, weighted-resistor and
+  R-2R D/A networks, successive approximation and flash A/D conversion.
+- New files: `build/abok_ch05.py` and `build/abokfig05.py`. The nine vector figures 5-1–5-9
+  redraw the self-actuating controller, pneumatic and electronic transmission loops, a
+  loop-powered two-wire circuit, the wet leg, the weighted-resistor and R-2R networks, the
+  successive-approximation blocks and the flash A/D ladder/comparators, with localized
+  captions and aria labels. Tables 5-1–5-4 are transcribed as HTML: Table 5-1 keeps four
+  separate bit columns, decimal, sixteenths and the unlabeled reduced-fraction column;
+  Equation 5-1 is numbered and keeps the printed “No. of bits” denominator. Two standards
+  are referenced. The source-note box records all of the above quirks plus `3 KHz`,
+  `error inherent`, `Switch = 1, 5V`, 4–6 V, 90 VDC ringing about 20 times a second and
+  600 ohms (500 in some cases).
+- QA for unit 5: `work/qa_abok_fig05.py` PASS for all 9 figures; `work/qa_abok_unit05.py`
+  PASS EN/VI — 9/9 XML-valid in-bounds SVGs, captions `Figure 5-` / `Hình 5-`, fig ids 1–9,
+  4 tables, equation (5-1), 2 refs, 1 h2 / 1 h3 / 21 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN prose, 39 TOC rows with 5 done, badge 5/39, 8 sitemap entries. `check_links.py`
+  broken 0; sitemap 1,336 URLs. QA caught an unreachable English return in `_source_note()`
+  that had inserted `None` into the EN page; it was dedented before the final build. Live
+  EN/VI deep URLs initially 404 from Pages negative caching, then returned 200; live TOC
+  rows, `5 of 39` / `5/39` badges and 8 sitemap entries verified.
+  **Next unit: 6 “Control system documentation”, PDF p. 83 / printed p. 75 onward — survey
+  exact span before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
