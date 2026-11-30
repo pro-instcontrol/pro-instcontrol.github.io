@@ -1885,7 +1885,9 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   `continued` headings are restored.
 - QA for unit 16: `work/qa_hp_unit.py` PASS EN/VI — 16/16 XML-valid in-bounds SVGs, localized
   captions/aria, 1 h2, unique fig ids 1–16, TOC row, badge 16/19, 8 sitemap entries;
-  `check_links.py` broken 0, sitemap 1,318 URLs. Pushed `1c683bb3`.
+  `check_links.py` broken 0, sitemap 1,318 URLs. Pushed `1c683bb3`; live EN/VI deep URLs, TOC
+  rows, `16 of 19` / `16/19` catalog badges and 8 live sitemap entries verified after
+  propagation.
 - Reusable QA gate: `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <badge-count>`.
   Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide
   done count, not the unit number.
