@@ -1350,6 +1350,7 @@ BOOKS = {
             5: "ch05-analog-communications",
             6: "ch06-control-system-documentation",
             7: "ch07-control-equipment",
+            8: "ch08-discrete-input-output-devices",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
