@@ -30,6 +30,7 @@ SLUGS["abok"] = {
     4: "ch04-control-valves",
     5: "ch05-analog-communications",
     6: "ch06-control-system-documentation",
+    7: "ch07-control-equipment",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
