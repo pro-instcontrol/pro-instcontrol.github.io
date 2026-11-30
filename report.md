@@ -1845,8 +1845,9 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
 - QA for units 12–13: all four SVGs XML-valid, in-bounds, localized captions and aria labels;
   1 h2 per page, sequential figure ids, 0 CJK / bare `&` / named HTML entities / Spanish /
   VI-in-EN prose; `work/qa_hp_unit.py` PASS both languages; `check_links.py` broken 0,
-  sitemap 1,312 URLs with 8 entries per unit; catalog badge 13/19. Live deep URLs were still
-  propagating at check time (raw GitHub 200 for pushed files), so recheck after Pages catches up.
+  sitemap 1,312 URLs with 8 entries per unit; catalog badge 13/19. The four live EN/VI deep
+  URLs returned 200 after Pages propagation, with TOC rows, `13 of 19` / `13/19` catalog
+  badges and 8 live sitemap entries per unit.
 - Reusable QA gate: `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <badge-count>`.
   Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide
   done count, not the unit number.

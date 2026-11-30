@@ -8273,6 +8273,6 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   local references 37,954, broken 0). `work/qa_hp_unit.py` PASS for both units in EN and VI:
   sequential unique figure ids, one h2, caption prefixes `Figure/Hình 12.x` and `13.1`,
   TOC row present, catalog badge 13/19, 8 sitemap entries per unit; sitemap 1,312 URLs.
-- Pushed `86f7908a` (18 files / 889 insertions). GitHub raw returns 200 for the pushed unit
-  pages; the live Pages deep URLs and sitemap still showed the previous deployment on the
-  immediate check, so recheck after propagation. **HP is 13/19 🟠; next units are 14–19.**
+- Pushed `86f7908a` (18 files / 889 insertions) and status docs in `989a6cdc`. The four live
+  EN/VI deep URLs returned 200 after Pages propagation, with TOC rows, `13 of 19` / `13/19`
+  catalog badges and 8 live sitemap entries per unit. **HP is 13/19 🟠; next units are 14–19.**
