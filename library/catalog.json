@@ -108,13 +108,13 @@
   }
  ],
  "totals": {
-  "files": 2687,
-  "bytes": 2296937009,
-  "pdfs": 809,
-  "unique_pdfs": 587,
+  "files": 2688,
+  "bytes": 2304036631,
+  "pdfs": 810,
+  "unique_pdfs": 588,
   "duplicate_sets": 214,
   "wasted_bytes": 571049915,
-  "works": 259
+  "works": 260
  },
  "extensions": [
   {
@@ -24413,6 +24413,33 @@
    "desc": {
     "en": "McMillan's Butterworth-Heinemann reference on electrical installations in hazardous areas: area classification, release calculations, European and UK apparatus protection concepts, selection, installation, inspection and maintenance.",
     "vi": "Tài liệu tham khảo của McMillan (Butterworth-Heinemann) về lắp đặt điện trong khu vực nguy hiểm: phân loại khu vực, tính toán thoát khí, các nguyên lý bảo vệ thiết bị theo tiêu chuẩn châu Âu và Anh, lựa chọn, lắp đặt, kiểm tra và bảo trì."
+   }
+  },
+  {
+   "id": 298,
+   "title": "Hydrocarbon Processing's Advanced Process Control & Information Systems Handbook",
+   "dir": "D:/Ebooks/Best business books",
+   "domain": "process",
+   "why": 4,
+   "docs": [
+    {
+     "path": "D:/Ebooks/Best business books/Hydrocarbon_Processing_Advanced_Process_Control_and_Information_Systems_2005.pdf",
+     "title": "Hydrocarbon Processing's Advanced Process Control & Information Systems Handbook 2005",
+     "pages": 215,
+     "bytes": 7099622,
+     "copies": [],
+     "head": "Hydrocarbon Processing’s Advanced Process Control &  Information Systems Handbook requirements: The Handbook is primarily an application directory instead of a  software/technology catalog. Some contributors sent a descr"
+    }
+   ],
+   "ndocs": 1,
+   "pages": 215,
+   "bytes": 7099622,
+   "year": 2005,
+   "copies": 0,
+   "head": "Hydrocarbon Processing’s Advanced Process Control &  Information Systems Handbook requirements: The Handbook is primarily an application directory instead of a  software/technology catalog. Some contributors sent a descr",
+   "desc": {
+    "en": "The 2005 Hydrocarbon Processing application directory: refinery and petrochemical advanced-control installations, strategies, platforms, economics and licensors.",
+    "vi": "Danh mục ứng dụng Hydrocarbon Processing 2005: các lắp đặt điều khiển tiên tiến trong lọc dầu và hóa dầu, chiến lược, nền tảng, hiệu quả kinh tế và đơn vị cấp phép."
    }
   }
  ]

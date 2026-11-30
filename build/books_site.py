@@ -395,6 +395,11 @@ DESC = {
         "release-rate calculation, protection concepts, selection, installation and maintenance.",
         "Tài liệu 678 trang của McMillan về thực hành điện trong khu vực nguy hiểm: phân loại, "
         "tính tốc độ thoát, nguyên lý bảo vệ, lựa chọn, lắp đặt và bảo trì."),
+    "hydrocarbon processing": (
+        "The 2005 Hydrocarbon Processing application directory: refinery and petrochemical "
+        "advanced-control installations, strategies, platforms, economics and licensors.",
+        "Danh mục ứng dụng Hydrocarbon Processing 2005: các lắp đặt điều khiển tiên tiến trong "
+        "lọc dầu và hóa dầu, chiến lược, nền tảng, hiệu quả kinh tế và đơn vị cấp phép."),
     "inherent safety in process plant design": (
         "A VTT dissertation on measuring inherent safety by index — minimise, substitute, moderate, "
         "simplify, made quantitative.",
@@ -509,6 +514,7 @@ TRANSLATED = {
     "instrumentation and process control": ("full", 8, 8),
     "exprotection global-america-basics": ("full", 6, 6),
     "electrical installations in hazardous areas": ("full", 22, 22),
+    "hydrocarbon processing": ("progress", 19, 1),
 }
 
 # level -> (vietnamese format, english format); %d/%d are done/total
@@ -548,6 +554,7 @@ BOOK_SLUG = {
     "instrumentation and process control": "instrumentation-and-process-control",
     "exprotection global-america-basics": "exprotection-global-america-basics",
     "electrical installations in hazardous areas": "electrical-installations-hazardous-areas",
+    "hydrocarbon processing": "hydrocarbon-processing-advanced-process-control",
 }
 
 

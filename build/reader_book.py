@@ -1182,6 +1182,86 @@ BOOKS = {
                     "dạng vector có nhãn và hai bảng tổng hợp được chép sang HTML, giữ nguyên "
                     "mã, nhiệt độ và ghi chú phân loại của bản gốc."),
     },
+    "hp": {
+        "slug": "hydrocarbon-processing-advanced-process-control",
+        "title_en": "Hydrocarbon Processing's Advanced Process Control &amp; Information Systems Handbook",
+        "title_vi": "Sổ tay Hệ thống Điều khiển Tiên tiến &amp; Thông tin của Hydrocarbon Processing",
+        "byline_en": "Hydrocarbon Processing · Advanced Process Control &amp; Information Systems Handbook (2005)",
+        "byline_vi": "Hydrocarbon Processing · Sổ tay Hệ thống Điều khiển Tiên tiến &amp; Thông tin (2005)",
+        "pages": 215,
+        "files": 1,
+        "first_en": ("ch01-handbook-requirements-and-indexes", "Handbook requirements and indexes"),
+        "first_vi": ("ch01-handbook-requirements-and-indexes", "Yêu cầu của sổ tay và các chỉ mục"),
+        "chapters": {
+            1: ("Handbook requirements and indexes", "Yêu cầu của sổ tay và các chỉ mục"),
+            2: ("Process applications A: acrylonitrile recovery to ammonia",
+                "Ứng dụng quy trình A: thu hồi acrylonitril đến amonia"),
+            3: ("Process applications B: batch reactor production to blending",
+                "Ứng dụng quy trình B: sản xuất lò phản ứng mẻ đến pha trộn"),
+            4: ("Process applications C: catalytic reformer to cogeneration plant",
+                "Ứng dụng quy trình C: reform xúc tác đến nhà máy đồng phát"),
+            5: ("Process applications D: delayed coker",
+                "Ứng dụng quy trình D: lò coke chậm"),
+            6: ("Process applications E: energy management to environmental monitoring",
+                "Ứng dụng quy trình E: quản lý năng lượng đến giám sát môi trường"),
+            7: ("Process applications F: FCCU",
+                "Ứng dụng quy trình F: FCCU"),
+            8: ("Process applications F: fractionator",
+                "Ứng dụng quy trình F: tháp phân đoạn"),
+            9: ("Process applications G: gasoline pool management",
+                "Ứng dụng quy trình G: quản lý kho xăng"),
+            10: ("Process applications H: heavy hydrocarbon stream identification to hydrotreating",
+                 "Ứng dụng quy trình H: nhận dạng dòng hydrocarbon nặng đến hydrotreating"),
+            11: ("Process applications L: laboratory data entry and management to LPG plant",
+                 "Ứng dụng quy trình L: nhập và quản lý dữ liệu phòng thí nghiệm đến nhà máy LPG"),
+            12: ("Process applications M: methanol plant to MTBE",
+                 "Ứng dụng quy trình M: nhà máy methanol đến MTBE"),
+            13: ("Process applications N: NGL plant",
+                 "Ứng dụng quy trình N: nhà máy NGL"),
+            14: ("Process applications O: oil movement management to OSA FCCU ROC DCC",
+                 "Ứng dụng quy trình O: quản lý vận chuyển dầu đến OSA FCCU ROC DCC"),
+            15: ("Process applications P1: paraxylene plant to planning, blending and scheduling",
+                 "Ứng dụng quy trình P1: nhà máy paraxylene đến lập kế hoạch, pha trộn và điều độ"),
+            16: ("Process applications P2: plant information entries",
+                 "Ứng dụng quy trình P2: các mục thông tin nhà máy"),
+            17: ("Process applications P3: plant operations to production accounting",
+                 "Ứng dụng quy trình P3: vận hành nhà máy đến kế toán sản xuất"),
+            18: ("Process applications S to V: syngas generation plant to vinyl chloride monomer",
+                 "Ứng dụng quy trình S đến V: nhà máy khí tổng hợp đến vinyl chloride monomer"),
+            19: ("Process applications W: waste incinerator load optimization",
+                 "Ứng dụng quy trình W: tối ưu tải lò đốt chất thải"),
+        },
+        "done": {
+            1: "ch01-handbook-requirements-and-indexes",
+        },
+        "copyright_en": "Original work © 2005 Hydrocarbon Processing.",
+        "copyright_vi": "Bản gốc © 2005 Hydrocarbon Processing.",
+        "lede_en": ("A 2005 application directory of advanced process control and information "
+                    "systems in operating refinery and petrochemical plants: each entry records "
+                    "the application, strategy, computer platform, economics, installations and "
+                    "licensor."),
+        "lede_vi": ("Danh mục ứng dụng năm 2005 về điều khiển tiên tiến và hệ thống thông tin "
+                    "trong các nhà máy lọc dầu và hóa dầu đang vận hành: mỗi mục ghi rõ ứng dụng, "
+                    "chiến lược, nền tảng máy tính, hiệu quả, số lắp đặt và đơn vị cấp phép."),
+        "lede_done_en": ("Translated units of the Hydrocarbon Processing handbook are available "
+                         "in English and Vietnamese, with every process diagram redrawn as a vector."),
+        "lede_done_vi": ("Các đơn vị đã dịch của sổ tay Hydrocarbon Processing có bản tiếng Anh và "
+                         "tiếng Việt, với mọi sơ đồ quy trình được vẽ lại dạng vector."),
+        "policy_en": ("<b>About this copy.</b> The source PDF is held in the local library "
+                      "catalogue and is not republished here; this is an unofficial bilingual "
+                      "study translation of its application directory."),
+        "policy_vi": ("<b>Cách đọc bản dịch.</b> Tệp PDF nguồn được lưu trong thư viện cục bộ và "
+                      "không được đăng lại tại đây; đây là bản dịch song ngữ không chính thức "
+                      "để học tập của danh mục ứng dụng."),
+        "note_en": ("The source has no numbered chapters. Units are editorial alphabetical "
+                    "groupings of the printed process index, with the front matter and indexes "
+                    "as Chapter 1. All application titles, strategies, values, platform names, "
+                    "licensors and diagrams are retained in source order."),
+        "note_vi": ("Bản gốc không có chương được đánh số. Các đơn vị là nhóm biên tập theo "
+                    "thứ tự bảng chữ cái của chỉ mục quy trình in, với phần mở đầu và chỉ mục "
+                    "là Chương 1. Mọi tên ứng dụng, chiến lược, giá trị, nền tảng, đơn vị cấp "
+                    "phép và sơ đồ được giữ theo thứ tự nguồn."),
+    },
 }
 
 

@@ -632,6 +632,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/handbook-power-plant-instrumentation-control/ch11-saturated-adaptive-output-feedback-power-level-control/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch01-handbook-requirements-and-indexes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch01-handbook-requirements-and-indexes/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch01-handbook-requirements-and-indexes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch01-handbook-requirements-and-indexes/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/illustrated-handbook-industrial-instrumentation-control/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/illustrated-handbook-industrial-instrumentation-control/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/illustrated-handbook-industrial-instrumentation-control/"/>
@@ -3386,6 +3398,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/work/297/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/work/298/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/work/298/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/work/298/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/work/298/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/work/3/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/work/3/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/work/3/"/>
@@ -4497,6 +4515,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/handbook-power-plant-instrumentation-control/ch11-saturated-adaptive-output-feedback-power-level-control/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/handbook-power-plant-instrumentation-control/ch11-saturated-adaptive-output-feedback-power-level-control/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/handbook-power-plant-instrumentation-control/ch11-saturated-adaptive-output-feedback-power-level-control/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch01-handbook-requirements-and-indexes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch01-handbook-requirements-and-indexes/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch01-handbook-requirements-and-indexes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch01-handbook-requirements-and-indexes/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/illustrated-handbook-industrial-instrumentation-control/</loc>
@@ -7251,6 +7281,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/work/297/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/work/297/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/work/297/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/work/298/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/work/298/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/work/298/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/work/298/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/work/3/</loc>
