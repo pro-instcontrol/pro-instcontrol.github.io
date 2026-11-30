@@ -596,6 +596,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch05-analog-communications/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch06-control-system-documentation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch06-control-system-documentation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch06-control-system-documentation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch06-control-system-documentation/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/handbook-power-plant-instrumentation-control/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/handbook-power-plant-instrumentation-control/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/handbook-power-plant-instrumentation-control/"/>
@@ -4623,6 +4629,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch05-analog-communications/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch05-analog-communications/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch05-analog-communications/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch06-control-system-documentation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch06-control-system-documentation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch06-control-system-documentation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch06-control-system-documentation/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/handbook-power-plant-instrumentation-control/</loc>

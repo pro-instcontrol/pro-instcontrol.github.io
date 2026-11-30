@@ -1348,6 +1348,7 @@ BOOKS = {
             3: "ch03-continuous-control",
             4: "ch04-control-valves",
             5: "ch05-analog-communications",
+            6: "ch06-control-system-documentation",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
