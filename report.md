@@ -5,7 +5,7 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 (rows below;
+**Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
 6/6). **Live chapter HEAD `b4fd3ffb`** (McMillan Ch.22 "Radio frequency radiation and static electricity": 34 source pages / printed pp. 616–649 including the book Glossary and Index, 4 vector figures, 3 tables, no body displayed equations, 4 references). Prior chapter HEAD `abd9897f` was McMillan Ch.21 "Documentation, inspection, test and maintenance of explosion protected apparatus, systems and installations" (18 source pages / printed pp. 598–615, no figures, no tables, no body displayed equations, 3 references); before that `7f3cc487` was McMillan Ch.20 "Installation of intrinsically safe apparatus/associated apparatus and intrinsically safe systems †" (32 source pages / printed pp. 566–597, 21 vector figures, 2 tables, no body displayed equations, 4 references); before that `07b9dfe6` was McMillan Ch.19 "Installation of pressurized apparatus and other uses of the pressurization technique" (28 source pages / printed pp. 538–565, 8 vector figures, 6 tables, 3 displayed equations, 9 references); before that `adb7b30e` was McMillan Ch.18 "Installations in explosive atmospheres of gas, vapour, mist and dust" (35 source pages / printed pp. 503–537, 17 vector figures, 4 tables, 14 references, no numbered or displayed equations). Prior chapter HEAD `b08f2d7a` was McMillan Ch.17 "Selection of power supply, apparatus and interconnecting cabling system for both gas/vapour/mist risks and dust risks" (21 source pages / printed pp. 482–502, 3 vector figures, no tables, 4 unnumbered display blocks, 10 references); prior chapter HEAD `3d1e77dd` was McMillan Ch.16 "Other methods of protection and future apparatus requirements" (8 source pages / printed pp. 474–481, 2 vector figures, no tables, 4 references, no displayed equations); prior chapter HEAD `07dd6606` was McMillan Ch.15 "Protection concepts for apparatus for dust risks" (18 source pages / printed pp. 456–473, 2 vector figures, 2 tables, 10 references, no displayed equations); prior chapter HEAD `11044175` was McMillan Ch.14 "Apparatus using protection concept 'N' ('n')" (29 source pages / printed pp. 427–455, 5 vector figures, 7 tables, 28 references, no displayed equations); before that `759e8f73` was McMillan Ch.13 "Apparatus and systems using protection concept intrinsic safety 'i'" (96 source pages / printed pp. 331–426, 45 vector figures, 12 tables, 17 references, 16 displayed formula/value blocks); before that `1bfe7067` was McMillan Ch.12 "Apparatus with protection concept increased safety 'e'" (35 source pages / printed pp. 296–330, 16 vector figures, 7 tables, 16 references, 2 unnumbered equation blocks); before that `3ddba55b` was McMillan Ch.11 "Apparatus using protection concept pressurization 'p'" (22 source pages, 8 vector figures, 2 tables, 10 references, no equations); before that `3edc08f0` was McMillan Ch.10 "Apparatus using protection concept flameproof enclosure 'd'" (49 source pages / printed pp. 226–274, 29 vector figures, 15 tables, 17 references, no equations); before that `10ecd23e` was McMillan Ch.9 "Apparatus using protection concepts encapsulation 'm', oil immersion 'o' and powder filling 'q'" (17 source pages / printed pp. 209–225, 2 vector figures, 3 tables, 30 references); before that `70ec088b`
@@ -1831,8 +1831,9 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   3 (`ec44f350`, 6 figures), 4–5 (`be82aa2d`, 10 figures), 6–7 (`08649143`, 5 figures),
   8–9 (`0728409c`, 9 figures), 10–11 (`d65973a6`, 6 figures), 12–13 (`86f7908a`,
   4 figures), 14 (`4bf8825a`, 6 figures and 1 table), 15 (`32470853`, 6 figures), 16
-  (`1c683bb3`, 16 figures), 17 (`de6b7349`, 8 figures), then 18 (`253a9fe6`,
-  4 figures). **HP is 18/19 🟠; remaining unit is 19** (W).
+  (`1c683bb3`, 16 figures), 17 (`de6b7349`, 8 figures), 18 (`253a9fe6`,
+  4 figures), then 19 (`1559e9de`, 1 figure). **HP is 19/19 complete 🟢; all 19
+  editorial units are published.**
 - Source: `work/hp_pages.txt` (`=== PDFPAGE N ===` markers; all 19 unit titles are already in
   `BOOKS["hp"]["chapters"]`). The reader groups the 215-page alphabetical application
   directory into 19 editorial units; `build/reader_hp.py` maps unit → module and
@@ -1914,6 +1915,16 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   1–4, TOC rows, badges 18/19, 8 sitemap entries. `check_links.py` broken 0, sitemap 1,322
   URLs. Pushed `253a9fe6` (14 files / 924 insertions); live EN/VI deep URLs, TOC rows,
   `18 of 19` / `18/19` catalog badges and 8 live sitemap entries verified after propagation.
+- Unit 19 (PDF p. 215, `PAGES_SRC = 1`): `hp_ch19.py` integrates `hp_ch19a.py` and
+  `hpfig19.py` — the final printed entry `Waste incinerator load optimization`, with its
+  Gensym/G2 expert system, nine mixed-integer constraint bullets and one vector redrawing
+  of the incinerator allocation diagram. The badge was flipped from `progress` to `full`.
+- QA for unit 19: `work/qa_hp_unit.py 19 ch19-process-applications-w fig-1 19` PASS EN/VI —
+  1 XML-valid in-bounds SVG, localized caption/aria, 1 h2, fig id 1, nine bullets, TOC row,
+  full badge 19/19, 8 sitemap entries. `check_links.py` broken 0, sitemap 1,324 URLs.
+  Pushed `1559e9de` (13 files / 231 insertions); live EN/VI deep URLs, TOC rows,
+  `19 of 19` / `19/19` full catalog badges and 8 live sitemap entries verified after
+  propagation.
 - Reusable QA gate: `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <badge-count>`.
   Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide
   done count, not the unit number.

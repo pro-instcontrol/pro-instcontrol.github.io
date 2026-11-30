@@ -8394,3 +8394,27 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   Pages negative caching; after propagation both returned 200 with 4 correctly localized
   captions each, both TOC rows were present, both catalogs showed `18 of 19` / `18/19`,
   and the live sitemap had 8 unit entries. **HP is 18/19 🟠; remaining unit: 19 (W).**
+
+## Session 2026-11-29 — Hydrocarbon Processing unit 19 published; book complete at 19/19
+- Unit 19 covers the single final PDF p. 215 (raw LF 9841–9877), the printed entry
+  `Waste incinerator load optimization`. Source PDF located at
+  `D:/Ebooks/Best business books/Hydrocarbon_Processing_Advanced_Process_Control_and_Information_Systems_2005.pdf`
+  (215 pages) after the older path in prior notes became unavailable; p. 215 was freshly
+  rendered to `work/hp_unit19_pages/p215.png` and inspected visually.
+- `hp_ch19a.py` translates the entry with all nine constraint bullets, the
+  Gensym/G2 mixed-integer strategy and the closing allocation paragraph; `hpfig19.py`
+  redraws the printed three-incinerator allocation diagram as one vector SVG;
+  `hp_ch19.py` supplies the h2, bilingual key terms, source note and copyright.
+  The source note records the blank incinerator boxes (small legibility labels added),
+  the bullet punctuation with a full stop only on the final item, and the untranslated
+  web strip and sponsor banner.
+- Preflight: 1/1 SVG XML-valid and in bounds with localized caption/aria, 1 h2, fig id 1,
+  9 print-order bullets, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN prose.
+  Build chain: `reader_hp.py 19`, `reader_book.py hp`, `books_site.py`, `make_sitemap.py`,
+  `check_links.py` (pages 1,326, local references 38,254, broken 0). `work/qa_hp_unit.py
+  19 ... 19` PASS EN/VI; sitemap 1,324 URLs with 8 unit entries; full badge 19/19.
+- Pushed `1559e9de` (13 files / 231 insertions). Live EN/VI deep URLs initially 404 due to
+  Pages negative caching; after propagation both returned 200 with correctly localized
+  captions, both TOC rows were present, both catalogs showed the full
+  `19 of 19` / `19/19` badges, and the live sitemap had 8 unit entries.
+  **HP is 19/19 complete 🟢; no further unit is queued.**
