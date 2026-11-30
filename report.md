@@ -2163,4 +2163,34 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 10 “Motor and drive control”; survey PDF p. 138 / printed p. 133 onward
   before writing (title to confirm from the source).**
 
+- Unit 10 (`PAGES_SRC = 20`) was published in `b4865e0c`: Topic 10 “Motor and Drive
+  Control” by Dave Polka, PDF pp. 138–157 / printed pp. 133–152. The offset stays at
+  **printed page = PDF page − 5**; PDF p. 158 / printed p. 153 starts Topic 11
+  “Motion Control”. The unit covers 10.1–10.10 and every subsection: DC and AC motor
+  principles and enclosures/protection/ratings, DC and AC motor types, motor selection,
+  electronic DC drives, electronic AC/VFD drives, automation use of VFDs and the
+  chapter summary. Nine reference lines and the singular author bio are retained.
+- New files: `build/abok_ch10.py` and `build/abokfig10.py`, produced by two parallel
+  writers against a fixed `fig_f1001()`–`fig_f1018()` contract. Equations (10-1)
+  `N = (120 × F) / P − Slip` and (10-2) `HP = (T × N) / 5252` are displayed with
+  their printed definitions. The eighteen vector figures redraw DC machine and shunt
+  characteristics, exploded/cutaway induction motors, the two-pole stator, NEMA curves,
+  vector flux relationships, SCR/PWM/VFD blocks, quadrant and braking diagrams, DTC,
+  dynamic braking and the pumping PID application, keeping printed callouts such as
+  `I F`, `I A`, `ψs`, `ψr`, `DTC™`, `IGBT's`, `Ai1`, `A12` and `250 Mg Capacity`.
+  There are no tables. The source-note box carries `10.9.` with its trailing period,
+  the wrapped `10.8.3` heading, inconsistent temperature notation, `NEMA MG1` /
+  `NEMA MG-1`, `Amps/Field &amp; Armature`, `Torque and Flux actual valves` and the
+  printed reference punctuation.
+- QA for unit 10: `work/qa_abok_fig10.py` PASS for all 18 figures; `work/qa_abok_unit10.py`
+  PASS EN/VI — 18/18 XML-valid in-bounds SVGs, captions `Figure 10-` / `Hình 10-`, fig ids
+  1–18, 0 tables, equations (10-1)/(10-2), 9 refs, 1 h2 / 1 h3 / 44 h4, 0 CJK /
+  bare `&` / Spanish / VI-in-EN prose, 39 TOC rows with 10 done, badge 10/39,
+  8 sitemap entries. `check_links.py` broken 0; sitemap 1,346 URLs. Live EN/VI deep
+  URLs initially 404 from Pages negative caching, then returned 200 with correct
+  localized captions and both source notes; live TOC rows, `10 of 39` / `10/39` badges
+  and 8 live sitemap entries verified.
+  **Next unit: 11 “Motion Control”; survey PDF p. 158 / printed p. 153 onward before
+  writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

@@ -8710,3 +8710,39 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   both TOC rows, `9 of 39` / `9/39` badges and 8 live sitemap entries verified. **ABOK is
   9/39 🟠; next unit is 10 “Motor and drive control”, PDF p. 138 / printed p. 133 onward
   (confirm the title from the source).**
+
+## Session 2026-11-30 — Automation Body of Knowledge Unit 10 published; ABOK 10/39
+- Unit 10 covers Topic 10 “Motor and Drive Control” by Dave Polka, PDF pp. 138–157 =
+  printed pp. 133–152. The offset stays at printed = PDF − 5; PDF p. 158 / printed p. 153
+  opens Topic 11 “Motion Control” by Thomas B. Bullock and Lee A. Lane. Extracted
+  `work/abok_ch10_text.txt` with local `qalib/pypdf`, rendered all twenty pages with
+  `pypdfium2` to `work/abok_p138.png`–`abok_p157.png` plus `work/abok_ch10_grid1.png`,
+  and viewed every figure page full size. Survey saved to `work/abok_ch10_survey.md`;
+  writer contract saved to `work/abok_ch10_brief.md`.
+- Added `build/abok_ch10.py` and `build/abokfig10.py` from two parallel writers against a
+  fixed `fig_f1001()`–`fig_f1018()` contract. Registration edits: `abok_common.SLUGS[10]`,
+  `reader_book.py` `done[10]`, and `books_site.py` badge `("progress", 39, 10)`.
+- The bilingual prose covers 10.1–10.10 and every subsection (43 numbered headings plus
+  the singular author bio): DC/AC motor principles, enclosures, protection and ratings,
+  DC and AC motor types, motor selection, electronic DC drives, PWM/VFD drives and
+  automation use of VFDs. Equations (10-1) and (10-2) are displayed with their printed
+  definitions. Eighteen figures are simplified labelled vectors with printed callouts
+  retained; there are no tables. Nine reference lines are retained. The source-note box
+  carries `10.9.` with its trailing period, the wrapped `10.8.3` heading, inconsistent
+  temperature notation, `NEMA MG1` / `NEMA MG-1`, `Amps/Field &amp; Armature`, `DTC™`,
+  `Ai1` versus `A12`, `250 Mg Capacity`, `Torque and Flux actual valves` and the printed
+  reference punctuation. The first unit QA run flagged two QA-key checks that were inside
+  SVG artwork or English-only; the QA gate was corrected to check figure-only keys in the
+  full content and the English-only key only in EN, with no content change needed.
+- Build chain: `python build/reader_abok.py 10`, `reader_book.py abok`, `books_site.py`,
+  `make_sitemap.py`, `check_links.py` (pages 1,348, local references 38,802, broken 0).
+  `work/qa_abok_fig10.py` PASS for all figures; `work/qa_abok_unit10.py` PASS EN/VI —
+  18/18 XML-valid in-bounds SVGs, localized captions, fig ids 1–18, 0 tables, equations
+  (10-1)/(10-2), 9 refs, 1 h2 / 1 h3 / 44 h4, 0 CJK / bare `&` / Spanish / VI-in-EN,
+  39 TOC rows with 10 done, badge 10/39, sitemap 1,346 URLs with 8 unit entries. The
+  `books_site.py` invalid-escape warning remains pre-existing.
+- Pushed `b4865e0c` (12 files / 2,515 insertions). Live EN/VI deep URLs initially 404 from
+  Pages negative caching, then 200 with correctly localized captions and both source
+  notes; both TOC rows, `10 of 39` / `10/39` badges and 8 live sitemap entries verified.
+  **ABOK is 10/39 🟠; next unit is 11 “Motion Control”, PDF p. 158 / printed p. 153
+  onward.**

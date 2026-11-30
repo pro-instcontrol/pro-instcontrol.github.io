@@ -1,17 +1,20 @@
-# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 9 published)
+# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 10 published)
 
 **State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `ef865637`** is the new
-*Automation Body of Knowledge* reader, **Unit 9 at 9/39 🟠**
-(“Discrete and sequencing control”: 16 source pages / printed pp. 117–132, 12 vector figures,
-2 tables, no equations, 13 refs). **Next unit: 10 “Motor and drive control”, PDF p. 138 /
-printed p. 133 onward (survey exact span and confirm the title before writing).**
+(final unit `1559e9de`). **Live chapter HEAD `b4865e0c`** is the new
+*Automation Body of Knowledge* reader, **Unit 10 at 10/39 🟠**
+(“Motor and drive control”: 20 source pages / printed pp. 133–152, 18 vector figures,
+Equations 10-1/10-2, no tables, 9 refs). **Next unit: 11 “Motion Control”, PDF p. 158 /
+printed p. 153 onward (survey exact span before writing).**
 All other registered books are complete.
-Prior HEAD `fcea673e` was ABOK Unit 8 “Discrete input/output devices and general manufacturing
-measurements” (13 source pages / printed pp. 103–115, 4 vector figures, Equation 8-1, 12 refs).
+Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
+(16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).
+Before that `fcea673e` was ABOK Unit 8 “Discrete input/output devices and general
+manufacturing measurements” (13 source pages / printed pp. 103–115, 4 vector figures,
+Equation 8-1, 12 refs).
 Before that `7ff7c256` was ABOK Unit 7 “Control equipment” (12 source pages /
 printed pp. 89–100, 5 vector figures, no numbered tables or equations, 3 refs).
 Before that `115c2571` was ABOK Unit 6 “Control system documentation” (14 source pages /
@@ -341,6 +344,39 @@ Full tables in `report.md`.
   localized captions and both source notes; live TOC rows, `9 of 39` / `9/39` badges and
   8 sitemap entries verified. **ABOK is 9/39 🟠. Next: unit 10 “Motor and drive control”,
   PDF p. 138 / printed p. 133 onward (confirm the title from the source).**
+
+## 0.124 ABOK Unit 10 "Motor and drive control" published in `b4865e0c`
+- Source span PDF pp. 138–157 = printed pp. 133–152. **Printed page = PDF page − 5**,
+  unchanged from Unit 9. PDF p. 158 / printed p. 153 is the Topic 11 “Motion Control”
+  opener by Thomas B. Bullock and Lee A. Lane; Unit 10 ends with Dave Polka's author bio
+  on PDF p. 157 / printed p. 152. Running head `BASIC DISCRETE, SEQUENCING, AND
+  MANUFACTURING CONTROL – II` on even pages and `Chapter 10: Motor and Drive Control`
+  on odd pages.
+- Files added: `build/abok_ch10.py`, `build/abokfig10.py`, plus `work/abok_ch10_text.txt`,
+  `work/abok_ch10_survey.md`, `work/abok_ch10_brief.md`, page renders and contact sheet,
+  `work/qa_abok_fig10.py` and `work/qa_abok_unit10.py`. Registration edits:
+  `abok_common.SLUGS[10]`, `reader_book.py` `done[10]` and `books_site.py` badge
+  `("progress", 39, 10)`.
+- Unit 10 covers 10.1–10.10 and every subsection in survey §2: DC and AC motor principles,
+  motor types, selection, electronic DC and AC variable-speed drives, and automation use
+  of VFDs. Equations (10-1) `N = (120 × F) / P − Slip` and (10-2) `HP = (T × N) / 5252`
+  are displayed with their printed definitions. The eighteen figures are simplified
+  labelled vectors: DC machines and shunt characteristics, induction-motor construction
+  and stator rotation, NEMA curves, vector flux relationships, SCR and PWM drive blocks,
+  quadrant and braking diagrams, DTC, dynamic braking and the pumping PID application.
+  There are no tables. Nine reference lines and the singular author bio are retained.
+  The source-note box carries `10.9.` with its trailing period, the wrapped `10.8.3`
+  heading, inconsistent temperature notation, `NEMA MG1` / `NEMA MG-1`,
+  `Amps/Field &amp; Armature`, `DTC™`, `Ai1` versus `A12`, `250 Mg Capacity`,
+  `Torque and Flux actual valves` and the printed reference punctuation.
+- QA: `work/qa_abok_fig10.py` PASS for all 18 figures; `work/qa_abok_unit10.py` PASS
+  EN/VI — 18 XML-valid in-bounds SVGs, localized captions, fig ids 1–18, 0 tables,
+  equations (10-1)/(10-2), 9 refs, 1 h2 / 1 h3 / 44 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN, 39 TOC rows with 10 done, badge 10/39, sitemap 1,346 URLs with 8 unit
+  entries, `check_links.py` broken 0. Live EN/VI deep URLs initially 404 from Pages
+  negative caching, then 200 with correctly localized captions and both source notes;
+  live TOC rows, `10 of 39` / `10/39` badges and 8 sitemap entries verified.
+  **ABOK is 10/39 🟠. Next: unit 11 “Motion Control”, PDF p. 158 / printed p. 153 onward.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)
