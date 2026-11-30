@@ -1235,6 +1235,8 @@ BOOKS = {
             1: "ch01-handbook-requirements-and-indexes",
             2: "ch02-process-applications-a",
             3: "ch03-process-applications-b",
+            4: "ch04-process-applications-c",
+            5: "ch05-process-applications-d",
         },
         "copyright_en": "Original work © 2005 Hydrocarbon Processing.",
         "copyright_vi": "Bản gốc © 2005 Hydrocarbon Processing.",

@@ -656,6 +656,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch03-process-applications-b/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch04-process-applications-c/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch04-process-applications-c/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch04-process-applications-c/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch04-process-applications-c/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch05-process-applications-d/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch05-process-applications-d/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch05-process-applications-d/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch05-process-applications-d/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/illustrated-handbook-industrial-instrumentation-control/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/illustrated-handbook-industrial-instrumentation-control/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/illustrated-handbook-industrial-instrumentation-control/"/>
@@ -4551,6 +4563,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch03-process-applications-b/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch03-process-applications-b/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch03-process-applications-b/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch04-process-applications-c/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch04-process-applications-c/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch04-process-applications-c/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch04-process-applications-c/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch05-process-applications-d/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch05-process-applications-d/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/hydrocarbon-processing-advanced-process-control/ch05-process-applications-d/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/hydrocarbon-processing-advanced-process-control/ch05-process-applications-d/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/illustrated-handbook-industrial-instrumentation-control/</loc>
