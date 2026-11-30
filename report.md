@@ -2071,4 +2071,35 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 7 “Control equipment”, PDF p. 97 / printed p. 89 onward — survey exact span
   before writing.**
 
+- Unit 7 (`PAGES_SRC = 12`) was published in `7ff7c256`: Topic 7 “Control Equipment” by
+  Douglas C. White, PDF pp. 97–108 / printed pp. 89–100. From this topic onward **printed
+  page = PDF page − 8** (Unit 6 used − 9). Printed pp. 101–102 are absent: PDF p. 109 is
+  printed p. 103 and starts Topic 8, so this unit ends at PDF p. 108 / printed p. 100. The
+  unit covers 7.1–7.10 and the author bio: the operator as controller, the Watt governor and
+  Fisher regulator, DDC and DCS evolution, I/O and marshalling, pneumatic 3–15 psi and
+  electronic 4–20 mA, discrete/serial/HART/digital-bus/specialized/wireless I/O, the control
+  bus and ISO-OSI layers, the complete real-time control-module task list, database,
+  configuration, redundancy, backup and online upgrades, HMI operator stations, faceplates,
+  custom graphics, alarms, sequence of events and historian, the system workstation,
+  application servers with OPC/XML/SOAP/Web Services, ESD/PLC/HMI-SCADA and future DCS
+  evolution.
+- New files: `build/abok_ch07.py` and `build/abokfig07.py`. The five vector figures 7-1–7-5
+  redraw the modern DCS elements, configuration screen, multi-screen operator console,
+  superimposed FIC-301 faceplate and four-pen trend display with its alarm table, keeping the
+  printed `HART/ Classic I/O`, `H1 Fieldbus`, `Profibus`, `Flow Transmitter`, `FIC-301 PID`,
+  `FC-902-A PLC` and `FIC-301 - 001` callouts. There are no numbered tables or equations.
+  Three references are retained; the source-note box records the offset change, missing
+  printed pp. 101–102, `16-bit converters`, `about 0.1%, i.e., 4 significant digits`, the
+  unspaced `Execute step`/`Diagnostics` bullets, `Object Linking and Execution (OLE)`,
+  `7.6 HMI—System Workstation` versus `HMI-SCADA`, and the printed reference punctuation.
+- QA for unit 7: `work/qa_abok_fig07.py` PASS for all 5 figures; `work/qa_abok_unit07.py`
+  PASS EN/VI — 5/5 XML-valid in-bounds SVGs, captions `Figure 7-` / `Hình 7-`, fig ids 1–5,
+  0 tables, 0 equations, 3 refs, 1 h2 / 1 h3 / 35 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN prose, 39 TOC rows with 7 done, badge 7/39, 8 sitemap entries. `check_links.py`
+  broken 0; sitemap 1,340 URLs. Live EN/VI deep URLs initially 404 from Pages negative
+  caching, then returned 200 with correct localized captions and both source notes; live
+  TOC rows, `7 of 39` / `7/39` badges and 8 live sitemap entries verified.
+  **Next unit: 8 “Discrete input/output devices and general manufacturing measurements”;
+  survey PDF p. 109 / printed p. 103 onward before writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

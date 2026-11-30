@@ -1,16 +1,19 @@
-# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 6 published)
+# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 7 published)
 
 **State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `115c2571`** is the new
-*Automation Body of Knowledge* reader, **Unit 6 at 6/39 🟠**
-(“Control system documentation”: 14 source pages / printed pp. 75–88, 13 vector
-figures, no numbered tables or equations, 2 refs). **Next unit: 7 “Control equipment”,
-PDF p. 97 / printed p. 89 onward (survey exact span before writing).**
+(final unit `1559e9de`). **Live chapter HEAD `7ff7c256`** is the new
+*Automation Body of Knowledge* reader, **Unit 7 at 7/39 🟠**
+(“Control equipment”: 12 source pages / printed pp. 89–100, 5 vector figures,
+no numbered tables or equations, 3 refs). **Next unit: 8 “Discrete input/output devices
+and general manufacturing measurements”, PDF p. 109 / printed p. 103 onward (survey exact
+span before writing).**
 All other registered books are complete.
-Prior HEAD `fea89871` was ABOK Unit 5 “Analog communications” (13 source pages /
+Prior HEAD `115c2571` was ABOK Unit 6 “Control system documentation” (14 source pages /
+printed pp. 75–88, 13 vector figures, no numbered tables or equations, 2 refs).
+Before that `fea89871` was ABOK Unit 5 “Analog communications” (13 source pages /
 printed pp. 61–73, 9 vector figures, 4 HTML tables, numbered Equation 5-1, 2 refs).
 Before that `c870fdae` was ABOK Unit 4 “Control valves” (11 source pages /
 printed pp. 49–59, 9 vector figures, one unnumbered Cv equation, 6 refs).
@@ -97,9 +100,10 @@ vector figures, equations (6.1)–(6.4), 13 worked examples, 14-question exercis
 printed pp. 107–124, 3 vector figures, 17 references, no tables or numbered equations — and before
 that `cf190d85` was Baumann Ch.20 "Methods of Aerodynamic Valve Noise
 Reduction" (7 PDF pages / printed pp. 125–131, 5 vector figures, Equation 20-1 plus six
-unnumbered expressions, eight abatement bullets, two references). Live sitemap 1,278 URLs,
+unnumbered expressions, eight abatement bullets, two references). Live sitemap 1,340 URLs,
 catalog badges IIH 8/8, Emerson 15/15, IPC 8/8, PPIC 11/11, Baumann 32/32 and ExProtection
-6/6 all `full`, McMillan badge 🟢 22/22 `full`; McMillan, Baumann and ExProtection EN/VI deep URLs
+6/6 all `full`, McMillan badge 🟢 22/22 `full`, ABOK badge 🟠 7/39 `progress`; McMillan,
+Baumann, ExProtection and ABOK EN/VI deep URLs
 **200** after Pages propagation, all TOCs list all units, `check_links.py` broken 0.
 Full tables in `report.md`.
 
@@ -242,6 +246,38 @@ Full tables in `report.md`.
   localized captions and both source notes; live TOC rows, `6 of 39` / `6/39` badges and
   8 sitemap entries verified. **ABOK is 6/39 🟠. Next: unit 7 “Control equipment”,
   PDF p. 97 / printed p. 89 onward.**
+
+## 0.121 ABOK Unit 7 "Control equipment" published in `7ff7c256`
+- Source span PDF pp. 97–108 = printed pp. 89–100. **Printed page = PDF page − 8** from this
+  topic onward (Unit 6 used − 9). Printed pp. 101–102 are absent: PDF p. 109 carries printed
+  p. 103 and starts Topic 8, so Unit 7 ends at PDF p. 108 / printed p. 100. Topic by
+  Douglas C. White; running head `BASIC CONTINUOUS CONTROL – I`.
+- Files added: `build/abok_ch07.py`, `build/abokfig07.py`, plus `work/abok_ch07_text.txt`,
+  `work/abok_ch07_survey.md`, `work/abok_ch07_brief.md`, page renders and contact sheet,
+  `work/qa_abok_fig07.py` and `work/qa_abok_unit07.py`. Registration edits:
+  `abok_common.SLUGS[7]`, `reader_book.py` `done[7]` and `books_site.py` badge
+  `("progress", 39, 7)`.
+- Unit 7 covers 7.1–7.10 and the author bio: the operator as controller, Watt governor and
+  Fisher regulator, DDC and DCS evolution, I/O and marshalling, 3–15 psi and 4–20 mA,
+  discrete/serial/HART/digital-bus/specialized/wireless I/O, the control bus and ISO-OSI
+  layers, the full real-time control-module task list, database/configuration/redundancy/
+  backup/online upgrade, HMI operator stations and displays, alarms, sequence of events and
+  historian, the system workstation, application servers and OPC/XML/SOAP/Web Services,
+  ESD/PLC/HMI-SCADA, and future DCS evolution. All five figures are simplified labelled
+  vectors: DCS elements, configuration screen, operator console, superimposed faceplate and
+  trend display. There are no numbered tables or equations. Three references are retained,
+  and the source-note box carries the offset change, missing printed pp. 101–102,
+  `HART/ Classic I/O`, `FOUNDATION fieldbus`, `PROcess FieldBUS`, the unspaced
+  `Execute step`/`Diagnostics` bullets, `Object Linking and Execution (OLE)` and the
+  reference punctuation.
+- QA: `work/qa_abok_fig07.py` PASS for all 5 figures; `work/qa_abok_unit07.py` PASS EN/VI —
+  5 XML-valid in-bounds SVGs, localized captions, fig ids 1–5, 0 tables, 0 equations,
+  3 refs, 1 h2 / 1 h3 / 35 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with
+  7 done, badge 7/39, sitemap 1,340 URLs with 8 unit entries, `check_links.py` broken 0.
+  Live EN/VI deep URLs initially 404 from Pages negative caching, then 200 with correctly
+  localized captions and both source notes; live TOC rows, `7 of 39` / `7/39` badges and
+  8 sitemap entries verified. **ABOK is 7/39 🟠. Next: unit 8 “Discrete input/output
+  devices and general manufacturing measurements”, PDF p. 109 / printed p. 103 onward.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)

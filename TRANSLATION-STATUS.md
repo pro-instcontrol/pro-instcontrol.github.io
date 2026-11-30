@@ -8603,3 +8603,40 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   Pages negative caching, then 200 with correctly localized captions and both source notes;
   both TOC rows, `6 of 39` / `6/39` badges and 8 live sitemap entries verified. **ABOK is
   6/39 🟠; next unit is 7 “Control equipment”, PDF p. 97 / printed p. 89 onward.**
+
+## Session 2026-11-30 — Automation Body of Knowledge Unit 7 published; ABOK 7/39
+- Unit 7 covers Topic 7 “Control Equipment” by Douglas C. White, PDF pp. 97–108 = printed
+  pp. 89–100. The offset changes from printed page = PDF page − 9 to **PDF page − 8**;
+  printed pp. 101–102 are absent and PDF p. 109 / printed p. 103 starts Topic 8, so this
+  unit ends at PDF p. 108 / printed p. 100. Extracted `work/abok_ch07_text.txt` with local
+  `qalib/pypdf`, rendered all twelve pages with `pypdfium2` to `work/abok_p097.png`–
+  `abok_p108.png` plus `work/abok_ch07_grid1.png`, and viewed every page. Survey saved to
+  `work/abok_ch07_survey.md`; writer contract saved to `work/abok_ch07_brief.md`.
+- Added `build/abok_ch07.py` and `build/abokfig07.py` from two parallel writers against a
+  fixed `fig_f701()`–`fig_f705()` contract. Registration edits: `abok_common.SLUGS[7]`,
+  `reader_book.py` `done[7]`, and `books_site.py` badge `("progress", 39, 7)`.
+- The bilingual prose covers 7.1–7.10 and the author bio: the operator-as-controller era,
+  Watt governor and Fisher regulator, pneumatic controllers/transmitters, electronic
+  single-loop controllers, DDC, DCS and PC-based DCS; marshalling and all eight I/O types;
+  control bus priorities, redundancy and ISO-OSI; the full real-time control-module task
+  list with nested `Execute step` items; database, configuration, redundancy, backup and
+  online upgrades; operator stations, keyboards, faceplates, custom graphics, alarms,
+  sequence of events and historian; system workstation; application servers with OPC and
+  XML/SOAP/Web Services; ESD, PLC and HMI-SCADA; and future DCS evolution. All five figures
+  are simplified labelled vectors: DCS elements, configuration screen, operator console,
+  superimposed faceplate display and trend display with alarm table. There are no numbered
+  tables or equations. Three references and the quirks listed in the source-note box are
+  retained, including `HART/ Classic I/O`, `PROcess FieldBUS`, `Object Linking and Execution
+  (OLE)`, the unspaced `Execute step` bullets and the printed reference punctuation.
+- Build chain: `python build/reader_abok.py 7`, `reader_book.py abok`, `books_site.py`,
+  `make_sitemap.py`, `check_links.py` (pages 1,342, local references 38,652, broken 0).
+  `work/qa_abok_fig07.py` PASS for all figures; `work/qa_abok_unit07.py` PASS EN/VI — 5/5
+  XML-valid in-bounds SVGs, localized captions, fig ids 1–5, 0 tables, 0 equations, 3 refs,
+  1 h2 / 1 h3 / 35 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with 7 done,
+  badge 7/39, sitemap 1,340 URLs with 8 unit entries. The `books_site.py` invalid-escape
+  warning remains pre-existing.
+- Pushed `7ff7c256` (12 files / 1,405 insertions). Live EN/VI deep URLs initially 404 from
+  Pages negative caching, then 200 with correctly localized captions and both source notes;
+  both TOC rows, `7 of 39` / `7/39` badges and 8 live sitemap entries verified. **ABOK is
+  7/39 🟠; next unit is 8 “Discrete input/output devices and general manufacturing
+  measurements”, PDF p. 109 / printed p. 103 onward.**
