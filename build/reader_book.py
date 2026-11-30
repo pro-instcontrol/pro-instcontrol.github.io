@@ -1250,6 +1250,7 @@ BOOKS = {
             16: "ch16-process-applications-p2",
             17: "ch17-process-applications-p3",
             18: "ch18-process-applications-s-v",
+            19: "ch19-process-applications-w",
         },
         "copyright_en": "Original work © 2005 Hydrocarbon Processing.",
         "copyright_vi": "Bản gốc © 2005 Hydrocarbon Processing.",
