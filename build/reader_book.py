@@ -1246,6 +1246,7 @@ BOOKS = {
             12: "ch12-process-applications-m",
             13: "ch13-process-applications-n",
             14: "ch14-process-applications-o",
+            15: "ch15-process-applications-p1",
         },
         "copyright_en": "Original work © 2005 Hydrocarbon Processing.",
         "copyright_vi": "Bản gốc © 2005 Hydrocarbon Processing.",
