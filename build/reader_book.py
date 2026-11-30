@@ -1280,6 +1280,99 @@ BOOKS = {
                     "là Chương 1. Mọi tên ứng dụng, chiến lược, giá trị, nền tảng, đơn vị cấp "
                     "phép và sơ đồ được giữ theo thứ tự nguồn."),
     },
+    "abok": {
+        "slug": "guide-automation-body-of-knowledge",
+        "title_en": "A Guide to the Automation Body of Knowledge",
+        "title_vi": "Hướng dẫn về Nền tảng Tri thức Tự động hóa",
+        "byline_en": "Vernon L. Trevathan, Editor · ISA, 2006 (2nd ed.)",
+        "byline_vi": "Vernon L. Trevathan, Chủ biên · ISA, 2006 (bản 2)",
+        "pages": 511,
+        "files": 1,
+        "first_en": ("ch01-preface-and-process-instrumentation",
+                     "Preface and process instrumentation"),
+        "first_vi": ("ch01-preface-and-process-instrumentation",
+                     "Lời nói đầu và thiết bị đo quá trình"),
+        "chapters": {
+            1: ("Preface and process instrumentation",
+                "Lời nói đầu và thiết bị đo quá trình"),
+            2: ("Analytical instrumentation", "Thiết bị đo phân tích"),
+            3: ("Continuous control", "Điều khiển liên tục"),
+            4: ("Control valves", "Van điều khiển"),
+            5: ("Analog communications", "Truyền thông tương tự"),
+            6: ("Control system documentation", "Tài liệu hệ thống điều khiển"),
+            7: ("Control equipment", "Thiết bị điều khiển"),
+            8: ("Discrete input/output devices and general manufacturing measurements",
+                "Thiết bị vào/ra rời rạc và đo lường sản xuất nói chung"),
+            9: ("Discrete and sequencing control", "Điều khiển rời rạc và tuần tự"),
+            10: ("Motor and drive control", "Điều khiển mô tơ và truyền động"),
+            11: ("Motion control", "Điều khiển chuyển động"),
+            12: ("Process modeling", "Mô hình hóa quá trình"),
+            13: ("Advanced process control", "Điều khiển quá trình tiên tiến"),
+            14: ("Control of batch processes", "Điều khiển quá trình theo mẻ"),
+            15: ("Environmental", "Môi trường"),
+            16: ("Environmental monitoring", "Giám sát môi trường"),
+            17: ("Building automation", "Tự động hóa tòa nhà"),
+            18: ("Alarm management", "Quản lý báo động"),
+            19: ("Reliability", "Độ tin cậy"),
+            20: ("Process safety and safety instrumented systems",
+                 "An toàn quá trình và hệ thống đo lường an toàn"),
+            21: ("Electrical installations", "Lắp đặt điện"),
+            22: ("Safe use and application of electrical apparatus",
+                 "Sử dụng và ứng dụng an toàn thiết bị điện"),
+            23: ("Digital communications", "Truyền thông số"),
+            24: ("Industrial networks", "Mạng công nghiệp"),
+            25: ("Manufacturing execution systems &amp; business integration",
+                 "Hệ thống thực thi sản xuất &amp; tích hợp kinh doanh"),
+            26: ("System and network security", "An ninh hệ thống và mạng"),
+            27: ("Operator interface", "Giao diện người vận hành"),
+            28: ("Data management", "Quản lý dữ liệu"),
+            29: ("Software", "Phần mềm"),
+            30: ("Custom software", "Phần mềm tùy biến"),
+            31: ("Operator training", "Đào tạo người vận hành"),
+            32: ("Checkout, system testing, and startup",
+                 "Kiểm tra, thử nghiệm hệ thống và chạy thử"),
+            33: ("Troubleshooting", "Khắc phục sự cố"),
+            34: ("Maintenance, long-term support and system management",
+                 "Bảo trì, hỗ trợ dài hạn và quản lý hệ thống"),
+            35: ("Automation benefits and project justifications",
+                 "Lợi ích tự động hóa và biện minh dự án"),
+            36: ("Project management and execution", "Quản lý và thực hiện dự án"),
+            37: ("Interpersonal skills", "Kỹ năng giao tiếp giữa người với người"),
+            38: ("Appendix A: Control equipment structure",
+                 "Phụ lục A: Cấu trúc thiết bị điều khiển"),
+            39: ("Index", "Chỉ mục"),
+        },
+        "done": {
+            1: "ch01-preface-and-process-instrumentation",
+        },
+        "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
+                         "Automation Society"),
+        "copyright_vi": ("Bản gốc © 2006 ISA — Hiệp hội Đo lường, Hệ thống và Tự động hóa"),
+        "lede_en": ("ISA's own definition of the automation profession: 37 topics across "
+                    "measurement, continuous and discrete control, networks, safety, software, "
+                    "deployment and project work, plus a control-equipment appendix. The "
+                    "Vietnamese translation proceeds unit by unit."),
+        "lede_vi": ("Chính định nghĩa của ISA về nghề tự động hóa: 37 chủ đề trải từ đo lường, "
+                    "điều khiển liên tục và rời rạc, mạng, an toàn, phần mềm, triển khai đến "
+                    "công việc dự án, kèm phụ lục về cấu trúc thiết bị điều khiển. Bản dịch "
+                    "tiếng Việt thực hiện theo từng đơn vị."),
+        "lede_done_en": ("ISA's Automation Body of Knowledge is translated in full in English "
+                         "and Vietnamese, with every figure redrawn as a vector."),
+        "lede_done_vi": ("Toàn bộ Automation Body of Knowledge của ISA đã được dịch sang tiếng "
+                         "Anh và tiếng Việt, với mọi hình được vẽ lại dạng vector."),
+        "policy_en": ("<b>About this copy.</b> The source PDF is held in the local library "
+                      "catalogue and is not republished here; this is the online contents map "
+                      "with links to units that have a bilingual translation."),
+        "policy_vi": ("<b>Cách đọc bản dịch.</b> Tệp PDF nguồn được lưu trong thư viện cục bộ và "
+                      "không được đăng lại tại đây; đây là bản đồ mục lục trực tuyến với liên "
+                      "kết tới các đơn vị đã có bản dịch song ngữ."),
+        "note_en": ("Printed p. 3 starts at PDF p. 14, so printed page = PDF page − 11 in the "
+                    "main text; the preface is printed xv-xvii on PDF pp. 3-5. Figures are "
+                    "simplified vector redrawings, retaining source labels and credits."),
+        "note_vi": ("Trang in 3 bắt đầu tại PDF trang 14, nên với nội dung chính trang in = "
+                    "trang PDF − 11; lời nói đầu in xv–xvii tại PDF trang 3–5. Hình được dựng "
+                    "lại dạng vector đơn giản hóa, giữ nhãn và lời ghi nguồn của bản gốc."),
+    },
 }
 
 
