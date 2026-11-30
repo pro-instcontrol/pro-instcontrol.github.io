@@ -25,6 +25,7 @@ BOOK["abok"] = {
 
 SLUGS["abok"] = {
     1: "ch01-preface-and-process-instrumentation",
+    2: "ch02-analytical-instrumentation",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
