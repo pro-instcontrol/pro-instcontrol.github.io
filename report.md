@@ -1872,7 +1872,9 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   artwork is a process schematic.
 - QA for unit 15: `work/qa_hp_unit.py` PASS EN/VI — 6/6 XML-valid in-bounds SVGs, localized
   captions/aria, 1 h2, unique fig ids 1–6, TOC row, badge 15/19, 8 sitemap entries;
-  `check_links.py` broken 0, sitemap 1,316 URLs. Pushed `32470853`.
+  `check_links.py` broken 0, sitemap 1,316 URLs. Pushed `32470853`; live EN/VI deep URLs, TOC
+  rows, `15 of 19` / `15/19` catalog badges and 8 live sitemap entries verified after
+  propagation.
 - Reusable QA gate: `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <badge-count>`.
   Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide
   done count, not the unit number.

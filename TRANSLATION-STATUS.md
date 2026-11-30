@@ -8320,4 +8320,6 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   `reader_book.py hp`, `books_site.py`, `make_sitemap.py`, `check_links.py` (pages 1,318,
   local references 38,054, broken 0). `work/qa_hp_unit.py 15 ... 15` PASS EN/VI; sitemap 1,316
   URLs with 8 unit entries; catalog badge 15/19.
-- Pushed `32470853` (15 files / 991 insertions). **HP is 15/19 🟠; next units are 16–19.**
+- Pushed `32470853` (15 files / 991 insertions) and status docs in `d5960c72`. Live EN/VI
+  deep URLs returned 200 after propagation, with TOC rows, `15 of 19` / `15/19` catalog badges
+  and 8 live sitemap entries. **HP is 15/19 🟠; next units are 16–19.**
