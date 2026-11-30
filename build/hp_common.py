@@ -27,6 +27,7 @@ BOOK["hp"] = {
 SLUGS["hp"] = {
     1: "ch01-handbook-requirements-and-indexes",
     2: "ch02-process-applications-a",
+    3: "ch03-process-applications-b",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
