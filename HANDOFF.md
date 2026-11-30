@@ -4,14 +4,16 @@
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `1481d057`** is the new
-*Automation Body of Knowledge* reader, **Unit 1 at 1/39 🟠**
-(“Preface and process instrumentation”: 20 source pages / printed xv–xvii and 3–17, 12 vector
-figures, 1 equation, 0 tables, 8 refs). **Next unit: 2 “Analytical instrumentation”, PDF
-pp. 29–38 / printed pp. 19–28.** All other registered books are complete.
-Prior HEAD `b4fd3ffb` was McMillan Ch.22 “Radio frequency radiation and static electricity”
-(34 source pages / printed pp. 616–649 including the book Glossary and Index, 4 vector figures,
-3 tables, no body displayed equations, 4 refs).
+(final unit `1559e9de`). **Live chapter HEAD `d49df633`** is the new
+*Automation Body of Knowledge* reader, **Unit 2 at 2/39 🟠**
+(“Analytical instrumentation”: 10 source pages / printed pp. 19–28, 5 vector figures, Table 2-1,
+no equations, 5 refs). **Next unit: 3 “Continuous control”, PDF pp. 39–58 / printed pp. 29–48.**
+All other registered books are complete.
+Prior HEAD `1481d057` was ABOK Unit 1 “Preface and process instrumentation” (20 source pages /
+printed xv–xvii and 3–17, 12 vector figures, 1 equation, 8 refs); before that `b4fd3ffb` was
+McMillan Ch.22 “Radio frequency radiation and static electricity” (34 source pages / printed
+pp. 616–649 including the book Glossary and Index, 4 vector figures, 3 tables, no body displayed
+equations, 4 refs).
 Prior HEAD `07b9dfe6` was McMillan Ch.19 “Installation of pressurized apparatus and other uses of
 the pressurization technique” (28 source pages / printed pp. 538–565, 8 vector figures, 6 tables,
 3 displayed equations, 9 refs). Before that `adb7b30e` was McMillan Ch.18 “Installations in
@@ -112,6 +114,24 @@ Full tables in `report.md`.
   with 8 unit entries, `check_links.py` broken 0. Live EN/VI deep URLs initially 404 from Pages
   negative caching, then 200; TOC rows, `1 of 39` / `1/39` badges and 8 live sitemap entries
   verified. **ABOK is 1/39 🟠. Next: unit 2.**
+
+## 0.116 ABOK Unit 2 "Analytical instrumentation" published in `d49df633`
+- Source span PDF pp. 29–38 = printed pp. 19–28; printed p. 19 = PDF p. 29, so from Topic 2 onward
+  **printed page = PDF page − 10** (printed p. 18 is absent). Topic 3 starts at PDF p. 39 /
+  printed p. 29 and ends at PDF p. 58 / printed p. 48; Topic 4 starts at PDF p. 59.
+- Files added: `build/abok_ch02.py`, `build/abokfig02.py`, plus `work/abok_ch02_text.txt`,
+  `work/abok_ch02_grid1.png`–`grid3.png` and `work/abok_ch02_survey.md`. Registration edits:
+  `abok_common.SLUGS[2]`, `reader_book.py` `done[2]` and `books_site.py` badge `("progress", 39, 2)`.
+- Unit 2 covers 2.1–2.8 and the author note; Table 2-1 is HTML with all printed label pairs and
+  `LEL`; five equipment photos are simplified labelled vectors including the five Figure 2-5
+  GC-oven callouts. TURPAs, 50–80% conditioning failures, 5–10% annual maintenance, the $25,000
+  laser twice a year on a $150,000 system (33%), “with in”, “Analysers” and the unexplained “CP”
+  label are retained in the source note.
+- QA: `work/qa_abok_unit02.py` PASS EN/VI — 5 XML-valid in-bounds SVGs, localized captions, fig ids
+  1–5, 1 table, 0 equations, 5 refs, 1 h2 / 1 h3 / 9 h4, 0 CJK / bare `&` / Spanish / VI-in-EN,
+  39 TOC rows with 2 done, badge 2/39, sitemap 1,330 URLs with 8 unit entries, `check_links.py`
+  broken 0. Live EN/VI deep URLs, TOC rows, `2 of 39` / `2/39` badges and 8 sitemap entries
+  verified after Pages propagation. **ABOK is 2/39 🟠. Next: unit 3.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)

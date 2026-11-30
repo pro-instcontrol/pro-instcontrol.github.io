@@ -8453,3 +8453,30 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   from Pages negative caching, then 200 with correctly localized captions; both TOC rows, the
   `1 of 39` / `1/39` catalog badges and 8 live sitemap entries were verified. **ABOK is 1/39 🟠;
   next unit is 2 “Analytical instrumentation”, PDF pp. 29–38 / printed pp. 19–28.**
+
+## Session 2026-11-30 — Automation Body of Knowledge Unit 2 published; ABOK 2/39
+- Unit 2 covers Topic 2 “Analytical Instrumentation” by James F. Tatera, PDF pp. 29–38 =
+  printed pp. 19–28. From this topic onward printed page = PDF page − 10 (printed p. 18 is absent).
+  Extracted `work/abok_ch02_text.txt` with local `qalib/pypdf`, rendered all ten pages with
+  `pypdfium2` to `work/abok_p029.png`–`abok_p038.png` plus `work/abok_ch02_grid1.png`–`grid3.png`,
+  and viewed every page. Survey saved to `work/abok_ch02_survey.md`.
+- Added `build/abok_ch02.py` and `build/abokfig02.py`. Registration edits: `abok_common.SLUGS[2]`,
+  `reader_book.py` `done[2]`, and `books_site.py` badge `("progress", 39, 2)`.
+- The bilingual prose covers 2.1–2.8, all six topic highlights, sample-point selection,
+  instrument selection, conditioning, installation, maintenance, result utilization, five
+  references and the author note. Table 2-1 is transcribed as HTML with all printed
+  `Compositional / Single Component` pairs and `LEL`. Five equipment photographs are redrawn as
+  simplified labelled vectors (boxed sampling system, in-situ viscometer, analyzer-shelter
+  interior and exterior, process GC oven with all five printed callouts), retaining source credits.
+  Source quirks retained: “Analysers” in reference 1, “with in” typo, TURPAs, Tatera &amp;
+  Associates Inc., unexplained “CP”, 50–80% conditioning failures, 5–10% annual maintenance and
+  the $25,000 / $150,000 / 33% Raman example.
+- Build chain: `python build/reader_abok.py 2`, `reader_book.py abok`, `books_site.py`,
+  `make_sitemap.py`, `check_links.py` (pages 1,332, local references 38,402, broken 0).
+  `work/qa_abok_unit02.py` PASS EN/VI — 5/5 XML-valid in-bounds SVGs, localized captions, fig ids
+  1–5, 1 table, 0 equations, 5 refs, 1 h2 / 1 h3 / 9 h4, 0 CJK / bare `&` / Spanish / VI-in-EN,
+  39 TOC rows with 2 done, badge 2/39, sitemap 1,330 URLs with 8 unit entries.
+- Pushed `d49df633` (12 files / 918 insertions). Live EN/VI deep URLs initially 404 from Pages
+  negative caching, then 200 with correctly localized captions; both TOC rows, `2 of 39` /
+  `2/39` badges and 8 live sitemap entries verified. **ABOK is 2/39 🟠; next unit is 3
+  “Continuous control”, PDF pp. 39–58 / printed pp. 29–48.**

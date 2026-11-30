@@ -1957,7 +1957,22 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   `check_links.py` broken 0; sitemap 1,328 URLs. Both TOCs list 39 rows with 1 done.
 - Pushed `1481d057` (531 files / 2,254 insertions). Live EN/VI deep URLs initially 404 from
   Pages negative caching, then returned 200 with correct localized captions; live TOC rows,
-  `1 of 39` / `1/39` catalog badges and 8 live sitemap entries verified. **Next unit: 2
-  “Analytical instrumentation”, PDF pp. 29–38 / printed pp. 19–28.**
+  `1 of 39` / `1/39` catalog badges and 8 live sitemap entries verified.
+- Unit 2 (`PAGES_SRC = 10`) was published in `d49df633`: Topic 2 “Analytical Instrumentation” by
+  James F. Tatera, PDF pp. 29–38 / printed pp. 19–28. Here printed page = PDF page − 10 (printed
+  p. 18 is absent from the PDF). The unit covers introductory classification, sample-point
+  selection, instrument selection, sample conditioning, installation, maintenance, utilization
+  of results, five references and the author note. Table 2-1 is transcribed as HTML with the
+  printed `Compositional / Single Component` pairs and `LEL`; five equipment photographs are
+  redrawn as simplified labelled vectors (`abokfig02.py`, figs 2-1–2-5, including the five
+  Figure 2-5 GC-oven callouts). Printed quirks such as 50–80% analyzer failures from conditioning,
+  a $25,000 laser twice a year on a $150,000 system, “with in”, “Analysers”, TURPAs and the
+  unexplained “CP” label are retained and noted.
+- QA for unit 2: `work/qa_abok_unit02.py` PASS EN/VI — 5/5 XML-valid in-bounds SVGs with localized
+  captions, fig ids 1–5, 1 table, 0 equations, 5 refs, 1 h2 / 1 h3 / 9 h4, 0 CJK / bare `&` /
+  Spanish / VI-in-EN prose, 39 TOC rows with 2 done, badge 2/39, 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,330 URLs. Live EN/VI deep URLs, TOC rows, `2 of 39` /
+  `2/39` catalog badges and 8 live sitemap entries verified after Pages propagation.
+  **Next unit: 3 “Continuous control”, PDF pp. 39–58 / printed pp. 29–48.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
