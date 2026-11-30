@@ -1844,7 +1844,7 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   Unit 13 (PDF pp. 104–105): `hp_ch13.py`/`hp_ch13a.py` plus `hpfig13.py` — NGL plant and its
   continued portion, with one simplified vector flowsheet.
 - Unit 14 (PDF pp. 106–127, `PAGES_SRC = 22`): `hp_ch14.py` integrates `hp_ch14a/b/c.py`
-  and `hpfig14.py` — oil movement management, oil movements/blending, nine olefins entries
+  and `hpfig14.py` — oil movement management, oil movements/blending, eight olefins entries
   through the production optimizer, controller maintenance, operational excellence
   operations/safety solutions and FCCU/ROC/DCC. Six vector redrawings cover the printed
   diagrams on pp. 106, 108, 109, 111, 115 and 123; the unnumbered p. 112 Honeywell hierarchy

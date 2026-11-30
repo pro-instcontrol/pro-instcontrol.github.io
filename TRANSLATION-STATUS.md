@@ -8279,7 +8279,7 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 
 ## Session 2026-11-29 — Hydrocarbon Processing unit 14 published; book at 14/19
 - Unit 14 covers PDF pp. 106–127 (`PAGES_SRC = 22`), from `Oil movement management` through
-  `FCCU/ROC/DCC`: 13 printed entries across oil movements, olefins, controller maintenance,
+  `FCCU/ROC/DCC`: 16 printed entries across oil movements, olefins, controller maintenance,
   operational excellence and OSA FCCU/ROC/DCC. Four parallel writers produced
   `hpfig14.py` (6 figures), `hp_ch14a.py` (pp. 106–113, figures 1–4 and the p112 table),
   `hp_ch14b.py` (pp. 114–120, figure 5 and 15 references) and `hp_ch14c.py` (pp. 121–127,
