@@ -1994,6 +1994,26 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   39 TOC rows with 3 done, badge 3/39, 8 sitemap entries. `check_links.py` broken 0; sitemap
   1,332 URLs. Live EN/VI deep URLs initially 404 from Pages negative caching, then returned 200;
   live TOC rows, `3 of 39` / `3/39` badges and 8 sitemap entries verified.
-  **Next unit: 4 “Control valves”, PDF p. 59 onward (survey the exact printed span first).**
+- Unit 4 (`PAGES_SRC = 11`) was published in `c870fdae`: Topic 4 “Control Valves” by James Reed,
+  PDF pp. 59–69 / printed pp. 49–59, with printed page = PDF page − 10. Printed p. 60 is absent
+  from the file; Topic 5 begins on printed p. 61. The unit covers 4.1–4.7 and the author note:
+  linear and rotary valve styles, segmental ball / butterfly / eccentric-disc designs, post- and
+  cage-guided trims, ASME/ANSI and ISA/FCI standards, Cv sizing, vena contracta, cavitation,
+  flashing and choked flow, leakage classes, inherent versus installed characteristics, and the
+  three actuator groups with positioners, limit switches and pressure transducers.
+- New files: `build/abok_ch04.py` and `build/abokfig04.py`. The nine vector figures 4-1–4-9 redraw
+  the valve cross-sections, the pressure-recovery profile, the trim-characteristic chart and the
+  direct/reverse spring-diaphragm actuators, keeping the printed callouts, model lines and
+  Masoneilan/Dresser and Norriseal credits. The basic sizing equation `Cv = Q √(Gf / ΔP)` is
+  displayed but unnumbered, as in the source; the six references include two books and four
+  standards. Source quirks noted include the missing printed p. 60, `50o`, the missing comma in
+  `Classes I, II, III IV, V, and VI` and the two spellings of the FCI leakage standard.
+- QA for unit 4: `work/qa_abok_fig04.py` PASS for all 9 figures; `work/qa_abok_unit04.py` PASS
+  EN/VI — 9/9 XML-valid in-bounds SVGs, captions `Figure 4-` / `Hình 4-`, fig ids 1–9, one
+  unnumbered equation, 0 tables, 6 refs, 1 h2 / 1 h3 / 8 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN prose, 39 TOC rows with 4 done, badge 4/39, 8 sitemap entries. `check_links.py`
+  broken 0; sitemap 1,334 URLs. Live EN/VI deep URLs initially 404 from Pages negative caching,
+  then returned 200; live TOC rows, `4 of 39` / `4/39` badges and 8 sitemap entries verified.
+  **Next unit: 5 “Analog communications”, PDF pp. 70–84 / printed pp. 61–74.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

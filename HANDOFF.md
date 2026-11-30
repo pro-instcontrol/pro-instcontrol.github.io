@@ -1,16 +1,18 @@
-# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 3 published)
+# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 4 published)
 
 **State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `477bbf8d`** is the new
-*Automation Body of Knowledge* reader, **Unit 3 at 3/39 🟠**
-(“Continuous control”: 20 source pages / printed pp. 29–48, 17 vector figures, Tables 3-1/3-2,
-12 numbered equations, 6 refs). **Next unit: 4 “Control valves”, PDF pp. 59 onward**
-(the exact printed-page span must be surveyed before writing).
+(final unit `1559e9de`). **Live chapter HEAD `c870fdae`** is the new
+*Automation Body of Knowledge* reader, **Unit 4 at 4/39 🟠**
+(“Control valves”: 11 source pages / printed pp. 49–59, 9 vector figures, one unnumbered
+Cv equation, 6 refs). **Next unit: 5 “Analog communications”, PDF pp. 70–84 /
+printed pp. 61–74** (Topic 6 starts at printed p. 75; survey exact span before writing).
 All other registered books are complete.
-Prior HEAD `d49df633` was ABOK Unit 2 “Analytical instrumentation” (10 source pages /
+Prior HEAD `477bbf8d` was ABOK Unit 3 “Continuous control” (20 source pages /
+printed pp. 29–48, 17 vector figures, Tables 3-1/3-2, 12 numbered equations, 6 refs).
+Before that `d49df633` was ABOK Unit 2 “Analytical instrumentation” (10 source pages /
 printed pp. 19–28, 5 vector figures, Table 2-1, no equations, 5 refs). Before that `1481d057`
 was ABOK Unit 1 “Preface and process instrumentation” (20 source pages /
 printed xv–xvii and 3–17, 12 vector figures, 1 equation, 8 refs); before that `b4fd3ffb` was
@@ -156,6 +158,28 @@ Full tables in `report.md`.
   entries, `check_links.py` broken 0. Live EN/VI deep URLs initially 404 from Pages negative
   caching, then 200; live TOC rows, `3 of 39` / `3/39` badges and 8 sitemap entries verified.
   **ABOK is 3/39 🟠. Next: unit 4 “Control valves” — survey PDF p. 59 onward.**
+
+## 0.118 ABOK Unit 4 "Control valves" published in `c870fdae`
+- Source span PDF pp. 59–69 = printed pp. 49–59; **printed page = PDF page − 10**. Printed p. 60
+  is absent: printed p. 59 is followed by printed p. 61, where Topic 5 begins. Topic by James Reed.
+- Files added: `build/abok_ch04.py`, `build/abokfig04.py`, plus `work/abok_ch04_text.txt`,
+  `work/abok_ch04_survey.md`, page renders and contact sheets, `work/qa_abok_fig04.py` and
+  `work/qa_abok_unit04.py`. Registration edits: `abok_common.SLUGS[4]`, `reader_book.py`
+  `done[4]` and `books_site.py` badge `("progress", 39, 4)`.
+- Unit 4 covers 4.1–4.7 and the author note: valve types, standards and codes, valve selection,
+  operation, actuators and accessories. All 9 figures are simplified labelled vectors retaining
+  printed callouts and source credits (Masoneilan/Dresser, Norriseal). The basic CV equation is
+  displayed but **unnumbered** as printed. Leakage classes, pressure classes, rangeability and
+  the six references are retained; quirks such as the missing printed p. 60, `50o`, the missing
+  comma in `Classes I, II, III IV, V, and VI` and the `ANSI/FCI 70-2` versus `ANSI/FCI-70-2-2003`
+  spelling difference are noted in the source-note box.
+- QA: `work/qa_abok_fig04.py` PASS for all figures; `work/qa_abok_unit04.py` PASS EN/VI — 9
+  XML-valid in-bounds SVGs, localized captions, fig ids 1–9, 1 unnumbered equation, 0 tables,
+  6 refs, 1 h2 / 1 h3 / 8 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with 4 done,
+  badge 4/39, sitemap 1,334 URLs with 8 unit entries, `check_links.py` broken 0. Live EN/VI deep
+  URLs initially 404 from Pages negative caching, then 200; live TOC rows, `4 of 39` / `4/39`
+  badges and 8 sitemap entries verified. **ABOK is 4/39 🟠. Next: unit 5 “Analog
+  communications”, PDF pp. 70–84 / printed pp. 61–74.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)

@@ -8508,3 +8508,31 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   negative caching, then 200 with correctly localized captions; both TOC rows, `3 of 39` /
   `3/39` badges and 8 live sitemap entries verified. **ABOK is 3/39 🟠; next unit is 4
   “Control valves”, PDF p. 59 onward.**
+
+## Session 2026-11-30 — Automation Body of Knowledge Unit 4 published; ABOK 4/39
+- Unit 4 covers Topic 4 “Control Valves” by James Reed, PDF pp. 59–69 = printed pp. 49–59;
+  printed page = PDF page − 10. Printed p. 60 is absent, so printed p. 59 is followed by printed
+  p. 61, where Topic 5 begins. Extracted `work/abok_ch04_text.txt` with local `qalib/pypdf`,
+  rendered all eleven pages with `pypdfium2` to `work/abok_p059.png`–`abok_p069.png` plus
+  `work/abok_ch04_grid1.png`–`grid3.png`, and viewed every page. Survey saved to
+  `work/abok_ch04_survey.md`.
+- Added `build/abok_ch04.py` and `build/abokfig04.py`. Registration edits: `abok_common.SLUGS[4]`,
+  `reader_book.py` `done[4]`, and `books_site.py` badge `("progress", 39, 4)`.
+- The bilingual prose covers 4.1–4.7 and the author note. All 9 figures are simplified labelled
+  vectors: segmental ball cross-section, butterfly valve, eccentric valve, post- and cage-guided
+  valve sections, pressure-recovery profile, trim-characteristic chart, and direct/reverse
+  spring-diaphragm actuators. Printed callouts and model lines (`SERIES 127 DIRECT ACTING`,
+  `SERIES 137 REVERSE ACTING`) and the Masoneilan/Dresser and Norriseal credits are retained.
+  The sizing equation `Cv = Q √(Gf / ΔP)` is displayed without a number as printed. Six
+  references (two books and four standards) are retained.
+- Build chain: `python build/reader_abok.py 4`, `reader_book.py abok`, `books_site.py`,
+  `make_sitemap.py`, `check_links.py` (pages 1,336, local references 38,502, broken 0).
+  `work/qa_abok_fig04.py` PASS for all figures; `work/qa_abok_unit04.py` PASS EN/VI — 9/9
+  XML-valid in-bounds SVGs, localized captions, fig ids 1–9, 1 unnumbered equation, 0 tables,
+  6 refs, 1 h2 / 1 h3 / 8 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with 4 done,
+  badge 4/39, sitemap 1,334 URLs with 8 unit entries. The `books_site.py` invalid-escape warning
+  remains pre-existing.
+- Pushed `c870fdae` (12 files / 866 insertions). Live EN/VI deep URLs initially 404 from Pages
+  negative caching, then 200 with correctly localized captions; both TOC rows, `4 of 39` /
+  `4/39` badges and 8 live sitemap entries verified. **ABOK is 4/39 🟠; next unit is 5
+  “Analog communications”, PDF pp. 70–84 / printed pp. 61–74.**
