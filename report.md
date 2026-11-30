@@ -1830,8 +1830,8 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   2026-11-29: unit 1 (`6eaae39d`, front matter and indexes), 2 (`675a93ad`, 5 figures),
   3 (`ec44f350`, 6 figures), 4–5 (`be82aa2d`, 10 figures), 6–7 (`08649143`, 5 figures),
   8–9 (`0728409c`, 9 figures), 10–11 (`d65973a6`, 6 figures), 12–13 (`86f7908a`,
-  4 figures), then 14 (`4bf8825a`, 6 figures and 1 table). **HP is 14/19 🟠; remaining
-  units are 15–19** (P1, P2, P3, S–V, W).
+  4 figures), 14 (`4bf8825a`, 6 figures and 1 table), then 15 (`32470853`, 6 figures).
+  **HP is 15/19 🟠; remaining units are 16–19** (P2, P3, S–V, W).
 - Source: `work/hp_pages.txt` (`=== PDFPAGE N ===` markers; all 19 unit titles are already in
   `BOOKS["hp"]["chapters"]`). The reader groups the 215-page alphabetical application
   directory into 19 editorial units; `build/reader_hp.py` maps unit → module and
@@ -1863,6 +1863,16 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   private-use labels. The reusable Spanish guard now allowlists the printed proper noun
   “Los Angeles” in the reference list. Pushed `4bf8825a`; live EN/VI deep URLs, TOC rows,
   `14 of 19` / `14/19` catalog badges and 8 live sitemap entries verified after propagation.
+- Unit 15 (PDF pp. 128–142, `PAGES_SRC = 15`): `hp_ch15.py` integrates `hp_ch15a/b/c.py`
+  and `hpfig15.py` — paraxylene GPC, partial oxidation reactor, petrochemical
+  purification/reactions, two phenol entries, and four planning/scheduling entries through
+  aspenONE. Six vector redrawings cover the printed diagrams on pp. 128, 130, 134, 136,
+  138 and 140; pp. 138/140 reuse the printed generic nonlinear-model artwork with distinct
+  captions. The p. 128 prose reference to “the plot below” is retained although the printed
+  artwork is a process schematic.
+- QA for unit 15: `work/qa_hp_unit.py` PASS EN/VI — 6/6 XML-valid in-bounds SVGs, localized
+  captions/aria, 1 h2, unique fig ids 1–6, TOC row, badge 15/19, 8 sitemap entries;
+  `check_links.py` broken 0, sitemap 1,316 URLs. Pushed `32470853`.
 - Reusable QA gate: `python work/qa_hp_unit.py <unit> <slug> <fig-1,fig-2,...> <badge-count>`.
   Note the figure IDs are the literal `fig-N` strings and the badge count is the book-wide
   done count, not the unit number.

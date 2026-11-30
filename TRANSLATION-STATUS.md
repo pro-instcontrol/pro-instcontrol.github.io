@@ -8301,3 +8301,23 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 - Pushed `4bf8825a` (15 files / 1,215 insertions) and status docs in `ca9368cb`. Live EN/VI
   deep URLs returned 200, with TOC rows, `14 of 19` / `14/19` catalog badges and 8 live sitemap
   entries. **HP is 14/19 🟠; next units are 15–19.**
+
+## Session 2026-11-29 — Hydrocarbon Processing unit 15 published; book at 15/19
+- Unit 15 covers PDF pp. 128–142 (`PAGES_SRC = 15`): Paraxylene plant (geometric process
+  control), partial oxidation reactor, petrochemical purification/reactions, two phenol
+  entries, and four planning/scheduling entries ending with aspenONE Planning, Blending and
+  Scheduling. Four parallel writers against `work/hp_ch15_brief.md` produced `hpfig15.py`
+  (6 figures), `hp_ch15a.py` (pp. 128–133, figs 1–2), `hp_ch15b.py` (pp. 134–137, figs 3–4)
+  and `hp_ch15c.py` (pp. 138–142, figs 5–6), integrated by `hp_ch15.py`.
+- Diagrams on pp. 128, 130, 134, 136, 138 and 140 were redrawn from page images because the
+  text layer garbles private-use labels. The p. 128 prose still says “the plot below” even
+  though the printed artwork is a process schematic; this mismatch is noted in the source
+  quirk box. Pp. 138/140 share the printed generic nonlinear-model artwork with separate
+  NL Planner (olefins) and PETRO (refining) captions. Printed `continued` headings were
+  restored at all four continuation points.
+- Preflight: 6/6 SVGs XML-valid and in bounds, localized captions/aria, 1 h2, fig ids 1–6,
+  0 CJK / bare `&` / named entities / Spanish / VI-in-EN prose. Build chain: `reader_hp.py 15`,
+  `reader_book.py hp`, `books_site.py`, `make_sitemap.py`, `check_links.py` (pages 1,318,
+  local references 38,054, broken 0). `work/qa_hp_unit.py 15 ... 15` PASS EN/VI; sitemap 1,316
+  URLs with 8 unit entries; catalog badge 15/19.
+- Pushed `32470853` (15 files / 991 insertions). **HP is 15/19 🟠; next units are 16–19.**
