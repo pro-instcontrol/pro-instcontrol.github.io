@@ -26,6 +26,7 @@ BOOK["hp"] = {
 # Only translated units are registered; unbuilt units stay out of the navigation.
 SLUGS["hp"] = {
     1: "ch01-handbook-requirements-and-indexes",
+    2: "ch02-process-applications-a",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
