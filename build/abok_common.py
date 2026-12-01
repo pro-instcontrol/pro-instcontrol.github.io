@@ -37,6 +37,7 @@ SLUGS["abok"] = {
     11: "ch11-motion-control",
     12: "ch12-process-modeling",
     13: "ch13-advanced-process-control",
+    14: "ch14-control-of-batch-processes",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
