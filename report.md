@@ -5,10 +5,11 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-11-30):** *A Guide to the Automation Body of Knowledge* Unit 12
-“Process modeling” (`57152240`) is live at **12/39 🟠** — 10 source pages / printed pp. 165–174,
-7 vector figures, no tables or equations, 4 refs. **Next unit: 13 “Advanced Process Control”,
-PDF p. 178 / printed p. 175 onward (survey exact span before writing).**
+**Latest publication (2026-11-30):** *A Guide to the Automation Body of Knowledge* Unit 13
+“Advanced process control” (`fefd378b`) is live at **13/39 🟠** — 16 source pages / printed
+pp. 175–190, 11 vector figures, 13 numbered equations plus 8 worked blocks, 4 refs.
+**Next unit: 14 “Control of Batch Processes”, PDF p. 194 / printed p. 191 onward
+(survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -2234,5 +2235,29 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   URL needed cache-busted retries after Pages propagation); TOC rows, `12 of 39` /
   `12/39` badges and 8 live sitemap entries verified.
   **Next unit: 13 “Advanced Process Control”, PDF p. 178 / printed p. 175 onward.**
+
+- Unit 13 (`PAGES_SRC = 16`) was published in `fefd378b`: Topic 13 “Advanced Process
+  Control” by Gregory K. McMillan, PDF pp. 178–193 / printed pp. 175–190. The printed
+  page offset changes to **printed = PDF − 3** after the two missing pp.163–164;
+  PDF p.194 starts Topic 14 “Control of Batch Processes”. Coverage includes 13.1–13.8
+  and the singular author bio: fundamentals, four-rule fuzzy logic controller,
+  adaptive PID tuning, MPC superposition and mirror-image control, RTO, capabilities
+  and limitations, and costs/benefits.
+- New files: `build/abok_ch13.py`, `build/abok_ch13a.py`, `build/abok_ch13b.py`,
+  `build/abokfig13.py`, `build/abokfig13a.py` and `build/abokfig13b.py`, built from
+  `work/abok_ch13_brief.md` and two verified page surveys. The eleven vector figures
+  redraw the fuzzy membership plots and center-of-gravity result, adaptive PID blocks,
+  MPC response/shift plots, the batch-reactor matrix, LP constraint polygon, virtual
+  adaptation loop, full control-loop block diagram and MPC/PID trajectory comparison.
+  Equations (13-1)–(13-13) and eight worked substitutions are displayed; quirks such
+  as `CV_E`/`SD_E`, `minimum`/`maximum`, `Vol. 67. No. 9`, `Terrance`/`Terrence`,
+  `B.S.`/`M.S.` and the condition number above 10,000 are retained.
+- QA for unit 13: `work/qa_abok_fig13.py` PASS for all 11 figures; `work/qa_abok_unit13.py`
+  PASS EN/VI — 11/11 XML-valid in-bounds SVGs, captions `Figure 13-` / `Hình 13-`, fig ids
+  1–11, 0 tables, 21 eq blocks with numbers 13-1…13-13, 4 refs, 1 h2 / 1 h3 / 9 h4,
+  0 CJK / bare `&` / Spanish / VI-in-EN prose, 39 TOC rows with 13 done, badge 13/39,
+  8 sitemap entries. `check_links.py` broken 0; sitemap 1,352 URLs. Live EN/VI deep
+  URLs, TOC rows, `13 of 39` / `13/39` badges and 8 live sitemap entries verified.
+  **Next unit: 14 “Control of Batch Processes”, PDF p. 194 / printed p. 191 onward.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

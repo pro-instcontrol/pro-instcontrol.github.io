@@ -1,14 +1,14 @@
-# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 12 published)
+# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 13 published)
 
 **State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `57152240`** is the new
-*Automation Body of Knowledge* reader, **Unit 12 at 12/39 🟠**
-(“Process modeling”: 10 source pages / printed pp. 165–174, 7 vector figures,
-no tables or equations, 4 refs). **Next unit: 13 “Advanced Process Control”, PDF p. 178 /
-printed p. 175 onward (survey exact span before writing).**
+(final unit `1559e9de`). **Live chapter HEAD `fefd378b`** is the new
+*Automation Body of Knowledge* reader, **Unit 13 at 13/39 🟠**
+(“Advanced process control”: 16 source pages / printed pp. 175–190, 11 vector figures,
+13 numbered equations plus 8 worked blocks, no tables, 4 refs). **Next unit: 14 “Control
+of Batch Processes”, PDF p. 194 / printed p. 191 onward (survey exact span before writing).**
 All other registered books are complete.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).

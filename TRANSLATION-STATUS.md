@@ -8770,3 +8770,19 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 - Live EN/VI chapter URLs returned 200 (EN required cache-busted retries after Pages
   propagation); TOC rows and catalog badges verified.
   **ABOK is 12/39 🟠; next unit is 13 “Advanced Process Control”, PDF p. 178 / printed p. 175.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 13, 2026-11-30
+- Published `fefd378b`: “Advanced Process Control” by Gregory K. McMillan, PDF
+  pp. 178–193 / printed pp. 175–190 (`PAGES_SRC = 16`; offset changes to printed =
+  PDF − 3 after missing pp.163–164; PDF p.194 starts Topic 14). Full 13.1–13.8
+  coverage, 11 vector figures, 13 numbered equations plus 8 worked substitutions,
+  4 references and the singular author bio.
+- Verified brief `work/abok_ch13_brief.md` plus `work/ch13_survey_a.md` and
+  `work/ch13_survey_b.md` checked all captions, matrix equations and quirks against
+  the page renders.
+- `work/qa_abok_fig13.py` PASS (11/11 figures); `work/qa_abok_unit13.py` PASS EN/VI —
+  11 figs, 0 tables, 21 eq blocks numbered 13-1…13-13, 4 refs, 1 h2 / 1 h3 / 9 h4,
+  0 CJK / bare `&` / Spanish / VI-in-EN, TOC row 13/39, badge 13/39, 8 sitemap entries
+  (1,352 URLs total), `check_links.py` broken 0.
+- Live EN/VI chapter URLs, TOC rows and catalog badges returned 200/verified.
+  **ABOK is 13/39 🟠; next unit is 14 “Control of Batch Processes”, PDF p. 194 / printed p. 191.**
