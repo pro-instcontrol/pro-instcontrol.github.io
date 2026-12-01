@@ -1358,6 +1358,7 @@ BOOKS = {
             13: "ch13-advanced-process-control",
             14: "ch14-control-of-batch-processes",
             15: "ch15-environmental",
+            16: "ch16-environmental-monitoring",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
