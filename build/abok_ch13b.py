@@ -1,0 +1,805 @@
+# -*- coding: utf-8 -*-
+"""ABOK Unit 13, part B — Topic 13, Advanced Process Control.
+
+Source: A Guide to the Automation Body of Knowledge, 2nd ed., PDF pp. 185-193
+(printed pp. 182-190). Exposes body_vi() and body_en() for the tail of 13.4
+(printed p. 182: bump/PRBS test rules and Figure 13-6), then sections 13.5
+Real Time Optimization, 13.6 Capabilities and Limitations, 13.7 Costs and
+Benefits and 13.8 References. Figures 6-11 are placed in order in each body;
+equations (13-11)-(13-13) are displayed as 2x2 matrix blocks. The h2/h3
+shell, the reference list, the author bio, the source note and the
+unofficial-translation paragraph are supplied by the integration shell.
+"""
+from abok_common import h4, p, eq, fig
+import abokfig13 as F
+
+
+def _matrix(a, b, c, d):
+    """Printed 2x2 gain matrix with column vectors, kept in printed notation."""
+    return (
+        '<span class="matrix" style="white-space:pre">'
+        '[ΔCV₁] = [%s  %s] * [ΔMV₁]\n'
+        '[ΔCV₂]   [%s  %s]   [ΔMV₂]'
+        '</span>' % (a, b, c, d)
+    )
+
+
+E11 = _matrix("4.1", "6.0", "4.4", "6.2")
+E12 = _matrix("4.1", "6.0", "2.2", "3.1")
+E13 = _matrix("1", "0.001", "100", "1")
+
+
+def body_vi():
+    b = []
+
+    # Tail of printed p. 182 (13.4), carried over into this module because
+    # writer A stops at figure 13-5.
+    b.append(p("Thử nghiệm quy trình đầu tiên thực hiện một thay đổi bước đơn giản "
+               "ở từng MV và DV và thường được gọi là thử nghiệm bước (bump test). "
+               "Thử nghiệm ban đầu này cung cấp ước tính các thông số mô hình cũng "
+               "như đánh giá kích thước bước và thời gian đến trạng thái ổn định. "
+               "Các thông số này cung cấp ước tính số điều kiện của ma trận, vốn "
+               "rất quan trọng để đánh giá các biến đã chọn."))
+    b.append(p("Thử nghiệm tiếp theo là hoặc một chuỗi các bước nhiều hơn, mỗi bước "
+               "được giữ trong thời gian dài nhất đến trạng thái ổn định, hoặc một "
+               "dãy nhị phân giả ngẫu nhiên (PRBS). Thử nghiệm PRBS được ưu tiên vì "
+               "nó kích thích nhiều tần số hơn của quy trình và khi kết hợp với mô "
+               "hình nhiễu có thể loại bỏ ảnh hưởng của nhiễu và các xáo trộn tải. "
+               "Trong thử nghiệm PRBS, mỗi bước tiếp theo đi theo hướng ngược lại "
+               "như thử nghiệm bước, nhưng thời gian giữa các bước liên tiếp là "
+               "ngẫu nhiên (như tung đồng xu). Tuy nhiên, một hoặc nhiều bước phải "
+               "được giữ đến trạng thái ổn định và thời gian tối thiểu giữa các "
+               "bước, gọi là thời gian đảo chiều (flip time), phải lớn hơn một "
+               "phần của thời gian trễ. Về mặt lý thuyết, thời gian đảo chiều có "
+               "thể nhỏ tới 1/8 của thời gian trễ, nhưng trên thực tế người ta "
+               "đã thấy các quy trình công nghiệp thường yêu cầu thời gian đảo "
+               "chiều lớn hơn 1/2 của thời gian trễ."))
+    b.append(p("Số lần đảo chiều và do đó thời gian của thử nghiệm PRBS được tăng "
+               "lên đối với các quy trình có nhiều nhiễu và xáo trộn không đo "
+               "được. Thời gian thử nghiệm PRBS thông thường khoảng 10 lần thời "
+               "gian dài nhất đến trạng thái ổn định nhân với số đầu vào của quy "
+               "trình. Ví dụ, thời gian thử nghiệm PRBS điển hình là bốn giờ cho "
+               "một quy trình có bốn biến thao tác và T₉₈ tối đa là sáu phút. Đối "
+               "với các cột chưng cất, thử nghiệm có thể dễ dàng kéo dài qua vài "
+               "ca làm việc và dễ bị gián đoạn do vận hành bất thường. Mặc dù về "
+               "mặt lý thuyết thử nghiệm PRBS có thể thực hiện các bước ở tất cả "
+               "các biến thao tác, nhưng các thử nghiệm PRBS thường được chia "
+               "thành các thử nghiệm riêng cho từng biến thao tác để giảm nguy cơ "
+               "bị gián đoạn và làm cho quá trình nhận dạng dễ dàng hơn. Nếu có "
+               "hơn một biến thao tác được dịch chuyển, điều quan trọng là các "
+               "bước dịch chuyển đó không tương quan. Dãy PRBS được thiết kế để "
+               "cung cấp thời gian bước ngẫu nhiên và các bước dịch chuyển "
+               "không tương quan, nhằm đảm bảo phần mềm nhận dạng quy trình chứ "
+               "không phải nhận dạng người vận hành."))
+    b.append(p("Đôi khi ngay cả phần mềm tinh vi nhất cũng bị rối và có thể gây ra "
+               "sai số lớn trong các thông số, thậm chí cả phản ứng sai hướng. Kỹ "
+               "sư nên ước tính độ khuếch đại của quy trình, độ trễ thời gian và "
+               "hằng số thời gian trễ từ thử nghiệm bước đơn giản, và kiểm tra "
+               "rằng hướng của mô hình cùng các ước tính thông số phù hợp với "
+               "những quan sát này và với các nguyên lý cơ bản của quy trình. Các "
+               "giá trị ước tính thủ công có thể được dùng khi phần mềm không tìm "
+               "được mô hình phù hợp với dữ liệu. Nguyên tắc là “nếu bạn nhìn "
+               "thấy mô hình và nó hợp lý, hãy dùng nó.”"))
+
+    b.append(h4("13.5 Tối ưu hóa theo thời gian thực",
+                "13.5 Real Time Optimization"))
+    b.append(fig(6, F.fig_f1306()))
+    b.append(fig(7, F.fig_f1307()))
+    b.append(p("Nếu cần đơn giản là tối đa hóa nguồn cấp hoặc tối thiểu hóa lưu "
+               "lượng tiện ích hoặc thuốc thử, một biến được điều khiển là điểm "
+               "đặt của dòng được thao tác sẽ được thêm vào ma trận. Điểm đặt của "
+               "vòng lưu lượng được tăng dần về phía giới hạn của nó cho đến khi "
+               "có một vi phạm dự kiến của ràng buộc hoặc một sai số quá lớn của "
+               "biến được điều khiển. Mặc dù cách triển khai chính là cho lưu "
+               "lượng, nó cũng có thể được dùng để tối đa hóa các biến thao "
+               "tác khác."))
+    b.append(p("Điều quan trọng cần nhận ra là điểm tối ưu luôn nằm tại giao điểm "
+               "của các ràng buộc. Có thể hình dung rõ nhất điều này bằng cách "
+               "nhìn vào đồ thị đường cho các giá trị nhỏ nhất và lớn nhất của "
+               "các biến được điều khiển, biến ràng buộc và biến thao tác, được "
+               "vẽ trên một trục chung của các biến thao tác như trong Hình "
+               "13-8."))
+    b.append(fig(8, F.fig_f1308()))
+    b.append(p("Nếu các mục tiêu tốt nhất cho các biến được điều khiển có giá trị "
+               "cố định, hoặc nếu cùng một giao điểm luôn là điểm tối ưu trong "
+               "Hình 13-8, thì các mục tiêu có thể được đặt thủ công dựa trên "
+               "kiến thức quy trình thu được trong quá trình phát triển và vận "
+               "hành MPC và RTO. Trong trường hợp này, chương trình tuyến tính "
+               "(LP) hoặc RTO có thể chạy ở chế độ tư vấn. Nếu các mục tiêu tối "
+               "ưu của biến được điều khiển chuyển sang các giao điểm khác nhau "
+               "dựa trên chi phí, giá cả hoặc cơ cấu sản phẩm, thì LP có thể "
+               "liên tục tìm ra các mục tiêu mới. Nếu các đường của các biến "
+               "được vẽ trong Hình 13-8 dịch chuyển do thay đổi điều kiện quy "
+               "trình hoặc thiết bị và làm cho vị trí các giao điểm thay đổi, "
+               "thì cần một mô hình quy trình độ trung thực cao để tìm điểm tối "
+               "ưu. Các mô phỏng trạng thái ổn định được chạy cho các quy trình "
+               "liên tục. Trước hết, mô hình được đối chiếu để khớp hơn với nhà "
+               "máy bằng cách giải các thông số mô hình, chẳng hạn như hệ số "
+               "truyền nhiệt và hiệu suất đĩa tháp. Sau đó mô hình được hội tụ "
+               "để tìm các điểm tối ưu. Quy trình này được lặp lại nhiều lần và "
+               "kết quả được lấy trung bình khi nhà máy không ở trạng thái ổn "
+               "định. Đối với các thao tác theo mẻ và những trường hợp động học "
+               "cùng vận hành không ổn định là quan trọng, các mô hình động có "
+               "thông số đã được điều chỉnh bằng MPC và một nhà máy ảo như "
+               "trong Hình 13-9 có thể chạy nhanh hơn thời gian thực để tìm điểm "
+               "tối ưu."))
+    b.append(p("Bất kỳ biến được điều khiển nào mà điểm đặt của nó cần được tối "
+               "ưu hóa đều là ứng viên hàng đầu cho MPC, vì MPC rất giỏi đáp ứng "
+               "các thay đổi điểm đặt và xử lý ràng buộc cùng tương tác. Kết quả "
+               "tốt nhất của tối ưu hóa theo thời gian thực đạt được trong điều "
+               "khiển đa biến khi các điểm đặt được gửi tới MPC thay vì tới các "
+               "bộ điều khiển PID."))
+
+    b.append(h4("13.6 Khả năng và hạn chế",
+                "13.6 Capabilities and Limitations"))
+    b.append(fig(9, F.fig_f1309()))
+    b.append(p("FLC có thể cung cấp hiệu chỉnh phản hồi phi tuyến cho các xáo "
+               "trộn và thay đổi điểm đặt, trong đó độ khuếch đại và tác dụng "
+               "reset tăng lên khi sai số điều khiển phản hồi lớn dần. Nếu các "
+               "hệ số tỉ lệ đã được điều chỉnh cho một phạm vi tỉ lệ thời gian "
+               "chết trên hằng số thời gian thấp và cho kích thước điển hình "
+               "của một thay đổi điểm đặt, thì đã chứng minh được FLC mang lại "
+               "cả khả năng loại bỏ tải và đáp ứng điểm đặt tốt hơn bộ điều "
+               "khiển PID đối với quy trình có hằng số thời gian lớn. Những cải "
+               "thiện rõ rệt nhất thấy ở các vòng nhiệt độ, vốn có độ trễ nhiệt "
+               "lớn. Vì lý do này, các nhà sản xuất hệ thống điều khiển nhiệt độ "
+               "máy ép đùn cung cấp FLC."))
+    b.append(p("Thứ tự thực hiện các luật không quan trọng đối với FLC và có thể "
+               "dễ dàng thêm luật mới dựa trên logic quyết định từ một kỹ sư "
+               "quy trình thành thạo và am hiểu. Tuy nhiên, các hệ số tỉ lệ và "
+               "hiệu năng của thuật toán FLC heuristic khó tính toán trước, "
+               "khiến hành vi của một FLC chuyên dụng trở nên không thể đoán "
+               "trước. Việc thử nghiệm kỹ cho các tình huống bất thường và xáo "
+               "trộn không đo được trong một nhà máy ảo đã được điều chỉnh có "
+               "thể giảm bớt những lo ngại này."))
+    b.append(p("Mọi điều khiển dựa trên mô hình đều dựa trên một sự đơn giản hóa "
+               "động học của quy trình. Hình 13-10 với sơ đồ khối của một vòng "
+               "và sự hiểu biết thực tế hơn về các thông số mô hình cho thấy "
+               "những vấn đề tiềm ẩn trong việc triển khai điều khiển thích "
+               "ứng và điều khiển dự báo mô hình."))
+    b.append(fig(10, F.fig_f1310()))
+    b.append(p("Độ khuếch đại của quy trình thực chất là độ khuếch đại vòng hở "
+               "hoặc tĩnh, là tích của các độ khuếch đại liên quan đến biến thao "
+               "tác, biến quy trình và biến được điều khiển. Đối với một biến "
+               "thao tác là van điều khiển, độ khuếch đại là độ dốc của đặc tính "
+               "lắp đặt tại một vị trí van nhất định đối với một van hoàn hảo. "
+               "Vùng chết của van do khe hở cơ khí và độ phân giải do kẹt-dính "
+               "(sticktion) làm giảm độ khuếch đại ở mức phụ thuộc vào hướng và "
+               "kích thước của thay đổi trong đầu ra bộ điều khiển. Một độ trượt "
+               "lớn hơn độ dính sẽ làm tăng độ khuếch đại của van. Vùng chết sẽ "
+               "gây ra chu trình liên tục trong các quy trình tích phân, chẳng "
+               "hạn như mức, và trong các hệ thống điều khiển tầng (cascade) mà "
+               "cả hai bộ điều khiển đều có tác dụng tích phân. Hiện tượng "
+               "kẹt-trượt (stick-slip) sẽ gây ra chu trình giới hạn trong mọi "
+               "hệ thống điều khiển. Vùng chết và kẹt-trượt quá mức là nguyên "
+               "nhân chính gây thất bại của các bộ điều khiển thích ứng. Đối với "
+               "các biến quy trình quan trọng hơn, chẳng hạn như nhiệt độ và "
+               "thành phần, độ khuếch đại của quy trình là hàm phi tuyến của tỉ "
+               "lệ giữa lưu lượng được thao tác và lưu lượng nguồn cấp, do đó "
+               "tỉ lệ nghịch với lưu lượng nguồn cấp. Đối với mọi thuật toán "
+               "điều khiển, chẳng hạn như PID với đầu vào phần trăm, độ khuếch "
+               "đại của biến được điều khiển tỉ lệ nghịch với dải hiệu chuẩn "
+               "của phép đo."))
+    b.append(p("Hằng số thời gian của quy trình về cơ bản là hằng số thời gian "
+               "lớn nhất trong vòng; nó không nhất thiết phải nằm ở quy trình "
+               "mà có thể nằm ở van, phép đo và bộ điều khiển bên cạnh quy "
+               "trình. Hằng số thời gian của van điều khiển do các cơ cấu chấp "
+               "hành lớn cực kỳ khó dự đoán và phụ thuộc vào kích thước thay đổi "
+               "của đầu ra bộ điều khiển. Hằng số thời gian của quy trình có "
+               "thể là các độ trễ tương tác phụ thuộc vào sự khác biệt về nhiệt "
+               "độ và thành phần, hoặc được suy ra từ thời gian lưu trú tỉ lệ "
+               "nghịch với thông lượng. Hằng số thời gian của cảm biến nhiệt độ "
+               "và điện cực bị ảnh hưởng lớn bởi vận tốc, điều kiện quy trình, "
+               "vị trí cảm biến và cấu trúc cảm biến."))
+    b.append(p("Thời gian chết của quy trình thực chất là tổng thời gian chết "
+               "của vòng, là tổng của tất cả các độ trễ thuần túy từ thời gian "
+               "chết trước khi chuyển động của cơ cấu chấp hành, thời gian chết "
+               "do khe hở và kẹt-dính của van, độ trễ vận chuyển của quy trình "
+               "và cảm biến tỉ lệ nghịch với lưu lượng, độ trễ quy trình không "
+               "dự đoán được do trộn không lý tưởng, và thời gian thực thi của "
+               "các thiết bị và thuật toán số. Tất cả các hằng số thời gian nhỏ "
+               "hơn hằng số thời gian lớn nhất sẽ cộng thêm một thời gian chết "
+               "tương đương bằng một phần của hằng số thời gian nhỏ, và phần "
+               "này càng lớn khi kích thước của nó càng nhỏ so với hằng số "
+               "thời gian lớn nhất."))
+    b.append(p("Các bộ điều khiển thích ứng yêu cầu quy trình phải được kích "
+               "thích bằng một thay đổi đã biết để nhận dạng độ khuếch đại, "
+               "thời gian chết và hằng số thời gian của quy trình. Khi bộ điều "
+               "khiển ở chế độ tay, các thay đổi vị trí van do người vận hành "
+               "thực hiện sẽ kích hoạt việc nhận dạng mô hình quy trình. Khi bộ "
+               "điều khiển ở chế độ tự động, các xung nhỏ được tự động đưa vào "
+               "đầu ra bộ điều khiển hoặc các thay đổi điểm đặt sẽ khởi động "
+               "quá trình nhận dạng. Các mô hình được cho là xây dựng từ vận "
+               "hành điều khiển vòng kín mà không có kích thích đã biết thực "
+               "chất là sự kết hợp của quy trình và bộ điều khiển. Các nghiên "
+               "cứu đã chỉ ra rằng không thể trích xuất đáng tin cậy toàn bộ mô "
+               "hình quy trình từ mô hình kết hợp của bộ điều khiển và quy "
+               "trình khi có xáo trộn không biết trước và vận hành yên tĩnh."))
+    b.append(p("Trừ khi quy trình thể hiện hoặc mô phỏng một đáp ứng tích phân "
+               "hoặc đáp ứng vượt tăng (runaway), một bộ điều khiển thích ứng "
+               "có mô hình được nhận dạng từ các kích thích sẽ phải đợi đến "
+               "thời gian đạt trạng thái ổn định để tìm độ khuếch đại, thời gian "
+               "chết và hằng số thời gian của quy trình. Đối với một quy trình "
+               "tự điều chỉnh, tức là quy trình sẽ đi đến trạng thái ổn định, "
+               "thời gian để đạt trạng thái ổn định là tổng thời gian chết của "
+               "vòng cộng với bốn hằng số thời gian. Đối với các quy trình có "
+               "hằng số thời gian lớn, thời gian cần cho thích ứng là chậm. "
+               "Trong trường hợp hằng số thời gian lớn hơn nhiều thời gian "
+               "chết, việc chỉ định quy trình là một bộ tích phân giả cho phép "
+               "hoàn tất nhận dạng trong khoảng bốn lần thời gian chết, có thể "
+               "nhanh hơn dễ dàng một bậc độ lớn. Điều này đặc biệt quan trọng "
+               "đối với các thao tác theo mẻ vì thường không có trạng thái ổn "
+               "định."))
+    b.append(p("Các bộ điều khiển nhận dạng mẫu phải đợi một số dao động tắt "
+               "dần, mỗi dao động ít nhất bằng bốn hoặc nhiều hơn tổng thời "
+               "gian chết của vòng. Vì vậy, đối với các quy trình có thời gian "
+               "chết rất lớn, việc nhận dạng diễn ra chậm. Nhiễu và chu trình "
+               "giới hạn từ các van không lý tưởng có thể dẫn đến kết quả sai. "
+               "Các bộ tích phân và đáp ứng vượt tăng với cửa sổ độ khuếch đại "
+               "cho phép — trong đó độ khuếch đại của bộ điều khiển quá thấp "
+               "cũng như quá cao đều gây dao động — có thể gây ra vòng xoáy đi "
+               "xuống của độ khuếch đại."))
+    b.append(p("Hình 13-11 cho thấy MPC nhìn thấy quỹ đạo của từng biến được "
+               "điều khiển và biến ràng buộc như thế nào từ các thay đổi của "
+               "biến thao tác và biến xáo trộn."))
+    b.append(fig(11, F.fig_f1311()))
+    b.append(p("Ngược lại, bộ điều khiển PID chỉ thấy giá trị hiện tại và tốc "
+               "độ thay đổi của biến được điều khiển. Việc thêm bộ bù thời gian "
+               "chết chỉ kéo dài tầm nhìn tương lai của nó đến cuối thời gian "
+               "chết. Tuy nhiên, ngoài chế độ tích phân (reset), nó còn có chế "
+               "độ vi phân (rate) cung cấp một số dự báo dựa trên độ dốc của đáp "
+               "ứng biến được điều khiển và chế độ tỉ lệ (gain) tạo ra hành "
+               "động ngay lập tức và đột ngột. Có thể thêm điều khiển dự báo "
+               "(feedforward) và giải ghép nối (decoupling), nhưng việc cộng "
+               "các tín hiệu này vào đầu ra bộ điều khiển lại dựa trên các giá "
+               "trị hiện tại, không có tác động tương lai được chiếu tính, và "
+               "được thiết kế để đạt mục tiêu đưa một biến được điều khiển duy "
+               "nhất trở lại điểm đặt của nó."))
+    b.append(p("Những khác biệt căn bản này giữa MPC và PID là chìa khóa cho ưu "
+               "thế tương đối của từng loại trong các ứng dụng. MPC mang lại lợi "
+               "thế hiệu năng để đáp ứng các mục tiêu quy trình và xử lý các "
+               "tương tác. Vì nó cũng tính toán quỹ đạo của các biến bị ràng "
+               "buộc và có khả năng tích hợp sẵn để kìm nén bước dịch chuyển "
+               "cũng như tối đa hóa hay tối thiểu hóa một biến thao tác, nên nó "
+               "rất phù hợp cho các bài toán điều khiển đa biến và tối ưu hóa."))
+    b.append(p("Thuật toán PID không giả định gì về tương lai và được chỉnh để "
+               "cung cấp hành động ngay lập tức dựa trên sự thay đổi và tốc độ "
+               "thay đổi, cùng hành động thúc đẩy thông qua reset để loại bỏ "
+               "sai lệch tĩnh. PID mang lại lợi thế hiệu năng cho các đáp ứng "
+               "vượt tăng và phi tuyến cũng như các xáo trộn tải không đo được, "
+               "do đó không biết trước, trong đó mức độ và tốc độ thay đổi của "
+               "biến quy trình là manh mối thiết yếu."))
+    b.append(p("Chìa khóa để quyết định một vòng có nên giữ là bộ điều khiển PID "
+               "hay không là mức độ cần thiết của chế độ tỉ lệ và vi phân. Đối "
+               "với các bộ điều khiển chỉnh tốt với cài đặt độ khuếch đại lớn "
+               "(> 4) hoặc cài đặt tốc độ lớn (> 60 giây), có thể không nên "
+               "chuyển sang MPC. Những cài đặt như vậy thường thấy ở các vòng "
+               "điều khiển chặt chẽ nhiệt độ, áp suất và mức của tháp và lò phản "
+               "ứng. Các bộ điều khiển PID phát huy tốt ở đáp ứng êm và dần của "
+               "hằng số thời gian lớn (độ khuếch đại tích phân thấp) và có thể "
+               "đạt được khả năng loại bỏ xáo trộn tải không đo được mà khó sao "
+               "chép."))
+    b.append(p("Sự rung chuyển A/D và giới hạn độ phân giải của các dải đo lớn "
+               "cho đầu vào nhiệt độ đưa qua thẻ DCS thay vì qua bộ phát thông "
+               "minh chuyên dụng làm giảm nghiêm trọng lượng tác dụng vi phân mà "
+               "PID có thể dùng mà không gây rung van. Nhiễu tần số thấp từ độ "
+               "phân tán của kết quả đọc máy phân tích cũng ngăn cản việc dùng "
+               "trọn vẹn tác dụng vi phân. Bộ lọc biến quy trình có thể giúp ích "
+               "nếu được cài đặt hợp lý dựa trên thời gian thực thi mô-đun DCS "
+               "và thời gian cập nhật phân tích. MPC ít nhạy với nhiễu đo và độ "
+               "phân giải cảm biến hơn vì nó nhìn sai số trên một chân trời "
+               "thời gian và không tính đạo hàm."))
+    b.append(p("Vùng chết của van (khe hở cơ khí) và độ phân giải (kẹt-trượt) là "
+               "vấn đề cho cả PID lẫn MPC. Trong MPC, việc tăng giới hạn kích "
+               "thước bước dịch chuyển tối thiểu lên mức vừa nhỏ hơn độ phân "
+               "giải sẽ giúp giảm thời gian chết do vùng chết và độ phân giải "
+               "của van, nhưng sẽ không loại bỏ được các chu trình giới hạn."))
+    b.append(p("Nhìn chung, có sự đánh đổi giữa hiệu năng (đỉnh nhỏ nhất và sai "
+               "số tích phân nhỏ nhất trong biến được điều khiển) và độ bền vững "
+               "(thay đổi không biết trước lớn nhất được phép của độ khuếch đại, "
+               "thời gian chết hoặc hằng số thời gian của quy trình). Hiệu năng "
+               "càng cao thì độ bền vững càng thấp."))
+    b.append(p("Tăng thời gian chết của quy trình thêm 50% có thể gây dao động "
+               "tắt dần trong một PID được chỉnh điển hình, nhưng giảm thời gian "
+               "chết của quy trình đi 50% có thể gây dao động tăng dần trong một "
+               "MPC với cài đặt mặc định mà ban đầu có hiệu năng tốt hơn PID."))
+    b.append(p("MPC nhạy với sự giảm thời gian chết hơn là với sự tăng. Giảm thời "
+               "gian chết của quy trình nhanh chóng dẫn đến dao động tăng dần "
+               "nhanh hơn nhiều so với chu kỳ tới hạn. Tăng thời gian chết biểu "
+               "hiện thành dao động chậm hơn nhiều với một chu trình giới hạn "
+               "tần số cao chồng lên. PID trở nên không ổn định khi thời gian "
+               "chết của quy trình tăng. Giảm thời gian chết của quy trình đối "
+               "với PID chỉ đồng nghĩa với mất cơ hội, liên quan đến thời gian "
+               "reset của bộ điều khiển lớn hơn mức tối ưu và độ khuếch đại của "
+               "bộ điều khiển nhỏ hơn mức tối ưu bị tăng lên."))
+    b.append(p("Đối với một biến được điều khiển và một biến thao tác duy nhất, "
+               "điều khiển dự báo mô hình cho thấy cải thiện lớn nhất so với PID "
+               "đối với quy trình mà thời gian chết lớn hơn hằng số thời gian. "
+               "Tuy nhiên, MPC nhạy hơn với sự thay đổi không biết trước của "
+               "thời gian chết."))
+    b.append(p("Đối với các xáo trộn đo được, MPC nói chung có mô hình xáo trộn "
+               "động tốt hơn bộ điều khiển PID có điều khiển dự báo, chủ yếu vì "
+               "khó xác định đúng các thời gian lead-lag của dự báo. Thường thì "
+               "bù động dự báo cho các bộ điều khiển PID bị bỏ qua hoặc được "
+               "chỉnh bằng thử và sai."))
+    b.append(p("Đối với ràng buộc, MPC dự báo vi phạm tương lai bằng cách nhìn "
+               "giá trị cuối của quỹ đạo so với giới hạn. MPC có thể xử lý đồng "
+               "thời nhiều ràng buộc. Trong khi đó, các bộ điều khiển PID ghi "
+               "đè xử lý ràng buộc từng cái một thông qua chọn tín hiệu thấp "
+               "hoặc cao của đầu ra các bộ điều khiển PID."))
+    b.append(p("Đối với tương tác, MPC tốt hơn nhiều bộ điều khiển PID. Việc "
+               "thêm giải ghép nối vào PID thường chỉ dựa trên độ khuếch đại "
+               "trạng thái ổn định. Tuy nhiên, lợi ích của MPC so với các bộ "
+               "điều khiển PID bị chỉnh kém hoặc đã giải ghép nối suy giảm khi "
+               "số điều kiện của ma trận tăng."))
+    b.append(p("Các độ khuếch đại trạng thái ổn định trong ma trận 2x2 của "
+               "Phương trình 13-11 cho thấy mỗi biến thao tác có cùng ảnh hưởng "
+               "lên các biến được điều khiển. Các đầu vào của quy trình có quan "
+               "hệ tuyến tính. Định thức gần bằng không và đưa ra cảnh báo rằng "
+               "MPC không phải là giải pháp khả thi."))
+    b.append(eq(E11, "13-11"))
+    b.append(p("Các độ khuếch đại trạng thái ổn định của một biến được điều "
+               "khiển đối với mỗi biến thao tác trong Phương trình 13-12 không "
+               "bằng nhau mà có tỉ lệ với nhau. Các đầu ra của quy trình có quan "
+               "hệ tuyến tính. Các hệ thống như vậy được gọi là cứng (stiff) vì "
+               "các biến được điều khiển cùng dịch chuyển. Hệ thống thiếu tính "
+               "linh hoạt để dịch chuyển chúng độc lập nhằm đạt điểm đặt tương "
+               "ứng. Một lần nữa, định thức gần bằng không và đưa ra cảnh báo "
+               "rằng MPC không phải là giải pháp khả thi."))
+    b.append(eq(E12, "13-12"))
+    b.append(p("Các độ khuếch đại trạng thái ổn định cho biến thao tác thứ nhất "
+               "(MV₁) lớn hơn nhiều bậc độ lượng so với biến thao tác thứ hai "
+               "(MV₂) trong Phương trình 13-13. Về cơ bản chỉ có một biến thao "
+               "tác MV₁ vì ảnh hưởng của MV₂ là không đáng kể khi so sánh. Tiếc "
+               "là định thức lại là 0.9, đủ xa trên mức không để tạo ra cảm giác "
+               "an toàn giả tạo. Số điều kiện của ma trận cho thấy dấu hiệu tiềm "
+               "ẩn của vấn đề mang tính phổ quát hơn cả định thức hay ma trận độ "
+               "khuếch đại tương đối. Số điều kiện càng cao thì vấn đề càng "
+               "lớn. Đối với Phương trình 13-13, số điều kiện vượt quá 10,000."))
+    b.append(eq(E13, "13-13"))
+    b.append(p("Số điều kiện nên được phần mềm tính toán và xem xét trước khi "
+               "đưa MPC vào vận hành. Có thể kiểm tra trực quan ma trận để tìm "
+               "dấu hiệu của các vấn đề hiệu năng tiềm ẩn của MPC bằng cách tìm "
+               "các độ khuếch đại trong một cột có cùng dấu và kích thước, các "
+               "độ khuếch đại khác nhau từ một bậc độ lượng trở lên, và các độ "
+               "khuếch đại trong một hàng có tỉ lệ với độ khuếch đại của hàng "
+               "khác. Độ khuếch đại quy trình rất cao có thể khiến thay đổi của "
+               "MV quá gần vùng chết và giới hạn độ phân giải của van điều "
+               "khiển, còn độ khuếch đại quy trình rất thấp có thể khiến MV "
+               "chạm tới giới hạn đầu ra."))
+
+    b.append(h4("13.7 Chi phí và lợi ích", "13.7 Costs and Benefits"))
+    b.append(p("Chi phí của một FLC thay thế PID đã được chứng minh trong công "
+               "nghiệp cũng tương đương chi phí của một PID. Chi phí của bộ "
+               "điều khiển thích ứng dao động từ $2K đến $20K cho mỗi vòng. Chi "
+               "phí phần mềm MPC dao động từ $10K đến $100K, tùy theo số biến "
+               "thao tác. Chi phí phần mềm mô hình hóa quy trình độ trung thực "
+               "cao cho tối ưu hóa theo thời gian thực dao động từ $20K đến "
+               "$200K. Chi phí lắp đặt của FLC và bộ điều khiển thích ứng tương "
+               "tự như bộ điều khiển PID. Chi phí lắp đặt của MPC và RTO dao "
+               "động từ khoảng 2 đến 20 lần chi phí phần mềm, tùy vào tình "
+               "trạng của nhà máy và mức độ am hiểu cùng độ phức tạp của quy "
+               "trình và các xáo trộn của nó."))
+    b.append(p("Các thử nghiệm quy trình và nhận dạng mô hình cho thấy các phép "
+               "đo bị thiếu hoặc không lặp lại được và các van điều khiển hoạt "
+               "động lỏng lẻo hoặc có kích thước không phù hợp. Nên thực hiện "
+               "các thử nghiệm bước sơ bộ đơn giản để đưa ra ước tính dự án về "
+               "chi phí nâng cấp và thời gian thử nghiệm."))
+    b.append(p("Thường thì một nhà máy đang vận hành vượt công suất danh định "
+               "hoặc ở những điều kiện và sản phẩm không bao giờ được dự tính. "
+               "MPC hoặc RTO được áp dụng cho một nhà máy liên tục bị xáo trộn "
+               "bởi các nhiễu loạn không đo được, hoặc nơi các tình huống bất "
+               "thường là chuyện thường, đòi hỏi một lượng thời gian khổng lồ "
+               "cho thử nghiệm và đưa vào vận hành."))
+    b.append(p("Việc sử dụng đúng đắn điều khiển tiến trình nâng cao có thể "
+               "giảm độ biến thiên của một phép đo thành phần hoặc chất lượng "
+               "then chốt. Giảm độ biến thiên là thiết yếu để tối thiểu hóa sản "
+               "phẩm bị hạ cấp, tái chế, trả lại hoặc bỏ đi. Ít rõ ràng hơn là "
+               "sản phẩm bị cho đi dưới dạng độ tinh khiết hoặc số lượng dư "
+               "thừa để đề phòng biến thiên. Các lợi ích khác từ giảm độ biến "
+               "thiên thường biểu hiện thành tối thiểu hóa lưu lượng nhiên "
+               "liệu, nguyên liệu, thuốc thử, hồi lưu, hơi, chất làm mát, tuần "
+               "hoàn hoặc xả, và lựa chọn điểm đặt tối ưu hơn. Lợi ích đáng kể "
+               "bắt nguồn từ các cải tiến đối với hệ thống điều khiển điều "
+               "chỉnh cơ bản được xác định trong quá trình thử nghiệm. Những "
+               "lợi ích mới trong lĩnh vực quản lý tình huống bất thường đang "
+               "được khám phá bằng cách theo dõi các mô hình điều khiển thích "
+               "ứng như chỉ báo thay đổi của dụng cụ đo, van và thiết bị."))
+    b.append(p("Lợi ích của MPC nói chung dao động từ 1 đến 4% chi phí hàng hóa "
+               "đối với các quy trình liên tục, với mức trung bình khoảng 2%. "
+               "Lợi ích của MPC cho các quy trình nuôi cấy theo mẻ (fed-batch) "
+               "có thể lớn gấp 10 lần vì các biến thao tác không đổi hoặc được "
+               "trình tự hóa bất chấp điều kiện thay đổi khi mẻ tiến triển. Các "
+               "công nghệ điều khiển tiến trình nâng cao khác có lợi ích trung "
+               "bình thấp hơn đáng kể. RTO đã có những thất bại ngoạn mục nhất "
+               "nhưng cũng có tiềm năng tương lai lớn nhất."))
+
+    b.append(h4("13.8 Tài liệu tham khảo", "13.8 References"))
+    return "".join(b)
+
+
+def body_en():
+    b = []
+
+    # Tail of printed p. 182 (13.4), carried over into this module because
+    # writer A stops at figure 13-5.
+    b.append(p("The first process test makes a simple step change in each MV and "
+               "DV and is commonly known as a bump test. This initial test "
+               "provides an estimate of the model parameters as well as an "
+               "evaluation of the step size and time to steady state. The "
+               "parameters provide an estimate of the condition number of the "
+               "matrix that is critical for evaluation of the variables "
+               "selected."))
+    b.append(p("The next test is either a more numerous series of steps each "
+               "held for the longest time to steady state or a pseudo random "
+               "binary sequence (PRBS). The PRBS test is favored because it "
+               "excites more of the frequencies of the process and when combined "
+               "with a noise model can eliminate the effects of noise and load "
+               "upsets. In a PRBS test, each subsequent step is in opposite "
+               "directions like the bump test, but the time between successive "
+               "steps is random (a coin toss). However, one or more of the steps "
+               "must be held to steady state and the minimum time between steps, "
+               "called the flip time, must be larger than a fraction of the time "
+               "lag. Theoretically the flip time could be as small as 1/8 of the "
+               "time lag, but in practice it has been found that industrial "
+               "processes generally require flip times larger than 1/2 of the "
+               "time lag."))
+    b.append(p("The number of flips and consequently the duration of the PRBS "
+               "test are increased for processes with extensive noise and "
+               "unmeasured upsets. A normal PRBS test time is about 10 times the "
+               "longest time to steady state multiplied by the number of process "
+               "inputs. For example, a typical PRBS test time would be four "
+               "hours for a process with four manipulated variables and a "
+               "maximum T₉₈ of six minutes. For distillation columns, the test "
+               "can easily span several shifts and is susceptible to interruption "
+               "by abnormal operation. While the PRBS test can theoretically make "
+               "moves in all of the manipulated variables, PRBS tests are often "
+               "broken up into individual tests for each manipulated variable to "
+               "reduce the risk from an interruption and to make the "
+               "identification process easier. If more than one manipulated "
+               "variable is moved, it is important that the moves not be "
+               "correlated. The PRBS sequence is designed to provide random step "
+               "durations and uncorrelated moves to insure the software will "
+               "identify the process rather than the operator."))
+    b.append(p("Sometimes even the most sophisticated software gets confused and "
+               "can cause gross errors in parameters and even a response in the "
+               "wrong direction. The engineer should estimate the process gain, "
+               "time delay, and time lag from the simple bump test and verify "
+               "that the model direction and parameter estimates are consistent "
+               "with these observations and process fundamentals. The manually "
+               "estimated values can be used when the software has failed to "
+               "find a model that fits the data. The rule is “if you can see "
+               "the model, and it makes sense, use it.”"))
+
+    b.append(h4("13.5 Real Time Optimization", "13.5 Real Time Optimization"))
+    b.append(fig(6, F.fig_f1306()))
+    b.append(fig(7, F.fig_f1307()))
+    b.append(p("If a simple maximization of feed or minimization of utility or "
+               "reagent flow is needed, a controlled variable that is the "
+               "setpoint of the manipulated flow is added to the matrix. The "
+               "setpoint of the flow loop is ramped towards its limit until "
+               "there is a projected violation of a constraint or an excessive "
+               "error of a controlled variable. While the primary implementation "
+               "has been for flow, it can also used for the maximization of "
+               "other manipulated variables."))
+    b.append(p("It is important to realize that the optimum always lies at the "
+               "intersection of constraints. This can be best visualized by "
+               "looking at the plot of the lines for the minimum and maximum "
+               "values of controlled, constraint, and manipulated variables "
+               "plotted on a common axis of the manipulated variables as shown "
+               "in Figure 13-8."))
+    b.append(fig(8, F.fig_f1308()))
+    b.append(p("If the best targets for controlled variables have a fixed value "
+               "or if the same intersection is always the optimum one in Figure "
+               "13-8, the targets can be manually set based on the process "
+               "knowledge gained from development and operation of the MPC and "
+               "RTO. In this case the linear program (LP) or RTO can be run in "
+               "the advisory mode. If the optimum targets of controlled "
+               "variables move to different intersections based on costs, price, "
+               "or product mix, then a LP can continuously find the new targets. "
+               "If the lines for the variables plotted in Figure 13-8 shift from "
+               "changes in process or equipment conditions and cause the "
+               "location of intersections to vary, then a high fidelity process "
+               "model is needed to find the optimum. Steady state simulations "
+               "are run for continuous processes. The model is first reconciled "
+               "to better match the plant by solving for model parameters, such "
+               "as heat transfer coefficients and column tray efficiencies. The "
+               "model is then converged to find the optimums. This procedure is "
+               "repeated several times and the results are averaged when the "
+               "plant is not at a steady state. For batch operations and where "
+               "kinetics and unsteady operation is important, dynamic models "
+               "whose model parameters have been adapted by the use of an MPC "
+               "and a virtual plant as shown in Figure 13-9 can be run faster "
+               "than real time to find optimums."))
+    b.append(p("Any controlled variable whose setpoint should be optimized is a "
+               "prime candidate for an MPC, because the MPC excels at responding "
+               "to setpoint changes and handling constraints and interactions. "
+               "The best results of real time optimization are achieved in "
+               "multivariable control when the setpoints are sent to an MPC "
+               "rather than PID controllers."))
+
+    b.append(h4("13.6 Capabilities and Limitations",
+                "13.6 Capabilities and Limitations"))
+    b.append(fig(9, F.fig_f1309()))
+    b.append(p("An FLC can provide a nonlinear feedback correction of "
+               "disturbances and setpoint changes where the gain and reset "
+               "action increases as the feedback control error get larger. If "
+               "the scale factors have been adjusted for a range of low dead "
+               "time to time constant ratios and the size of a typical change in "
+               "setpoint, an FLC has been shown to provide both a better load "
+               "rejection and setpoint response than a PID controller for a "
+               "process with a large time constant. The improvements have been "
+               "most noteworthy in temperature loops, which have a large thermal "
+               "lag. For this reason, manufacturers of extruder temperature "
+               "control systems offer an FLC."))
+    b.append(p("The order of execution of rules is not important for FLC and new "
+               "rules can be readily added based on the decision logic from a "
+               "proficient and knowledgeable process engineer. However, the "
+               "scaling factors and the performance of a heuristic FLC algorithm "
+               "are difficult to compute a priori, which makes the behavior of a "
+               "special purpose FLC unpredictable. Thorough testing for abnormal "
+               "situations and unmeasured upsets in an adapted virtual plant can "
+               "alleviate these concerns."))
+    b.append(p("All model based control is based on a simplification of the "
+               "process dynamics. Figure 13-10 of the block diagram of a loop "
+               "and a more realistic understanding of model parameters reveals "
+               "the potential problems in the implementation of adaptive and "
+               "model predictive control."))
+    b.append(fig(10, F.fig_f1310()))
+    b.append(p("The process gain is really an open loop or static gain that is "
+               "the product of the gains associated with the manipulated "
+               "variable, the process variable, and controlled variable. For a "
+               "manipulated variable that is a control valve, the gain is the "
+               "slope of the installed characteristic at a given valve position "
+               "for a perfect valve. Valve deadband from backlash and resolution "
+               "from sticktion reduces the gain to a degree that is dependent "
+               "upon the direction and size of the change in controller output. "
+               "A slip larger than the stick will increase the valve gain. "
+               "Deadband will result in a continuous cycle in integrating "
+               "processes, such as level, and in cascade control systems where "
+               "both controllers have integral action. Stick-slip will cause a "
+               "limit cycle in all control systems. Excessive deadband and "
+               "stick-slip has been the primary cause of the failure of adaptive "
+               "controllers. For the more important process variables, such as "
+               "temperature and composition, the process gain is a nonlinear "
+               "function of the ratio of the manipulated flow to the feed flow "
+               "and is thus inversely proportional to feed flow. For all "
+               "controller algorithms, such as the PID with a percent input, the "
+               "controlled variable gain is inversely proportional to measurement "
+               "calibration span."))
+    b.append(p("The process time constant is essentially the largest time "
+               "constant in the loop; it does not necessarily have to be in the "
+               "process but can be in the valve, measurement, and controller "
+               "beside the process. Control valve time constants from large "
+               "actuators are extremely difficult to predict and depend upon the "
+               "size of the change in controller output. Process time constants "
+               "may be interactive lags that depend upon differences in "
+               "temperature and composition or are derived from residence times "
+               "that are inversely proportional to throughput. Temperature "
+               "sensor and electrode time constants are greatly affected by "
+               "velocities, process conditions, sensor location, and sensor "
+               "construction."))
+    b.append(p("The process dead time is really a total loop dead time that is "
+               "the sum of all the pure delays from the pre-stroke dead time of "
+               "the actuator, the dead time from valve backlash and sticktion, "
+               "process and sensor transportation delays that are inversely "
+               "proportional to flow, unpredictable process delays from non-ideal "
+               "mixing, and the execution time of digital devices and algorithms. "
+               "All time constants smaller than the largest time constant add an "
+               "equivalent dead time as a portion of the small time constant "
+               "that gets larger as its size get smaller compared to the largest "
+               "time constant."))
+    b.append(p("Adaptive controllers require that the process be excited by a "
+               "known change to identify the process gain, dead time, and time "
+               "constant. When the controller is in manual, changes in valve "
+               "position made by the operator trigger the identification of the "
+               "process model. When the controller is in automatic, small pulses "
+               "automatically injected into the controller output or changes in "
+               "the setpoint initiate the identification. The models reportedly "
+               "developed from closed loop control operation without any known "
+               "excitation is really a combination of the process and controller. "
+               "Studies have shown that it is not feasible to reliably extract "
+               "the complete process model from the combined model of the "
+               "controller and process for unknown disturbances and quiescent "
+               "operation."))
+    b.append(p("Unless the process exhibits or mimics an integrating or runaway "
+               "response, an adaptive controller whose model is identified from "
+               "excitations will wait for the time to steady state to find the "
+               "process gain, dead time, and time constant. For a self-regulating "
+               "process, which is a process that will go to steady state, the "
+               "time to reach steady state is the total loop dead time plus four "
+               "time constants. For processes with a large time constant, the "
+               "time required for adaptation is slow. In the case where the time "
+               "constant is much larger than the dead time, specifying the "
+               "process as a pseudo integrator enables the identification to be "
+               "completed in about four dead times, which could easily be an "
+               "order of magnitude faster. This is particularly important for "
+               "batch operations since there is often no steady state."))
+    b.append(p("Pattern recognition controllers must wait for several damped "
+               "oscillations, each of which is at least four or more times the "
+               "total loop dead time. Thus, for processes where the dead time is "
+               "very large, the identification is slow. Noise and limit cycles "
+               "from non-ideal valves can lead to erroneous results. Integrators "
+               "and runaway responses with windows of allowable gain, where too "
+               "low besides too high of a controller gain causes oscillations, "
+               "can cause a downward spiral in the gain."))
+    b.append(p("Figure 13-11 shows how an MPC has a view of the trajectory of "
+               "each controlled and constraint variable from changes in the "
+               "manipulated and disturbance variables."))
+    b.append(fig(11, F.fig_f1311()))
+    b.append(p("In contrast, a PID controller only sees the current value and "
+               "the rate of change of its controlled variable. The addition of a "
+               "dead time compensator only extends its view of the future to the "
+               "end of the dead time. However, besides the integral (reset) "
+               "mode, it has a derivative (rate) mode that provides some "
+               "anticipation based on the slope of response of the controlled "
+               "variable and a proportional (gain) mode that result in immediate "
+               "and abrupt action. Feedforward and decoupling can be added, but "
+               "the addition of these signals to controller output is again "
+               "based on current values, has no projected future effect, and is "
+               "designed to achieve the goal of returning a single controlled "
+               "variable back to its setpoint."))
+    b.append(p("These fundamental differences between the MPC and the PID are a "
+               "key to their relative advantages for applications. The MPC "
+               "offers performance advantages to meet process objectives and "
+               "deal with interactions. Since it also computes the trajectories "
+               "of constrained variables and has built-in capabilities for move "
+               "suppression and the maximization or minimization of a manipulated "
+               "variable, it is well suited to multivariable control problems "
+               "and optimization."))
+    b.append(p("The PID algorithm assumes nothing about the future and is tuned "
+               "to provide immediate action based on change and rate of change "
+               "and a driving action via reset to eliminate offset. The PID "
+               "offers performance advantages for runaway and nonlinear "
+               "responses and unmeasured, and hence unknown, load disturbances "
+               "where the degree and speed of the change in the process variable "
+               "is the essential clue."))
+    b.append(p("The key to whether a loop should be left as a PID controller is "
+               "the degree that the proportional and derivative mode is needed. "
+               "For well tuned controllers with large gain settings (> 4) or "
+               "rate settings (> 60 seconds), it may be inadvisable to move to "
+               "MPC. Such settings are frequently seen in loops for tight column "
+               "and reactor temperature, pressure, and level control. PID "
+               "controllers thrive on the smooth and gradual response of a large "
+               "time constant (low integrator gain) and can achieve unmeasured "
+               "load disturbance rejection that is hard to duplicate."))
+    b.append(p("The A/D chatter and resolution limit of large scale ranges of "
+               "temperature inputs brought in through DCS cards rather than via "
+               "dedicated smart transmitters severely reduces the amount of rate "
+               "action that a PID can use without creating valve dither. The low "
+               "frequency noise from the scatter of an analyzer reading also "
+               "prohibits the full use of rate action. Process variable filters "
+               "can help if judiciously set, based on the DCS module execution "
+               "time and the analysis update time. An MPC is less sensitive to "
+               "measurement noise and sensor resolution because it looking at "
+               "the error over a time horizon and does not compute a derivative."))
+    b.append(p("Valve deadband (backlash) and resolution (stick-slip) is a "
+               "problem for both the PID and MPC. In the MPC, an increase in the "
+               "minimum move size limit to be just less than the resolution will "
+               "help reduce the dead time from valve deadband and resolution but "
+               "will not eliminate the limit cycles."))
+    b.append(p("In general, there is a tradeoff between performance (minimum peak "
+               "and integrated error in the controlled variable) and robustness "
+               "(maximum allowable unknown change in the process gain, dead "
+               "time, or time constant). Higher performance corresponds to lower "
+               "robustness."))
+    b.append(p("An increase in the process dead time of 50% can cause damped "
+               "oscillations in a typically tuned PID, but a decrease in process "
+               "dead time of 50% can cause growing oscillations in an MPC with "
+               "default tuning that initially has a better performance than the "
+               "PID."))
+    b.append(p("An MPC is more sensitive to a decrease than an increase in dead "
+               "time. A decrease in process dead time rapidly leads to growing "
+               "oscillations that are much faster than the ultimate period. An "
+               "increase in dead times shows up as much slower oscillations with "
+               "a superimposed high frequency limit cycle. A PID goes unstable "
+               "for an increase in process dead time. A decrease in process dead "
+               "time for a PID just translates to lost opportunity associated "
+               "with a greater than optimal controller reset time and a smaller "
+               "than optimal controller gain increased."))
+    b.append(p("For a single controlled and manipulated variable, model "
+               "predictive control shows the greatest improvement over PID for "
+               "a process where the dead time is larger than the time constant. "
+               "However, MPC is more sensitive to an unknown change in dead "
+               "time."))
+    b.append(p("For measured disturbances, the MPC generally has a better "
+               "dynamic disturbance model than a PID controller with feedforward "
+               "control, primarily because of the difficulty in properly "
+               "identifying the feedforward lead-lag times. Often the feedforward "
+               "dynamic compensation for PID controllers is omitted or tuned by "
+               "trial and error."))
+    b.append(p("For constraints, the MPC anticipates a future violation by "
+               "looking at the final value of a trajectory versus the limit. MPC "
+               "can simultaneously handle multiple constraints. PID override "
+               "controllers, however, handle constraints one at a time through "
+               "the low or high signal selection of PID controller outputs."))
+    b.append(p("For interactions, the MPC is much better than PID controller. "
+               "The addition of decoupling to a PID is generally just based on "
+               "steady state gains. However, the benefits of the MPC over "
+               "detuned or decoupled PID controllers deteriorate as the "
+               "condition number of the matrix increases."))
+    b.append(p("The steady state gains in the 2x2 matrix in Equation 13-11 show "
+               "that each manipulated variable has the same effect on the "
+               "controlled variables. The inputs to the process are linearly "
+               "related. The determinant is nearly zero and provides a warning "
+               "that MPC is not a viable solution."))
+    b.append(eq(E11, "13-11"))
+    b.append(p("The steady state gains of a controlled variable for each "
+               "manipulated variable in Equation 13-12 are not equal but exhibit "
+               "a ratio. The outputs of the process are linearly related. Such "
+               "systems are called stiff because the controlled variables move "
+               "together. The system lacks the flexibility to move them "
+               "independently to achieve their respective setpoints. Again, the "
+               "determinant is nearly zero and provides a warning that MPC is "
+               "not a viable solution."))
+    b.append(eq(E12, "13-12"))
+    b.append(p("The steady state gains for the first manipulated variable (MV₁) "
+               "are several orders of magnitude larger than for the second "
+               "manipulated variable (MV₂) in Equation 13-13. Essentially there "
+               "is just one manipulated variable MV₁ since the effect of MV₂ is "
+               "negligible in comparison. Unfortunately, the determinant is 0.9, "
+               "which is far enough above zero to provide a false sense of "
+               "security. The condition number of the matrix provides a more "
+               "universal indication of a potential problem than either the "
+               "determinant or relative gain matrix. A higher condition number "
+               "indicates a greater problem. For Equation 13-13, the condition "
+               "number exceeds 10,000."))
+    b.append(eq(E13, "13-13"))
+    b.append(p("The condition number should be calculated by the software and "
+               "reviewed before an MPC is commissioned. The matrix can be "
+               "visually inspected for indications of possible MPC performance "
+               "problems by looking for gains in a column with the same sign and "
+               "size, gains that differ by an order of magnitude or more, and "
+               "gains in a row that are a ratio of gains in another row. Very "
+               "high process gains may cause the change in the MV to be too "
+               "close to the dead band and resolution limits of a control valve "
+               "and very low process gains may cause an MV to hit its output "
+               "limit."))
+
+    b.append(h4("13.7 Costs and Benefits", "13.7 Costs and Benefits"))
+    b.append(p("The cost of an industrially proven FLC replacement for the PID "
+               "is about the same as a PID. The cost of an adaptive controller "
+               "varies from $2K to $20K per loop. The cost of MPC software varies "
+               "from $10K to $100K, depending upon the number of manipulated "
+               "variables. The cost of high fidelity process modeling software "
+               "for real time optimization varies from $20K to $200K. The "
+               "installed cost of FLC and an adaptive controller is similar to a "
+               "PID controller. The installed cost of MPC and RTO varies from "
+               "about 2 to 20 times the cost of the software depending upon the "
+               "condition of the plant and the knowledge and complexity of the "
+               "process and its disturbances."))
+    b.append(p("Process tests and model identification reveal measurements that "
+               "are missing or non-repeatable and control valves that are sloppy "
+               "or improperly sized. Simple preliminary bump tests should be "
+               "conducted to provide project estimates of the cost of upgrades "
+               "and testing time."))
+    b.append(p("Often a plant is running beyond nameplate capacity or at "
+               "conditions and products never intended. An MPC or RTO applied to "
+               "a plant that is continually rocked by unmeasured disturbances or "
+               "where abnormal situations are the norm, require a huge amount of "
+               "time for testing and commissioning."))
+    b.append(p("The proper use of advanced control can reduce the variability in "
+               "a key concentration or quality measurement. A reduction in "
+               "variability is essential to the minimization of product that is "
+               "downgraded, recycled, returned, or scrapped. Less obvious is the "
+               "product given away in terms of extra purity or quantity in "
+               "anticipation of variability. Other benefits from a reduction in "
+               "variability often manifest themselves as a minimization of fuel, "
+               "reactant, reagent, reflux, steam, coolant, recycle, or purge flow "
+               "and a more optimum choice of setpoints. Significant benefits are "
+               "derived from the improvements made to the basic regulatory "
+               "control system identified during testing. New benefits in the "
+               "area of abnormal situation management are being explored from "
+               "monitoring the adaptive control models as indicators of changes "
+               "in the instrumentation, valve, and equipment."))
+    b.append(p("The benefits for MPC generally range from 1 to 4% of the cost of "
+               "goods for continuous processes with an average of around 2%. The "
+               "benefits of MPC for fed-batch processes are potentially 10 times "
+               "larger because the manipulated variables are constant or "
+               "sequenced despite varying conditions as the batch progresses. "
+               "Other advanced control technologies average significantly less "
+               "benefits. RTO has had the most spectacular failures but also the "
+               "greatest future potential."))
+
+    b.append(h4("13.8 References", "13.8 References"))
+    return "".join(b)
