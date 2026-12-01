@@ -8809,3 +8809,24 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   correct captions and source notes; live TOC rows, `14 of 39` / `14/39` badges and
   8 sitemap entries verified. **ABOK is 14/39 🟠; next unit is 15 “Environmental”,
   PDF p.205 / printed p.203 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 15, 2026-11-30
+- Published `e434b27c`: “Environmental” by Ian Verhappen, PDF pp.205–208 / printed
+  pp.203–206 (`PAGES_SRC = 4`; offset stays at printed = PDF − 3; PDF p.209 starts
+  Topic 16 “Environmental Monitoring” by Joe Bingham). Coverage includes 15.1–15.6,
+  the singular author bio and three references. Verified `work/abok_ch15_survey.md`,
+  `work/abok_ch15_brief.md` and `work/abok_ch15_writer_contract.md` were checked
+  against renders `work/abok_p205.png`–`work/abok_p208.png`.
+- Added `build/abok_ch15.py` and `build/abokfig15.py`: one vector figure for the
+  rotated distribution comparison of manual versus closed-loop control; no tables or
+  equations. Printed quirks retained include `environment controls`, quoted terms,
+  `feed stock`, `environment/envelope`, `maintain/verify`, reference punctuation, the
+  escaped ampersand in reference 2 and the bio's missing comma after `Inc.`
+- Build chain produced 39 TOC rows with 15 done, sitemap 1,356 URLs and
+  `check_links.py` broken 0. `work/qa_abok_fig15.py` PASS (1/1 figure) and
+  `work/qa_abok_unit15.py` PASS EN/VI — 1 fig, 3 refs, 1 h2 / 1 h3 / 9 h4, 0 tables /
+  equations / CJK / bare `&` / Spanish / VI-in-EN, badge 15/39 and 8 sitemap entries.
+- Live EN/VI deep URLs initially 404 from Pages negative caching, then returned 200
+  with correct captions and source notes; live TOC rows, `15 of 39` / `15/39` badges
+  and 8 sitemap entries verified. **ABOK is 15/39 🟠; next unit is 16 “Environmental
+  Monitoring”, PDF p.209 / printed p.207 onward.**

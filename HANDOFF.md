@@ -1,14 +1,14 @@
-# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 14 published)
+# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 15 published)
 
 **State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `61164550`** is the new
-*Automation Body of Knowledge* reader, **Unit 14 at 14/39 🟠**
-(“Control of batch processes”: 11 source pages / printed pp. 191–201, 4 vector figures,
-no tables or equations, 7 refs). **Next unit: 15 “Environmental”, PDF p. 205 /
-printed p. 203 onward (survey exact span before writing).**
+(final unit `1559e9de`). **Live chapter HEAD `e434b27c`** is the new
+*Automation Body of Knowledge* reader, **Unit 15 at 15/39 🟠**
+(“Environmental”: 4 source pages / printed pp. 203–206, 1 vector figure,
+no tables or equations, 3 refs). **Next unit: 16 “Environmental Monitoring”, PDF p. 209 /
+printed p. 207 onward (survey exact span before writing).**
 All other registered books are complete.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).
@@ -411,6 +411,35 @@ Full tables in `report.md`.
   caching, then 200 with correct captions, source notes, TOC rows, `14 of 39` / `14/39`
   badges and 8 sitemap entries. **ABOK is 14/39 🟠. Next: unit 15 “Environmental”,
   PDF p.205 / printed p.203 onward.**
+
+## 0.126 ABOK Unit 15 "Environmental" published in `e434b27c`
+- Source span PDF pp. 205–208 = printed pp. 203–206. **Printed page = PDF page − 3**,
+  unchanged from Units 13–14. PDF p. 209 / printed p. 207 starts Topic 16
+  “Environmental Monitoring” by Joe Bingham. Running head `ADVANCED CONTROL TOPICS – III`
+  on even pages and `Chapter 15: Environmental` on odd pages.
+- Files added: `build/abok_ch15.py`, `build/abokfig15.py`, plus `work/abok_ch15_text.txt`,
+  `work/abok_ch15_survey.md`, `work/abok_ch15_brief.md`,
+  `work/abok_ch15_writer_contract.md`, renders `work/abok_p205.png`–`work/abok_p208.png`,
+  contact sheet `work/abok_ch15_grid1.png`, `work/qa_abok_fig15.py` and
+  `work/qa_abok_unit15.py`. Registration edits: `abok_common.SLUGS[15]`,
+  `reader_book.py` `done[15]` and `books_site.py` badge `("progress", 39, 15)`.
+- Unit 15 covers 15.1–15.6 and 8 numbered headings plus the singular author bio = 9 `h4`
+  per language. It retains the four Topic Highlights items, carrot-and-stick framing,
+  CEMS/LDAR/EPA/CFR, recovery economics, building controls, accuracy versus repeatability,
+  SQC and maintenance guidance. One figure redraws the rotated distribution comparison
+  for `Figure 15-1: Impact of Tighter Loop Control`, with `Control or License Limit`,
+  `Closed Loop` and `Manual` labels. There are no tables or equations. Three reference
+  lines and the singular author bio are retained. The source-note box carries the
+  `environment controls` wording, quoted terms, `feed stock`, `environment/envelope`,
+  `maintain/verify`, reference punctuation and the bio's missing comma after `Inc.`
+- QA: `work/qa_abok_fig15.py` PASS for the single figure; `work/qa_abok_unit15.py` PASS
+  EN/VI — 1 XML-valid in-bounds SVG, localized caption, fig id 1, 0 tables, 0 equations,
+  3 refs, 1 h2 / 1 h3 / 9 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with
+  15 done, badge 15/39, sitemap 1,356 URLs with 8 unit entries, `check_links.py`
+  broken 0. Live EN/VI deep URLs initially 404 from Pages negative caching, then 200
+  with correct captions and source notes; live TOC rows, `15 of 39` / `15/39` badges
+  and 8 sitemap entries verified. **ABOK is 15/39 🟠. Next: unit 16 “Environmental
+  Monitoring”, PDF p.209 / printed p.207 onward.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)

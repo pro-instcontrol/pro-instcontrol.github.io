@@ -5,10 +5,10 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-11-30):** *A Guide to the Automation Body of Knowledge* Unit 14
-“Control of batch processes” (`61164550`) is live at **14/39 🟠** — 11 source pages /
-printed pp. 191–201, 4 vector figures, no tables or equations, 7 refs.
-**Next unit: 15 “Environmental”, PDF p. 205 / printed p. 203 onward
+**Latest publication (2026-11-30):** *A Guide to the Automation Body of Knowledge* Unit 15
+“Environmental” (`e434b27c`) is live at **15/39 🟠** — 4 source pages /
+printed pp. 203–206, 1 vector figure, no tables or equations, 3 refs.
+**Next unit: 16 “Environmental Monitoring”, PDF p. 209 / printed p. 207 onward
 (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
@@ -2286,5 +2286,33 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   then returned 200 with correct localized captions and both source notes; live TOC rows,
   `14 of 39` / `14/39` badges and 8 live sitemap entries verified.
   **Next unit: 15 “Environmental”; survey PDF p. 205 / printed p. 203 onward before writing.**
+
+- Unit 15 (`PAGES_SRC = 4`) was published in `e434b27c`: Topic 15 “Environmental” by
+  Ian Verhappen, PDF pp. 205–208 / printed pp. 203–206. The offset stays at
+  **printed page = PDF page − 3**; PDF p. 209 / printed p. 207 starts Topic 16
+  “Environmental Monitoring” by Joe Bingham. The unit covers 15.1–15.6 and all 8
+  numbered headings: carrot-and-stick incentives, risk reduction, economic incentives,
+  building controls, environmental control issues, accuracy, maintenance, references
+  and the singular author bio.
+- New files: `build/abok_ch15.py` and `build/abokfig15.py`, produced against the verified
+  `work/abok_ch15_survey.md`, `work/abok_ch15_brief.md` and
+  `work/abok_ch15_writer_contract.md`. The single vector figure redraws the rotated
+  distribution comparison `Figure 15-1: Impact of Tighter Loop Control`, keeping the
+  printed `Control or License Limit`, `Closed Loop` and `Manual` labels and no courtesy
+  credit. There are no tables or equations. Three reference lines are retained.
+  Printed oddities preserved include `environment controls`, the quoted terms,
+  `CEMS`/`LDAR`/`EPA`/`CFR`/`SQC`, `feed stock`, `environment/envelope`,
+  `maintain/verify`, reference punctuation and the author bio's missing comma after
+  `Inc.`
+- QA for unit 15: `work/qa_abok_fig15.py` PASS for the single figure;
+  `work/qa_abok_unit15.py` PASS EN/VI — 1/1 XML-valid in-bounds SVG, caption
+  `Figure 15-` / `Hình 15-`, fig id 1, 0 tables/equations, 3 refs, 1 h2 / 1 h3 /
+  9 h4, 0 CJK / bare `&` / Spanish / VI-in-EN prose, 39 TOC rows with 15 done,
+  badge 15/39, 8 sitemap entries. `check_links.py` broken 0; sitemap 1,356 URLs.
+  Live EN/VI deep URLs initially 404 from Pages negative caching, then returned 200
+  with correct localized captions and both source notes; live TOC rows,
+  `15 of 39` / `15/39` badges and 8 live sitemap entries verified.
+  **Next unit: 16 “Environmental Monitoring”; survey PDF p. 209 / printed p. 207
+  onward before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
