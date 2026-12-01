@@ -1,14 +1,14 @@
-# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 13 published)
+# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 14 published)
 
 **State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `fefd378b`** is the new
-*Automation Body of Knowledge* reader, **Unit 13 at 13/39 🟠**
-(“Advanced process control”: 16 source pages / printed pp. 175–190, 11 vector figures,
-13 numbered equations plus 8 worked blocks, no tables, 4 refs). **Next unit: 14 “Control
-of Batch Processes”, PDF p. 194 / printed p. 191 onward (survey exact span before writing).**
+(final unit `1559e9de`). **Live chapter HEAD `61164550`** is the new
+*Automation Body of Knowledge* reader, **Unit 14 at 14/39 🟠**
+(“Control of batch processes”: 11 source pages / printed pp. 191–201, 4 vector figures,
+no tables or equations, 7 refs). **Next unit: 15 “Environmental”, PDF p. 205 /
+printed p. 203 onward (survey exact span before writing).**
 All other registered books are complete.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).
@@ -377,6 +377,40 @@ Full tables in `report.md`.
   negative caching, then 200 with correctly localized captions and both source notes;
   live TOC rows, `10 of 39` / `10/39` badges and 8 sitemap entries verified.
   **ABOK is 10/39 🟠. Next: unit 11 “Motion Control”, PDF p. 158 / printed p. 153 onward.**
+
+## 0.125 ABOK Unit 14 "Control of batch processes" published in `61164550`
+- Units 11 “Motion Control” (`7fee405d`), 12 “Process Modeling” (`57152240`) and 13
+  “Advanced Process Control” (`fefd378b`) were published and verified live between the
+  previous handoff note and this one; their full inventories and QA results are in
+  `report.md` and `TRANSLATION-STATUS.md`.
+- Source span PDF pp. 194–204 = printed pp. 191–201. **Printed page = PDF page − 3**,
+  unchanged from Unit 13. Printed p.202 is absent; PDF p.205 / printed p.203 starts Topic
+  15 “Environmental”. Running head `ADVANCED CONTROL TOPICS – III` on even pages and
+  `Chapter 14: Control of Batch Processes` on odd pages.
+- Files added: `build/abok_ch14.py`, `build/abokfig14.py`, plus `work/abok_ch14_text.txt`,
+  `work/abok_ch14_brief.md`, `work/abok_ch14_writer_contract.md`, page renders
+  `work/abok_p194.png`–`work/abok_p204.png`, `work/qa_abok_fig14.py` and
+  `work/qa_abok_unit14.py`. Registration edits: `abok_common.SLUGS[14]`,
+  `reader_book.py` `done[14]` and `books_site.py` badge `("progress", 39, 14)`.
+- Unit 14 covers 14.1–14.5 and 13 numbered headings plus the singular author bio = 14 `h4`
+  per language. It retains the eleven Topic Highlights items, batch rationale, plant types,
+  ANSI/ISA-88 parts and five principles, equipment/module hierarchy, recipe parts and types,
+  schedule and recipe linkage. Four figures redraw the physical/control activity model,
+  equipment entities, procedure model and recipe-to-equipment linkage. There are no tables
+  or equations. Seven reference lines and the singular author bio are retained. The
+  source-note box carries the mixed S88/ISA/ANSI/IEC designations, `Figure 14-2.` with its
+  terminal period, `V. Pillia`, `formally World Batch Forum`, bare URLs and the printed
+  bio apostrophes.
+- QA: `work/qa_abok_fig14.py` PASS for all 4 figures; `work/qa_abok_unit14.py` PASS EN/VI —
+  4 XML-valid in-bounds SVGs, localized captions, fig ids 1–4, 0 tables, 0 equations,
+  7 refs, 1 h2 / 1 h3 / 14 h4, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with
+  14 done, badge 14/39, sitemap 1,354 URLs with 8 unit entries, `check_links.py` broken 0.
+  The initial page QA failure was a false positive: `Equipment Phase` is printed and
+  redrawn on two lines, so the QA gate was updated to accept the wrapped label; no
+  published content changed. Live EN/VI deep URLs initially 404 from Pages negative
+  caching, then 200 with correct captions, source notes, TOC rows, `14 of 39` / `14/39`
+  badges and 8 sitemap entries. **ABOK is 14/39 🟠. Next: unit 15 “Environmental”,
+  PDF p.205 / printed p.203 onward.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)

@@ -5,10 +5,10 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-11-30):** *A Guide to the Automation Body of Knowledge* Unit 13
-“Advanced process control” (`fefd378b`) is live at **13/39 🟠** — 16 source pages / printed
-pp. 175–190, 11 vector figures, 13 numbered equations plus 8 worked blocks, 4 refs.
-**Next unit: 14 “Control of Batch Processes”, PDF p. 194 / printed p. 191 onward
+**Latest publication (2026-11-30):** *A Guide to the Automation Body of Knowledge* Unit 14
+“Control of batch processes” (`61164550`) is live at **14/39 🟠** — 11 source pages /
+printed pp. 191–201, 4 vector figures, no tables or equations, 7 refs.
+**Next unit: 15 “Environmental”, PDF p. 205 / printed p. 203 onward
 (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
@@ -2259,5 +2259,32 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   8 sitemap entries. `check_links.py` broken 0; sitemap 1,352 URLs. Live EN/VI deep
   URLs, TOC rows, `13 of 39` / `13/39` badges and 8 live sitemap entries verified.
   **Next unit: 14 “Control of Batch Processes”, PDF p. 194 / printed p. 191 onward.**
+
+- Unit 14 (`PAGES_SRC = 11`) was published in `61164550`: Topic 14 “Control of Batch
+  Processes” by Lynn W. Craig, PDF pp. 194–204 / printed pp. 191–201. The offset stays at
+  **printed page = PDF page − 3**; printed p.202 is absent and PDF p.205 / printed p.203
+  starts Topic 15 “Environmental”. The unit covers 14.1–14.5 and all 13 numbered headings:
+  batch-process rationale, plant configurations, batch versus continuous control, the
+  ANSI/ISA-88 standard and its five principles, equipment entities and modules, recipes,
+  schedules and recipe linkage, plus the singular author bio.
+- New files: `build/abok_ch14.py` and `build/abokfig14.py`, produced against the verified
+  `work/abok_ch14_brief.md` and `work/abok_ch14_writer_contract.md`. The four vector figures
+  redraw the physical/control activity model, equipment entities, procedure model and
+  recipe-to-equipment linkage, retaining printed labels such as `Process Cell`,
+  `Recipe Domain`, `Equipment Phase` and `At the Phase Level`. There are no tables or
+  equations. Seven reference lines are retained. Printed oddities preserved include
+  `ISA-S88.01` / `ANSI/ISA-88.01-1995` / `IEC 61512-1`, `Figure 14-2.` with its terminal
+  period, `V. Pillia`, `formally World Batch Forum`, bare URLs and the mixed straight and
+  curly apostrophes in the author bio.
+- QA for unit 14: `work/qa_abok_fig14.py` PASS for all 4 figures; `work/qa_abok_unit14.py`
+  PASS EN/VI — 4/4 XML-valid in-bounds SVGs, captions `Figure 14-` / `Hình 14-`, fig ids
+  1–4, 0 tables/equations, 7 refs, 1 h2 / 1 h3 / 14 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN prose, 39 TOC rows with 14 done, badge 14/39, 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,354 URLs. The first page-QA run false-failed on the
+  two-line `Equipment Phase` label; the QA gate was corrected to accept the printed wrap,
+  with no content change. Live EN/VI deep URLs initially 404 from Pages negative caching,
+  then returned 200 with correct localized captions and both source notes; live TOC rows,
+  `14 of 39` / `14/39` badges and 8 live sitemap entries verified.
+  **Next unit: 15 “Environmental”; survey PDF p. 205 / printed p. 203 onward before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

@@ -8786,3 +8786,26 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   (1,352 URLs total), `check_links.py` broken 0.
 - Live EN/VI chapter URLs, TOC rows and catalog badges returned 200/verified.
   **ABOK is 13/39 🟠; next unit is 14 “Control of Batch Processes”, PDF p. 194 / printed p. 191.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 14, 2026-11-30
+- Published `61164550`: “Control of Batch Processes” by Lynn W. Craig, PDF pp. 194–204 /
+  printed pp. 191–201 (`PAGES_SRC = 11`; offset stays at printed = PDF − 3; printed p.202
+  absent; PDF p.205 starts Topic 15 “Environmental”). Coverage includes 14.1–14.5,
+  the singular author bio and seven references. Verified `work/abok_ch14_brief.md` and
+  `work/abok_ch14_writer_contract.md` were checked against renders
+  `work/abok_p194.png`–`work/abok_p204.png`.
+- Added `build/abok_ch14.py` and `build/abokfig14.py`: four vector figures for the
+  physical/control activity model, equipment entities, procedure model and recipe-to-
+  equipment linkage; no tables or equations. Printed quirks retained include the mixed
+  S88/ANSI/ISA/IEC designations, `Figure 14-2.` with its terminal period, `V. Pillia`,
+  `formally World Batch Forum`, bare URLs and the author-bio apostrophes.
+- Build chain produced 39 TOC rows with 14 done, sitemap 1,354 URLs and
+  `check_links.py` broken 0. `work/qa_abok_fig14.py` PASS (4/4 figures) and
+  `work/qa_abok_unit14.py` PASS EN/VI — 4 figs, 7 refs, 1 h2 / 1 h3 / 14 h4, 0 tables /
+  equations / CJK / bare `&` / Spanish / VI-in-EN, badge 14/39 and 8 sitemap entries.
+  The initial page-QA failure was a false positive on the two-line `Equipment Phase`
+  label; the gate was corrected to accept the print-style wrap without changing content.
+- Live EN/VI deep URLs initially 404 from Pages negative caching, then returned 200 with
+  correct captions and source notes; live TOC rows, `14 of 39` / `14/39` badges and
+  8 sitemap entries verified. **ABOK is 14/39 🟠; next unit is 15 “Environmental”,
+  PDF p.205 / printed p.203 onward.**
