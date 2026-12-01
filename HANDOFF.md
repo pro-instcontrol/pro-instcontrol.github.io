@@ -1,14 +1,14 @@
-# HANDOFF — Campaign state 2026-11-30 (ABOK Unit 15 published)
+# HANDOFF — Campaign state 2026-12-01 (ABOK Unit 16 published)
 
-**State now (2026-11-30):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
+**State now (2026-12-01):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `e434b27c`** is the new
-*Automation Body of Knowledge* reader, **Unit 15 at 15/39 🟠**
-(“Environmental”: 4 source pages / printed pp. 203–206, 1 vector figure,
-no tables or equations, 3 refs). **Next unit: 16 “Environmental Monitoring”, PDF p. 209 /
-printed p. 207 onward (survey exact span before writing).**
+(final unit `1559e9de`). **Live chapter HEAD `36a8ff6f`** is the new
+*Automation Body of Knowledge* reader, **Unit 16 at 16/39 🟠**
+(“Environmental Monitoring”: 9 source pages / printed pp. 207–215, 5 vector figures,
+1 unnumbered equation, 8 refs). **Next unit: 17 “Building Automation”, PDF p. 218 /
+printed p. 216 onward (survey exact span before writing).**
 All other registered books are complete.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).
@@ -440,6 +440,37 @@ Full tables in `report.md`.
   with correct captions and source notes; live TOC rows, `15 of 39` / `15/39` badges
   and 8 sitemap entries verified. **ABOK is 15/39 🟠. Next: unit 16 “Environmental
   Monitoring”, PDF p.209 / printed p.207 onward.**
+
+## 0.127 ABOK Unit 16 "Environmental Monitoring" published in `36a8ff6f`
+- Source span PDF pp. 209–217 = printed pp. 207–215 (`PAGES_SRC = 9`, offset still
+  −3). PDF p. 218 / printed p. 216 starts Topic 17 “Building Automation”. Running
+  heads `ADVANCED CONTROL TOPICS – III` on even pages and
+  `Chapter 16: Environmental Monitoring` on odd pages. Figure labels, caption
+  punctuation and the BAF equation were read from rendered page images, not OCR.
+- Files added: `build/abok_ch16.py` (integration shell), `build/abok_ch16a.py`
+  (16.1–16.7), `build/abok_ch16b.py` (16.8–16.13), `build/abokfig16.py`,
+  `work/abok_ch16_survey.md`, `work/abok_ch16_brief.md`,
+  `work/abok_ch16_writer_contract.md`, `work/qa_abok_fig16.py` and
+  `work/qa_abok_unit16.py`. Registration edits: `abok_common.SLUGS[16]`,
+  `reader_book.py` `done[16]`, `books_site.py` badge `("progress", 39, 16)`.
+- Unit 16 carries all 16 Topic Highlights items and 24 `h4` per language. The
+  printed gap at 16.4.4.5 is retained. Five vector figures redraw the CEMS panel
+  (all eleven printed labels), the heated sample probe, the sample-bundle
+  cross-section (all eight printed labels), the multi-pollutant analyser and the
+  source test van; the three photographed figures have no invented labels. The
+  unnumbered equation `BAF = 1 + |d| / |CEM|` is preserved. Eight references and
+  the author bio are retained, with quirks such as `its affects`, `HMI’s`,
+  `measurement call`, `you RFP`, `than the parameter fails`, `Figure16-3:` and
+  the mixed-case URLs documented in the source note.
+- QA: `work/qa_abok_fig16.py` PASS (5/5 figures, 19 labels, no off-canvas or
+  overlapping text); `work/qa_abok_unit16.py` PASS EN/VI — figs 1–5, 5 XML-valid
+  in-bounds SVGs, 5 localized captions, 1 unnumbered equation, 8 refs,
+  1 h2 / 1 h3 / 24 h4, 0 tables / CJK / bare `&` / Spanish / VI-in-EN, 39 TOC
+  rows with 16 done, badge 16/39, sitemap 1,358 URLs with 8 unit entries,
+  `check_links.py` broken 0. Live EN/VI deep URLs, TOC rows, `16 of 39` /
+  `16/39` badges, captions, source notes, equation and 8 sitemap entries all
+  verified 200 after Pages propagation. **ABOK is 16/39 🟠. Next: unit 17
+  “Building Automation”, PDF p.218 / printed p.216 onward.**
 
 **Catalog restoration (2026-11-27, `0f80f56f`):** the four curated cross-book reader cards
 (upstream oil & gas measurement, I&C systems focus, oil refining focus, petrochemical focus)

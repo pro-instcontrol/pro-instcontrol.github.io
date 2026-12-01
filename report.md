@@ -5,10 +5,10 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-11-30):** *A Guide to the Automation Body of Knowledge* Unit 15
-“Environmental” (`e434b27c`) is live at **15/39 🟠** — 4 source pages /
-printed pp. 203–206, 1 vector figure, no tables or equations, 3 refs.
-**Next unit: 16 “Environmental Monitoring”, PDF p. 209 / printed p. 207 onward
+**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 16
+“Environmental Monitoring” (`36a8ff6f`) is live at **16/39 🟠** — 9 source pages /
+printed pp. 207–215, 5 vector figures, 1 unnumbered equation, 8 refs.
+**Next unit: 17 “Building Automation”, PDF p. 218 / printed p. 216 onward
 (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
@@ -2313,6 +2313,35 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   with correct localized captions and both source notes; live TOC rows,
   `15 of 39` / `15/39` badges and 8 live sitemap entries verified.
   **Next unit: 16 “Environmental Monitoring”; survey PDF p. 209 / printed p. 207
+  onward before writing.**
+
+- Unit 16 (`PAGES_SRC = 9`) was published in `36a8ff6f`: Topic 16 “Environmental
+  Monitoring” by Joe Bingham, PDF pp. 209–217 / printed pp. 207–215, with the
+  offset unchanged at **printed = PDF − 3**. PDF p. 218 / printed p. 216 starts
+  Topic 17 “Building Automation”. The unit covers 16.1–16.14, 16.4.1–16.4.4,
+  16.4.4.1/16.4.4.2/16.4.4.3/16.4.4.4/16.4.4.6 (the printed numbering skips
+  16.4.4.5), and the singular author bio. All 16 Topic Highlights items are
+  present; five of them are indented in print and the source note records that.
+- New files: `build/abok_ch16.py`, `build/abok_ch16a.py`, `build/abok_ch16b.py`
+  and `build/abokfig16.py`, produced against the verified
+  `work/abok_ch16_survey.md`, `work/abok_ch16_brief.md` and
+  `work/abok_ch16_writer_contract.md`. Five vector figures redraw the CEMS
+  enclosure (eleven verbatim labels), heated sample probe, sample bundle
+  cross-section (eight verbatim labels), multi-pollutant analyser and source test
+  van; the three photographed figures carry no invented labels. The unnumbered
+  `BAF = 1 + |d| / |CEM|` equation and eight reference lines are retained.
+  Printed oddities preserved or documented include `its affects`, `HMI’s`,
+  `measurement call`, the duplicated `fuel temperature`, `you RFP`,
+  `than the parameter fails`, `Figure16-3:`, the missing 16.4.4.5 and the
+  mixed-case reference URLs.
+- QA for unit 16: `work/qa_abok_fig16.py` PASS (5/5 figures);
+  `work/qa_abok_unit16.py` PASS EN/VI — 5/5 XML-valid in-bounds SVGs, localized
+  captions, fig ids 1–5, 1 unnumbered equation, 8 refs, 1 h2 / 1 h3 / 24 h4,
+  0 tables / CJK / bare `&` / Spanish / VI-in-EN prose, 39 TOC rows with 16 done,
+  badge 16/39, 8 sitemap entries. `check_links.py` broken 0; sitemap 1,358 URLs.
+  Live EN/VI deep URLs, TOC rows, `16 of 39` / `16/39` badges, captions, source
+  notes, equation and 8 sitemap entries verified 200 after Pages propagation.
+  **Next unit: 17 “Building Automation”; survey PDF p. 218 / printed p. 216
   onward before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

@@ -8830,3 +8830,31 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   with correct captions and source notes; live TOC rows, `15 of 39` / `15/39` badges
   and 8 sitemap entries verified. **ABOK is 15/39 🟠; next unit is 16 “Environmental
   Monitoring”, PDF p.209 / printed p.207 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 16, 2026-12-01
+- Published `36a8ff6f`: “Environmental Monitoring” by Joe Bingham, PDF pp.209–217 /
+  printed pp.207–215 (`PAGES_SRC = 9`; offset stays at printed = PDF − 3; PDF p.218
+  / printed p.216 starts Topic 17 “Building Automation”). Coverage includes 16.1–16.14,
+  16.4.1–16.4.4, 16.4.4.1/16.4.4.2/16.4.4.3/16.4.4.4/16.4.4.6 (the printed numbering
+  skips 16.4.4.5), all 16 Topic Highlights items, eight references and the singular
+  author bio. Verified `work/abok_ch16_survey.md`, `work/abok_ch16_brief.md` and
+  `work/abok_ch16_writer_contract.md` against renders `work/abok_p209.png`–`work/abok_p217.png`;
+  figure labels, caption punctuation and the BAF equation were read from the images.
+- Added `build/abok_ch16.py`, `build/abok_ch16a.py`, `build/abok_ch16b.py` and
+  `build/abokfig16.py`: five vector figures for the CEMS enclosure (eleven printed
+  labels), heated sample probe, sample bundle cross-section (eight printed labels),
+  multi-pollutant analyser and source test van. The three photographed figures add
+  no invented labels. Printed quirks retained or documented include `its affects`,
+  mixed bullet dashes, `APCD's`, `HMI’s`, `measurement call`, the duplicated
+  `fuel temperature`, `from you RFP`, `than the parameter fails`, `Figure16-3:`,
+  the missing 16.4.4.5, the unnumbered `BAF = 1 + |d| / |CEM|` and the mixed-case
+  reference URLs.
+- Build chain produced 39 TOC rows with 16 done, sitemap 1,358 URLs and
+  `check_links.py` broken 0. `work/qa_abok_fig16.py` PASS (5/5 figures, 19 labels)
+  and `work/qa_abok_unit16.py` PASS EN/VI — 5 figs, 1 unnumbered equation, 8 refs,
+  1 h2 / 1 h3 / 24 h4, 0 tables / CJK / bare `&` / Spanish / VI-in-EN, badge 16/39
+  and 8 sitemap entries.
+- Live EN/VI deep URLs, TOC rows, `16 of 39` / `16/39` badges, captions, source
+  notes, equation and 8 sitemap entries all verified 200 after Pages propagation.
+  **ABOK is 16/39 🟠; next unit is 17 “Building Automation”, PDF p.218 /
+  printed p.216 onward.**
