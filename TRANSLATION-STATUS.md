@@ -8756,3 +8756,17 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   VI-in-EN, TOC row 11/39, badge 11/39, 8 sitemap entries (1,348 URLs total).
 - Live EN/VI chapter URLs returned 200; TOC rows and catalog badges verified.
   **ABOK is 11/39 🟠; next unit is 12 “Process Modeling”, PDF p. 168 / printed p. 165.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 12, 2026-11-30
+- Published `57152240`: “Process Modeling” by Gregory K. McMillan, PDF pp. 168–177 /
+  printed pp. 165–174 (`PAGES_SRC = 10`; PDF p.178 starts Topic 13). Full 12.1–12.8
+  coverage, 7 vector figures, 4 references and the singular author bio.
+- Survey `work/abok_ch12_survey.md` and brief `work/abok_ch12_brief.md` verified all
+  captions, figure symbols, numeric rules and printed quirks against page renders.
+- `work/qa_abok_fig12.py` PASS (7/7 figures); `work/qa_abok_unit12.py` PASS EN/VI —
+  7 figs, 0 tables/equations, 4 refs, 1 h2 / 1 h3 / 9 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN, TOC row 12/39, badge 12/39, 8 sitemap entries (1,350 URLs total),
+  `check_links.py` broken 0.
+- Live EN/VI chapter URLs returned 200 (EN required cache-busted retries after Pages
+  propagation); TOC rows and catalog badges verified.
+  **ABOK is 12/39 🟠; next unit is 13 “Advanced Process Control”, PDF p. 178 / printed p. 175.**

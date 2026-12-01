@@ -5,10 +5,10 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-11-30):** *A Guide to the Automation Body of Knowledge* Unit 11
-“Motion control” (`7fee405d`) is live at **11/39 🟠** — 10 source pages / printed pp. 153–162,
-5 vector figures, 2 refs, 4 itemized QA gates passed. **Next unit: 12 “Process Modeling”,
-PDF p. 168 / printed p. 165 onward.**
+**Latest publication (2026-11-30):** *A Guide to the Automation Body of Knowledge* Unit 12
+“Process modeling” (`57152240`) is live at **12/39 🟠** — 10 source pages / printed pp. 165–174,
+7 vector figures, no tables or equations, 4 refs. **Next unit: 13 “Advanced Process Control”,
+PDF p. 178 / printed p. 175 onward (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -2212,5 +2212,27 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   VI-in-EN prose, 39 TOC rows with 11 done, badge 11/39, 8 sitemap entries. Live EN/VI
   deep URLs return 200; TOC rows and `11 of 39` / `11/39` badges verified.
   **Next unit: 12 “Process Modeling”, PDF p. 168 / printed p. 165 onward.**
+
+- Unit 12 (`PAGES_SRC = 10`) was published in `57152240`: Topic 12 “Process Modeling” by
+  Gregory K. McMillan, PDF pp. 168–177 / printed pp. 165–174. PDF p.178 / printed p.175
+  starts Topic 13 “Advanced Process Control”. The unit covers 12.1–12.8 and the singular
+  author bio: fundamentals of dynamic/steady-state model fidelity, LDE and tieback models,
+  MSPC/PCA/PLS, artificial neural networks, first-principal models, capabilities and
+  limitations, costs and benefits, and four references.
+- New files: `build/abok_ch12.py` and `build/abokfig12.py`, built from a verified survey
+  (`work/abok_ch12_survey.md`) and brief. The seven vector figures redraw the two fidelity
+  models, the LDE and tieback signal paths, the 3-to-2 principal-component reduction, the
+  worm plot, the one-hidden-layer neural network and the dynamic/steady-state level model.
+  Printed oddities retained include `principle components`, `times constants`,
+  `process principals`, `K1fb` versus `Kfb`, `Terrance` versus `Terrence`,
+  `Vol. 17 No. 5`, `pp. 41 – 48`, `p. 56+` and `10-to-20%`.
+- QA for unit 12: `work/qa_abok_fig12.py` PASS for all 7 figures; `work/qa_abok_unit12.py`
+  PASS EN/VI — 7/7 XML-valid in-bounds SVGs, captions `Figure 12-` / `Hình 12-`, fig ids
+  1–7, 0 tables/equations, 4 refs, 1 h2 / 1 h3 / 9 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN prose, 39 TOC rows with 12 done, badge 12/39, 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,350 URLs. Live EN/VI deep URLs return 200 (the EN
+  URL needed cache-busted retries after Pages propagation); TOC rows, `12 of 39` /
+  `12/39` badges and 8 live sitemap entries verified.
+  **Next unit: 13 “Advanced Process Control”, PDF p. 178 / printed p. 175 onward.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
