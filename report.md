@@ -5,6 +5,10 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
+**Latest publication (2026-11-30):** *A Guide to the Automation Body of Knowledge* Unit 11
+“Motion control” (`7fee405d`) is live at **11/39 🟠** — 10 source pages / printed pp. 153–162,
+5 vector figures, 2 refs, 4 itemized QA gates passed. **Next unit: 12 “Process Modeling”,
+PDF p. 168 / printed p. 165 onward.**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -2190,7 +2194,23 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   URLs initially 404 from Pages negative caching, then returned 200 with correct
   localized captions and both source notes; live TOC rows, `10 of 39` / `10/39` badges
   and 8 live sitemap entries verified.
-  **Next unit: 11 “Motion Control”; survey PDF p. 158 / printed p. 153 onward before
-  writing.**
+
+- Unit 11 (`PAGES_SRC = 10`) was published in `7fee405d`: Topic 11 “Motion Control” by
+  Thomas B. Bullock and Lee A. Lane, PDF pp. 158–167 / printed pp. 153–162. Printed
+  pp. 163–164 are absent; PDF p.168 starts Topic 12 “Process Modeling”. The unit covers
+  11.1–11.14 and all 23 numbered headings: motion-control fundamentals, feedback devices,
+  actuators, motor types, controllers, servos, placement, multiple axes, leader/follower,
+  interpolation, performance and conclusion, with two references and both author bios.
+- New files: `build/abok_ch11.py` and `build/abokfig11.py`. The five vector figures redraw
+  resolver/encoder feedback, the three-bit code disc, permanent-magnet DC and brushless AC
+  motors, and the servo loop. Printed oddities retained include `Magnetorestrictive`,
+  `4092` versus `4096`, `Asi`/`Devicenet` capitalization, `T=Kt*A`, `RS-274`, `0.7071`,
+  `arc over` and the `30-Hertz ballpark`.
+- QA for unit 11: `work/qa_abok_fig11.py` PASS for all 5 figures; `work/qa_abok_unit11.py`
+  PASS EN/VI — 5/5 XML-valid in-bounds SVGs, captions `Figure 11-` / `Hình 11-`, fig ids
+  1–5, 0 tables/equations, 2 refs, 1 h2 / 1 h3 / 24 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN prose, 39 TOC rows with 11 done, badge 11/39, 8 sitemap entries. Live EN/VI
+  deep URLs return 200; TOC rows and `11 of 39` / `11/39` badges verified.
+  **Next unit: 12 “Process Modeling”, PDF p. 168 / printed p. 165 onward.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

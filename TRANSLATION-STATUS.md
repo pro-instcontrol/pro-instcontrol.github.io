@@ -8746,3 +8746,13 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   notes; both TOC rows, `10 of 39` / `10/39` badges and 8 live sitemap entries verified.
   **ABOK is 10/39 🟠; next unit is 11 “Motion Control”, PDF p. 158 / printed p. 153
   onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 11, 2026-11-30
+- Published `7fee405d`: “Motion Control” by Thomas B. Bullock and Lee A. Lane, PDF
+  pp. 158–167 / printed pp. 153–162 (`PAGES_SRC = 10`; printed pp. 163–164 absent).
+  Full 11.1–11.14 coverage, 5 vector figures, 2 references and both author bios.
+- `work/qa_abok_fig11.py` PASS (5/5 figures); `work/qa_abok_unit11.py` PASS EN/VI —
+  5 figs, 0 tables/equations, 2 refs, 1 h2 / 1 h3 / 24 h4, 0 CJK / bare `&` / Spanish /
+  VI-in-EN, TOC row 11/39, badge 11/39, 8 sitemap entries (1,348 URLs total).
+- Live EN/VI chapter URLs returned 200; TOC rows and catalog badges verified.
+  **ABOK is 11/39 🟠; next unit is 12 “Process Modeling”, PDF p. 168 / printed p. 165.**
