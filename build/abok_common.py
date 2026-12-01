@@ -40,6 +40,7 @@ SLUGS["abok"] = {
     14: "ch14-control-of-batch-processes",
     15: "ch15-environmental",
     16: "ch16-environmental-monitoring",
+    17: "ch17-building-automation",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,

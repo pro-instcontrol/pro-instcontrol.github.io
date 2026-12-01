@@ -662,6 +662,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch16-environmental-monitoring/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch17-building-automation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch17-building-automation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch17-building-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch17-building-automation/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/handbook-power-plant-instrumentation-control/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/handbook-power-plant-instrumentation-control/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/handbook-power-plant-instrumentation-control/"/>
@@ -4755,6 +4761,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch16-environmental-monitoring/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch16-environmental-monitoring/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch16-environmental-monitoring/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch17-building-automation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch17-building-automation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch17-building-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch17-building-automation/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/handbook-power-plant-instrumentation-control/</loc>

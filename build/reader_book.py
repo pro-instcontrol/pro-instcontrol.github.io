@@ -1359,6 +1359,7 @@ BOOKS = {
             14: "ch14-control-of-batch-processes",
             15: "ch15-environmental",
             16: "ch16-environmental-monitoring",
+            17: "ch17-building-automation",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
