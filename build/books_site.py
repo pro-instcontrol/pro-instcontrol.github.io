@@ -515,7 +515,7 @@ TRANSLATED = {
     "exprotection global-america-basics": ("full", 6, 6),
     "electrical installations in hazardous areas": ("full", 22, 22),
     "hydrocarbon processing": ("full", 19, 19),
-    "automation body of knowledge": ("progress", 39, 14),
+    "automation body of knowledge": ("progress", 39, 15),
 }
 
 # level -> (vietnamese format, english format); %d/%d are done/total
