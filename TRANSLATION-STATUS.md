@@ -9248,3 +9248,35 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   1,382 URLs; 39 TOC rows with 28 done.
   **ABOK is 28/39 🟠; next unit is 29 “Software”, PDF p.365 / printed
   p.373 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 29, 2026-12-01
+- Published `5849a164`: “Software” by Jonas Berge, PDF pp.365–374 /
+  printed pp.373–382 (`PAGES_SRC = 10`). **Printed = PDF + 8** unchanged;
+  PDF p.375 / printed p.383 begins Topic 30 “Custom Software” by Dick Caro.
+- Surveyed via `work/extract_render_abok29.py`, `work/abok_ch29_text.txt`,
+  `work/abok_ch29_brief.md` and renders `work/abok_p365.png`–`p374.png`.
+  Parallel agents wrote six vector figures and three prose halves; the
+  shell was written centrally. New modules `build/abok_ch29.py`,
+  `abok_ch29a.py`, `abok_ch29b.py`, `abok_ch29c.py` and `abokfig29.py`.
+- Content: 7 highlights, 35 numbered headings 29.1–29.9 with subsections
+  plus one author bio (36 `h4` per language), six vector figures (open
+  information architecture, OPC software backplane, ICONICS Modbus OPC
+  configurator, SMAR OPC diagnostics, ExperTune auto-tuning, GE Fanuc
+  iFix electronic signature), no tables, no equations and no footnotes,
+  two references in one list and one bio. Preserved details include
+  `Benefits, Savings &amp; Doubts`, `OLE_DB`, `OPC-A&amp;E`,
+  `OPC-Data eXchange (DX)`, `OPC-Unified Architecture (UA)`,
+  `Open DataBase Connectivity`, `De-Militarized Zone (DMZ)`,
+  `21CFR11`, `FOUNDATION™ Fieldbus`, `PLC+HMI`, the severity /
+  condition / occurrence terminology, `fault-tolerant servers` versus
+  `fault tolerant server`, the unit-specific author bio wording and all
+  four figure credits.
+- QA: `work/qa_abok_fig29.py` PASS (6/6 XML-valid, in-bounds,
+  non-overlapping); `work/qa_abok_unit29.py` PASS EN/VI — 6 figures,
+  0 tables, 0 equations, 36 `h4`, 7 highlights, 1 ref list / 2 items,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 29/39, 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,384 URLs; 39 TOC rows with 29 done.
+  A malformed helper definition in the figure writer's first draft was
+  fixed before the build.
+  **ABOK is 29/39 🟠; next unit is 30 “Custom Software”, PDF p.375 /
+  printed p.383 onward.**

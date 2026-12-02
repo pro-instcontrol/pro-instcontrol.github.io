@@ -2697,4 +2697,43 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 29 “Software”; survey PDF p.365 / printed p.373 onward before
   writing.**
 
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 29, 2026-12-01
+
+- Unit 29 “Software” by Jonas Berge was published in
+  `5849a164`: PDF pp. 365–374 / printed pp. 373–382 (`PAGES_SRC = 10`).
+  The offset stays at **printed = PDF + 8**; PDF p.375 / printed p.383
+  begins Topic 30 “Custom Software” by Dick Caro. No page is missing
+  inside the unit span.
+- Coverage: 7 topic highlights, 35 numbered headings 29.1–29.9 including
+  subsections plus the author bio (36 `h4` per language), 6 vector figures
+  (the open information architecture and software backplane diagrams,
+  an ICONICS Modbus OPC server configurator, SMAR OPC diagnostics,
+  ExperTune auto-tuning and a GE Fanuc iFix electronic-signature dialog),
+  no tables, no equations and no footnotes, two bibliography entries in
+  one list and one author bio.
+- Printed quirks kept or documented include `Benefits, Savings &amp;
+  Doubts`, `OLE_DB`, `OPC-A&amp;E`, `OPC-Data eXchange (DX)`,
+  `OPC-Unified Architecture (UA)`, `Open DataBase Connectivity`,
+  `eXtensible Markup Language (XML)`, `De-Militarized Zone (DMZ)`,
+  `21CFR11`, `FOUNDATION™ Fieldbus`, `PLC+HMI`, `OPC “software
+  backplane”`, `fault-tolerant servers` in 29.2.4 versus `fault tolerant
+  server` in 29.8.1, the OPC-A&amp;E severity/condition/occurrence
+  terminology, the lowercase `marketing society` and award wording in
+  this unit's bio, and all four source credits (`Screenshot: ICONICS
+  Modbus OPC server`, `Screenshot: SMAR SYSTEM302`, `Courtesy ExperTune`
+  without a colon, `Screenshot: GE Fanuc iFix`).
+- New files: `build/abok_ch29.py`, `abok_ch29a.py`, `abok_ch29b.py`,
+  `abok_ch29c.py`, `abokfig29.py`, `work/extract_render_abok29.py`,
+  `work/abok_ch29_text.txt`, `work/abok_ch29_brief.md`,
+  `work/qa_abok_fig29.py` and `work/qa_abok_unit29.py`.
+- QA: `work/qa_abok_fig29.py` PASS (6/6 XML-valid, in-bounds,
+  non-overlapping figures); `work/qa_abok_unit29.py` PASS EN/VI — 6
+  figures, 0 tables, 0 equations, 36 `h4`, 7 highlights, 1 reference
+  list / 2 items, 0 CJK / bare `&` / Spanish / VI-in-EN, badge 29/39 and
+  8 sitemap entries. `check_links.py` broken 0; sitemap 1,384 URLs. TOC
+  rows 39, done rows 29. The figure writer's first draft briefly had a
+  malformed helper definition, which was corrected before the build.
+  **Next unit: 30 “Custom Software”; survey PDF p.375 / printed p.383
+  onward before writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
