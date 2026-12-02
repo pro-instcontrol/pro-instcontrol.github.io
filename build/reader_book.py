@@ -1370,6 +1370,7 @@ BOOKS = {
             25: "ch25-manufacturing-execution-systems",
             26: "ch26-system-and-network-security",
             27: "ch27-operator-interface",
+            28: "ch28-data-management",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),

@@ -51,6 +51,7 @@ SLUGS["abok"] = {
     25: "ch25-manufacturing-execution-systems",
     26: "ch26-system-and-network-security",
     27: "ch27-operator-interface",
+    28: "ch28-data-management",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
