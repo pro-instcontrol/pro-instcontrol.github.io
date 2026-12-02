@@ -2344,4 +2344,37 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 17 “Building Automation”; survey PDF p. 218 / printed p. 216
   onward before writing.**
 
+## Book 16 (A Guide to the Automation Body of Knowledge) — Units 17–18, 2026-12-01
+
+- Unit 17 “Building Automation” by Ken Sinclair was published in `51f67801`:
+  PDF pp. 218–227 / printed pp. 217–226 (`PAGES_SRC = 10`). The offset shifts
+  here to **printed = PDF − 1** and printed pp. 227–228 are absent. The unit
+  carries three vector figures, the 49-row Table 17-1 points list, six topic
+  highlights, no equations and no numbered reference list.
+- Unit 18 “Alarm Management” by Nick Sands was published in `c2daa8f1`:
+  PDF pp. 228–234 / printed pp. 229–235 (`PAGES_SRC = 7`), with the offset
+  still at **printed = PDF − 1** and PDF p.235 jumping to printed p.237 to open
+  Topic 19 “Reliability”. The unit covers 18.1–18.5, all 13 topic highlights,
+  four tables (two unnumbered examples plus Tables 18-1 and 18-2), six numbered
+  references and the singular author bio. There are no figures and no equations.
+- New files: `build/abok_ch18.py`, `build/abok_tbl181.py`,
+  `work/abok_ch18_survey.md`, `work/abok_ch18_brief.md` and
+  `work/qa_abok_unit18.py`. Printed quirks retained or documented include
+  `$13B USD`, `malfunction of abnormal condition`, `INWC`, `Yellow Diamond`,
+  `First-out (First-up)`, `more than 10 alarms per 10 minutes`,
+  `Rate of alarms greater than 10/minute.`, EEMUA Publication 191,
+  `they are sometime used as a layer of protection`, the BPCS limit of 10 and
+  `Sections 9.4.2 and 9.4.3.` The bilingual tables preserve every code, unit
+  and threshold from the printed pages.
+- QA for unit 18: `work/qa_abok_unit18.py` PASS EN/VI — 4 tables / 28 rows,
+  2 numbered captions, 16 `h4`, 1 `h2`/`h3`, 6 refs, 0 figures / equations /
+  CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with 18 done, badge 18/39,
+  8 sitemap entries. `check_links.py` broken 0; sitemap 1,362 URLs.
+  Live TOC and catalog pages returned 200; the two new chapter deep URLs were
+  still negative-cached 404 at the first check and then returned 200 on
+  retry, with the localized titles, both numbered table captions, the author
+  bio and the sitemap entry all verified live.
+  **Next unit: 19 “Reliability”; survey PDF p. 235 / printed p. 237 onward
+  before writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

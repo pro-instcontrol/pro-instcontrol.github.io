@@ -8858,3 +8858,45 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   notes, equation and 8 sitemap entries all verified 200 after Pages propagation.
   **ABOK is 16/39 🟠; next unit is 17 “Building Automation”, PDF p.218 /
   printed p.216 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 17, 2026-12-01
+- Published `51f67801`: “Building Automation” by Ken Sinclair, PDF pp.218–227 /
+  printed pp.217–226 (`PAGES_SRC = 10`). **The offset shifted to printed = PDF − 1**
+  for this unit; printed pp.227–228 are absent and PDF p.228 opens Topic 18.
+  Coverage includes six topic highlights, 17.1–17.8, 17.2.1, three vector
+  figures, the 49-row Table 17-1 points list, no equations and no numbered
+  reference list. The singular author bio and all printed quirks were retained.
+- `work/qa_abok_fig17.py` and `work/qa_abok_unit17.py` PASS EN/VI: 3 XML-valid
+  in-bounds vector figures, localized captions, 1 table with 51 rows, 10 `h4`,
+  1 `h2`/`h3`, 0 equations / references / CJK / bare `&` / Spanish / VI-in-EN,
+  39 TOC rows with 17 done, badge 17/39 and 8 sitemap entries.
+  **ABOK became 17/39 🟠; next unit was 18 “Alarm Management”, PDF p.228 /
+  printed p.229 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 18, 2026-12-01
+- Published `c2daa8f1`: “Alarm Management” by Nick Sands, PDF pp.228–234 /
+  printed pp.229–235 (`PAGES_SRC = 7`). The offset stays at **printed = PDF − 1**;
+  PDF p.235 jumps to printed p.237 and opens Topic 19 “Reliability”. Coverage
+  includes all 13 Topic Highlights items, 18.1–18.5, four tables (two
+  unnumbered examples plus Tables 18-1 and 18-2), six numbered references and
+  the singular author bio. There are no figures and no equations.
+- Verified `work/abok_ch18_survey.md`, `work/abok_ch18_brief.md`, the rendered
+  pages `work/abok_p228.png`–`work/abok_p234.png` and the OCR text
+  `work/abok_ch18_text.txt`. Added `build/abok_ch18.py` and
+  `build/abok_tbl181.py` with bilingual table functions for the four tables.
+- Printed quirks retained or documented include `$13B USD`,
+  `malfunction of abnormal condition`, `INWC`, `Yellow Diamond`,
+  `First-out (First-up)`, `more than 10 alarms per 10 minutes`,
+  `Rate of alarms greater than 10/minute.`, EEMUA Publication 191,
+  `they are sometime used as a layer of protection`, the BPCS risk-reduction
+  factor limit of 10, `Sections 9.4.2 and 9.4.3.` and the full author bio.
+- Build chain produced 39 TOC rows with 18 done, sitemap 1,362 URLs and
+  `check_links.py` broken 0. `work/qa_abok_unit18.py` PASS EN/VI — 4 tables /
+  28 rows, 2 numbered captions, 16 `h4`, 1 `h2`/`h3`, 6 refs, 0 figures /
+  equations / CJK / bare `&` / Spanish / VI-in-EN, badge 18/39 and 8 sitemap
+  entries.   Live TOC and catalog pages returned 200; the two new deep chapter
+  URLs were still negative-cached 404 at the first check and then returned 200
+  on retry, with localized titles, numbered table captions, the author bio and
+  the sitemap entry all verified live.
+  **ABOK is 18/39 🟠; next unit is 19 “Reliability”, PDF p.235 /
+  printed p.237 onward.**
