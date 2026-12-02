@@ -5,11 +5,11 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 27
-“Operator Interface” (`30517d1b`) is live at **27/39 🟠** — 11 source pages /
-printed pp. 351–361, 40 numbered sections + author bio (41 `h4`), 10 vector figures,
-6 highlights, 6 refs, no tables or equations.
-**Next unit: 28 “Data Management”, PDF p. 355 / printed p. 363 onward
+**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 32
+“Checkout, System Testing, and Startup” (`7aab18ff`) is live at **32/39 🟠** — 12 source pages /
+printed pp. 397–408, 17 numbered sections + author bio (18 `h4`), 1 vector flowchart,
+1 table / 27 rows, 6 highlights, 6 refs, no equations or footnotes.
+**Next unit: 33 “Troubleshooting”, PDF p. 398 / printed p. 409 onward
 (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
@@ -2807,5 +2807,46 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   quotation marks and was corrected before the build.
   **Next unit: 32 “Checkout, System Testing, and Startup”; survey PDF
   p.386 / printed p.397 onward before writing.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 32, 2026-12-02
+
+- Unit 32 “Checkout, System Testing, and Startup” by Michael Cable was
+  published in `7aab18ff`: PDF pp. 386–397 / printed pp. 397–408
+  (`PAGES_SRC = 12`). The offset stays **printed = PDF + 11**; PDF
+  p.398 / printed p.409 opens Topic 33 “Troubleshooting” by William L.
+  Mostia, Jr. No page is missing inside the unit span.
+- Coverage: 6 topic highlights, 17 numbered headings 32.1–32.8 with
+  subsections plus the author bio (18 `h4` per language), Figure 32-1
+  redrawn as a bilingual four-lane vector flowchart, Table 32-1 with
+  eight columns and 27 instrument rows across two printed pages, no
+  equations or footnotes, six bibliography entries in one list and one
+  author bio.
+- The partial production left over from an interrupted run was completed:
+  `build/abokfig32.py`, `abok_tbl321.py` and `abok_ch32a.py` were
+  validated and reused; the figure module needed a `FIGS` registry and
+  decorator before QA. New files: `build/abok_ch32.py`,
+  `build/abok_ch32b.py`, `work/qa_abok_fig32.py` and
+  `work/qa_abok_unit32.py`.
+- Printed quirks kept or documented include `should be testing using
+  simulations`, `such a fingerprint`, `the loops components are
+  communicating`, `The most efficient use of resources for is to
+  verify`, the FAT bullet `•P&amp;IDs` with no space after the bullet,
+  `Taken adequate precautions`, `breech system integrity`,
+  `Calibration procedure exist?`, `topics 32-1 and 32-2`,
+  `A Technicians Guide` in reference 5 against `A Technician Guide`
+  in reference 1 and in the bio, `N/A (unless alarmed)`, `B, F`,
+  the lowercase `valve` in `Compressed Air Relief valve`, and all
+  temperature/current values (`0-100°C`, `4-20 mA`, `0-150°C`, `40ºC`,
+  `80ºC`, `0 psig`, `30 volts`).
+- QA: `work/qa_abok_fig32.py` PASS (1 XML-valid in-bounds figure,
+  52 labels, no overlaps); `work/qa_abok_unit32.py` PASS EN/VI — 1
+  figure, 1 table / 28 `<tr>`, 0 equations, 18 `h4`, 6 highlights,
+  1 reference list / 6 items, 0 CJK / bare `&` / Spanish /
+  VI-in-EN, badge 32/39 and 8 sitemap entries. The Spanish gate
+  whitelists the submarine proper name `USS Los Angeles`.
+  `check_links.py` broken 0; sitemap 1,390 URLs. TOC rows 39, done
+  rows 32.
+  **Next unit: 33 “Troubleshooting”; survey PDF p.398 / printed p.409
+  onward before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

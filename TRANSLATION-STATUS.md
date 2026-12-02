@@ -9342,3 +9342,30 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   31 done.
   **ABOK is 31/39 🟠; next unit is 32 “Checkout, System Testing, and
   Startup”, PDF p.386 / printed p.397 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 32, 2026-12-02
+- Published `7aab18ff`: “Checkout, System Testing, and Startup” by
+  Michael Cable, PDF pp.386–397 / printed pp.397–408 (`PAGES_SRC = 12`).
+  Offset stays **printed = PDF + 11**; PDF p.398 / printed p.409 begins
+  Topic 33 “Troubleshooting” by William L. Mostia, Jr. No page is
+  missing inside the span.
+- Completed the partial production left from an interrupted run:
+  `work/abok_ch32_brief.md`, `work/abok_ch32_text.txt`,
+  `build/abokfig32.py`, `build/abok_tbl321.py` and `build/abok_ch32a.py`
+  were validated; added `build/abok_ch32.py`, `build/abok_ch32b.py`,
+  `work/qa_abok_fig32.py` and `work/qa_abok_unit32.py`.
+- Content: 6 highlights, 17 numbered headings 32.1–32.8 plus author bio
+  (18 `h4` per language), one bilingual four-lane vector flowchart,
+  one eight-column / 27-row instrument test matrix, no equations, six
+  references and one bio. Printed quirks such as `•P&amp;IDs`,
+  `should be testing using simulations`, `breech system integrity`,
+  `Calibration procedure exist?`, `A Technicians Guide`, `B, F` and
+  `N/A (unless alarmed)` are preserved.
+- QA: `work/qa_abok_fig32.py` PASS (1 figure, 52 labels, no off-canvas
+  or overlapping text); `work/qa_abok_unit32.py` PASS EN/VI — 1 figure,
+  1 table / 28 `<tr>`, 0 equations, 18 `h4`, 6 highlights, 1 ref list /
+  6 items, 0 CJK / bare `&` / Spanish / VI-in-EN, badge 32/39, 8
+  sitemap entries. `check_links.py` broken 0; sitemap 1,390 URLs;
+  39 TOC rows with 32 done.
+  **ABOK is 32/39 🟠; next unit is 33 “Troubleshooting”, PDF p.398 /
+  printed p.409 onward.**
