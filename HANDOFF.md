@@ -1,16 +1,16 @@
-# HANDOFF — Campaign state 2026-12-01 (ABOK Unit 18 published)
+# HANDOFF — Campaign state 2026-12-01 (ABOK Unit 19 published)
 
 **State now (2026-12-01):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `c2daa8f1`** is the new
-*Automation Body of Knowledge* reader, **Unit 18 at 18/39 🟠**
-(“Alarm Management”: 7 source pages / printed pp. 229–235, 4 tables, 6 refs,
-0 figures and 0 equations). Prior HEAD `51f67801` was Unit 17 “Building
-Automation” (10 source pages / printed pp. 217–226, 3 vector figures,
-49-row points table). **Next unit: 19 “Reliability”, PDF p. 235 / printed p. 237
-onward (survey exact span before writing).**
+(final unit `1559e9de`). **Live chapter HEAD `c76d6f11`** is the new
+*Automation Body of Knowledge* reader, **Unit 19 at 19/39 🟠**
+(“Reliability”: 13 source pages / printed pp. 237–249, 8 vector figures,
+4 tables, 17 numbered equations plus 3 unnumbered, 4 refs). Prior HEAD
+`c2daa8f1` was Unit 18 “Alarm Management” (7 source pages / printed pp. 229–235,
+4 tables, 6 refs). **Next unit: 20 “Process Safety and Safety Instrumented
+Systems”, PDF p. 248 / printed p. 251 onward (survey exact span before writing).**
 All other registered books are complete.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).

@@ -2377,4 +2377,36 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 19 “Reliability”; survey PDF p. 235 / printed p. 237 onward
   before writing.**
 
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 19, 2026-12-01
+
+- Unit 19 “Reliability” by William Goble was published in `c76d6f11`:
+  PDF pp. 235–247 / printed pp. 237–249 (`PAGES_SRC = 13`). The offset changes
+  to **printed = PDF + 2**; printed p.250 is absent and PDF p.248 / printed
+  p.251 opens Topic 20 “Process Safety and Safety Instrumented Systems”.
+- Coverage includes all eight topic highlights, 19.1–19.10, eight vector
+  figures, four tables, 17 numbered equations plus three unnumbered displayed
+  equations, four numbered references and the singular author bio.
+- New files: `build/abok_ch19.py`, `build/abok_ch19a.py`,
+  `build/abok_ch19b.py`, `build/abokfig19_a.py`, `build/abokfig19_b.py`,
+  `build/abok_tbl191.py`, `work/abok_ch19_survey.md`,
+  `work/abok_ch19_brief.md`, `work/qa_abok_fig19.py` and
+  `work/qa_abok_unit19.py`. Printed quirks retained or documented include the
+  exponent inconsistency `e^(λt) = 1 + λt` immediately after
+  `Substituting –λt for x`, `system reliability is 0.95"`, the `35 years`
+  against `300 years` MTTF anecdote, `one's complement`, Dr. Julia V.
+  Bukowski's periodic impulse function, the table footnotes
+  `* unpredictable - assume worst case`, and the reference punctuation quirks.
+- QA for unit 19: `work/qa_abok_fig19.py` PASS (8/8 XML-valid, in-bounds,
+  non-overlapping vector figures); `work/qa_abok_unit19.py` PASS EN/VI — 8
+  figures, 4 tables / 42 rows, 21 equation blocks with numbered equations
+  19-1…19-17, 11 `h4`, 1 `h2`/`h3`, 4 refs, 0 CJK / bare `&` / Spanish /
+  VI-in-EN, 39 TOC rows with 19 done, badge 19/39, 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,364 URLs.
+  Live TOC and catalog pages returned 200; the two new chapter deep URLs were
+  still negative-cached 404 at the first check and then returned 200 on retry,
+  with localized titles, figure/table captions, equations and the author bio
+  verified live.
+  **Next unit: 20 “Process Safety and Safety Instrumented Systems”; survey
+  PDF p. 248 / printed p. 251 onward before writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

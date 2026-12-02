@@ -8900,3 +8900,35 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   the sitemap entry all verified live.
   **ABOK is 18/39 🟠; next unit is 19 “Reliability”, PDF p.235 /
   printed p.237 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 19, 2026-12-01
+- Published `c76d6f11`: “Reliability” by William Goble, PDF pp.235–247 /
+  printed pp.237–249 (`PAGES_SRC = 13`). The offset changes to
+  **printed = PDF + 2**; printed p.250 is absent and PDF p.248 / printed p.251
+  opens Topic 20 “Process Safety and Safety Instrumented Systems” by Paul
+  Gruhn. Coverage includes eight highlights, 19.1–19.10, eight vector figures,
+  four tables, 17 numbered equations plus three unnumbered displayed
+  equations, four references and the singular author bio.
+- Verified `work/abok_ch19_survey.md`, `work/abok_ch19_brief.md`, the rendered
+  pages `work/abok_p235.png`–`work/abok_p247.png` and the OCR text
+  `work/abok_ch19_text.txt`. Added `build/abok_ch19.py`, `abok_ch19a.py`,
+  `abok_ch19b.py`, `abokfig19_a.py`, `abokfig19_b.py` and `abok_tbl191.py`.
+- Source quirks retained or documented include the printed exponent typo
+  `e^(λt) = 1 + λt` after `Substituting –λt for x`, `system reliability is
+  0.95"` with no opening quote, the `35 years` versus `300 years` MTTF story,
+  `one's complement`, Dr. Julia V. Bukowski's `impulse function`, bold
+  definition terms kept as paragraphs rather than headings, both
+  `* unpredictable - assume worst case` table footnotes, architecture codes
+  `1oo1`…`1oo2D`, and the reference punctuation quirks.
+- Build chain produced 39 TOC rows with 19 done, sitemap 1,364 URLs and
+  `check_links.py` broken 0. `work/qa_abok_fig19.py` PASS (8/8 figures; the
+  QA box model was corrected for rotated ordinate labels) and
+  `work/qa_abok_unit19.py` PASS EN/VI — 8 figs, 4 tables / 42 rows, 21
+  equation blocks with numbered equations 19-1…19-17, 11 `h4`, 4 refs,
+  0 tables/CJK/bare `&`/Spanish/VI-in-EN leakage, badge 19/39 and 8 sitemap
+  entries.   Live TOC and catalog pages returned 200; the new deep chapter URLs
+  were still negative-cached 404 at the first check and then returned 200 on
+  retry, with localized titles, figure/table captions, equations and the author
+  bio verified live.
+  **ABOK is 19/39 🟠; next unit is 20 “Process Safety and Safety Instrumented
+  Systems”, PDF p.248 / printed p.251 onward.**
