@@ -1373,6 +1373,7 @@ BOOKS = {
             28: "ch28-data-management",
             29: "ch29-software",
             30: "ch30-custom-software",
+            31: "ch31-operator-training",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
