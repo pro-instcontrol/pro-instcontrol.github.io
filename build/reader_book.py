@@ -1375,6 +1375,7 @@ BOOKS = {
             30: "ch30-custom-software",
             31: "ch31-operator-training",
             32: "ch32-checkout-system-testing-and-startup",
+            33: "ch33-troubleshooting",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
