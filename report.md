@@ -5,11 +5,12 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 24
-“Industrial Networks” (`63eae9f8`) is live at **24/39 🟠** — 19 source pages /
-printed pp. 313–331, 13 vector figures, 3 tables, 8 refs, 2 author bios.
-**Next unit: 25 “Manufacturing Execution Systems &amp; Business Integration”,
-PDF p. 326 / printed p. 333 onward (survey exact span before writing).**
+**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 25
+“Manufacturing Execution Systems &amp; Business Integration” (`493d3e0a`) is live at
+**25/39 🟠** — 8 source pages / printed pp. 333–340, 3 vector figures, 0 tables,
+6 + 2 refs, 1 author bio.
+**Next unit: 26 “System and Network Security”, PDF p. 334 / printed p. 341
+onward (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -2566,5 +2567,33 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   39, done rows 24.
   **Next unit: 25 “Manufacturing Execution Systems &amp; Business
   Integration”; survey PDF p.326 / printed p.333 onward before writing.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 25, 2026-12-01
+
+- Unit 25 “Manufacturing Execution Systems &amp; Business Integration” by
+  Dennis Brandl was published in `493d3e0a`: PDF pp. 326–333 / printed
+  pp. 333–340 (`PAGES_SRC = 8`). The offset changes to **printed = PDF + 7**;
+  printed p.332 is absent and PDF p.334 / printed p.341 opens Topic 26
+  “System and Network Security”.
+- Coverage: 13 topic highlights (items 5–11 indented under item 4), 16
+  numbered sections 25.1–25.8.1 plus the author bio (17 `h4` per language),
+  3 vector figures, no tables or equations, 6 references in 25.8 plus 2
+  practical references in 25.8.1 (two separate lists), and one bio. Printed
+  quirks kept or documented: `four rules` followed by five a–e conditions,
+  `ANSI/ISA-95.00.02-2001` in the body versus `-2000` in the references,
+  `Enterprise-Control` versus `Enterprise/Control`, `Level 3-4` with a
+  hyphen, `sometime referred to`, `Kanbans`, `BR&amp;L`, `Carnegie-Mellon`,
+  and the three verbatim level time frames.
+- New files: `build/abok_ch25.py`, `abok_ch25a.py`, `abok_ch25b.py`,
+  `abokfig25.py`, `work/extract_render_abok25.py`, `work/abok_ch25_text.txt`,
+  `work/abok_ch25_brief.md`, `work/qa_abok_fig25.py` and
+  `work/qa_abok_unit25.py`.
+- QA: `work/qa_abok_fig25.py` PASS (3/3 XML-valid, in-bounds,
+  non-overlapping figures); `work/qa_abok_unit25.py` PASS EN/VI — 3 figures,
+  0 tables, 0 equations, 17 `h4`, 13 highlights, 2 reference lists / 8 items,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 25/39 and 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,376 URLs. TOC rows 39, done rows 25.
+  **Next unit: 26 “System and Network Security”; survey PDF p.334 /
+  printed p.341 onward before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

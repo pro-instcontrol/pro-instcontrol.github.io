@@ -9113,3 +9113,36 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   both author bios.
   **ABOK is 24/39 🟠; next unit is 25 “Manufacturing Execution Systems
   &amp; Business Integration”, PDF p.326 / printed p.333 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 25, 2026-12-01
+- Published `493d3e0a`: “Manufacturing Execution Systems &amp; Business
+  Integration” by Dennis Brandl, PDF pp.326–333 / printed pp.333–340
+  (`PAGES_SRC = 8`). Offset changes to **printed = PDF + 7**; printed p.332 is
+  absent and PDF p.334 / printed p.341 begins Topic 26 “System and Network
+  Security”.
+- Surveyed via `work/extract_render_abok25.py`, `work/abok_ch25_text.txt`,
+  `work/abok_ch25_brief.md` and renders `work/abok_p326.png`–`work/abok_p333.png`.
+  Parallel agents produced the three figures and the two prose halves, with
+  the shell written centrally. New modules `build/abok_ch25.py`,
+  `abok_ch25a.py`, `abok_ch25b.py` and `abokfig25.py`; no table module needed.
+- Content: 13 highlights, 16 numbered sections 25.1–25.8.1 plus one-author
+  bio (17 `h4` per language), three figures (ISA-95 activity hierarchy,
+  Level 3/4 equipment hierarchy, MOM function bubble flow), no tables or
+  equations, and two separate reference lists (6 + 2 items, each starting
+  at 1). Preserved details include the three verbatim level time frames,
+  Levels 0–4 and all eight ISA-95 data models, ENTERPRISE/SITE/AREA and the
+  other hierarchy objects, `BR&amp;L`, `Carnegie-Mellon`, `four rules` with
+  five a–e conditions, `ANSI/ISA-95.00.02-2001` versus `-2000`,
+  `Enterprise-Control` versus `Enterprise/Control`, `Level 3-4`,
+  `sometime referred to`, `Kanbans`, cGMP, KPI, BOM, Kanban and JIT.
+- QA: `work/qa_abok_fig25.py` PASS (3/3 XML-valid, in-bounds,
+  non-overlapping); `work/qa_abok_unit25.py` PASS EN/VI — 3 figures, 0 tables,
+  0 equations, 17 `h4`, 13 highlights, 2 ref lists / 8 items, 0 CJK / bare
+  `&` / Spanish / VI-in-EN, badge 25/39, 8 sitemap entries. `check_links.py`
+  broken 0; sitemap 1,376 URLs; 39 TOC rows with 25 done. Live EN/VI chapter
+  URLs returned 200 on the first cache-busted check; both TOCs list Unit 25,
+  the catalog badge reads 25/39, and live content checks found all three
+  figure captions, `BR&amp;L`, `four rules`, `ANSI/ISA-95.00.02-2001`,
+  `Kanbans`, both reference lists and the author bio.
+  **ABOK is 25/39 🟠; next unit is 26 “System and Network Security”, PDF
+  p.334 / printed p.341 onward.**
