@@ -9463,3 +9463,44 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   sitemap 1,396 URLs; 39 TOC rows with 35 done.
   **ABOK is 35/39 🟠; next unit is 36 “Project Management and
   Execution”, PDF p.440 / printed p.455 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 36, 2026-12-02
+- Published `51aead4e`: “Project Management and Execution” by Michael D.
+  Whitt, PDF pp.440–457 / printed pp.455–472 (`PAGES_SRC = 18`).
+  Offset changes to **printed = PDF + 15**; PDF p.458 / printed p.473
+  begins Topic 37 “Interpersonal Skills”. Printed p.454 is absent at the
+  Unit 35/36 boundary; no page is missing inside the span.
+- The existing production brief, survey, writer contract and figure
+  transcription were validated and corrected before writing. Table 36-1
+  has 12 contract rows plus header, subheader, three footnote rows and
+  one trailing blank row = 18 `<tr>` — the earlier “14 contract rows /
+  19 `<tr>`” brief wording was a miscount. Added QA gates
+  `work/qa_abok_fig36.py` and `work/qa_abok_unit36.py`.
+- Six parallel agents produced two figure modules, the Table 36-1 module
+  and four prose halves; the shell, registrations and build chain were
+  central. New modules `build/abok_ch36.py`, `abok_ch36a.py`,
+  `abok_ch36b.py`, `abok_ch36c.py`, `abok_ch36d.py`, `abok_tbl361.py`,
+  `abokfig36a.py`, `abokfig36b.py`.
+- Content: 22 highlights, 24 numbered headings 36.1–36.6 plus author bio
+  (25 `h4` per language), 6 vector figures, 1 HTML table / 18 `<tr>`,
+  0 equations, 7 footnotes, 5 references and one bio. Preserved
+  `Project Life Cycle` in the highlights against `36.3 Project Lifecycle`
+  in the numbered section, “Lump Sum” / “Fixed-Fee” against
+  `36.2.5 Lump-Sum, or Fixed-Price`, `±30%`, `$10M`, `$2M/yr`,
+  `5-year payback`, `188/250 = 75%`, `95%`, `60%`, `83%`, `128%`,
+  `160%`, `3.13`, `1.01`, `T&amp;M`, `T&amp;M, NTE`, `MOC`, `SOW`, `WBS`,
+  `PEP`, `HAZOP`, `FAT`, `NA`, `na`, `Manhrs ETC`, `CAP MODEL`,
+  `Microsoft®` and `ANSI/PMI 99-001-2004,`.
+- QA: `work/qa_abok_fig36.py` PASS — 6 XML-valid in-bounds SVGs, all
+  required printed labels, zero text-box overlaps;
+  `work/qa_abok_unit36.py` PASS EN/VI — 6 figures, 1 table / 18 `<tr>`,
+  0 equations, 25 `h4`, 22 highlights, 7 footnotes + source note,
+  1 ref list / 5 items, 0 CJK / bare `&` / Spanish / VI-in-EN,
+  badge 36/39, 8 sitemap entries. `check_links.py` broken 0;
+  sitemap 1,398 URLs; 39 TOC rows with 36 done.
+- Live: deep EN/VI URLs initially 404 while Pages still served the Unit 35
+  build, then both HTTP 200 after propagation. Live pages show 6 figures
+  / 1 table / 25 `h4`, TOC rows, EN `36 of 39` and VI `36/39` badges,
+  and 8 sitemap entries.
+  **ABOK is 36/39 🟠; next unit is 37 “Interpersonal Skills”, PDF p.458 /
+  printed p.473 onward.**

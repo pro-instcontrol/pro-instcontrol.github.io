@@ -1,17 +1,24 @@
-# HANDOFF — Campaign state 2026-12-02 (ABOK Unit 35 published)
+# HANDOFF — Campaign state 2026-12-02 (ABOK Unit 36 published)
 
 **State now (2026-12-02):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `6db9eb73`** is the new
-*Automation Body of Knowledge* reader, **Unit 35 at 35/39 🟠**
-(“Automation Benefits and Project Justifications”: 13 source
-pages / printed pp. 441–453, 10 numbered headings 35.1–35.7 with
-subsections + author bio = 11 `h4`, 8 vector figures, 0 HTML
-tables, 3 equations mislabelled `(33-1)`–`(33-3)`, 8 highlights,
-7 refs, author bio; offset changes to printed = PDF + 14).
-Prior HEAD `23bf5293` was Unit 34 “Maintenance, Long-Term Support and
+(final unit `1559e9de`). **Live chapter HEAD `51aead4e`** is the new
+*Automation Body of Knowledge* reader, **Unit 36 at 36/39 🟠**
+(“Project Management and Execution” by Michael D. Whitt: 18 source
+pages / printed pp. 455–472, 24 numbered headings 36.1–36.6 with
+subsections + author bio = 25 `h4`, 22 highlights, 6 vector figures,
+1 HTML table / 18 `<tr>` including a trailing blank row, 0 equations,
+7 footnotes, 5 refs, author bio; offset changes to printed = PDF + 15).
+Deep EN/VI URLs initially 404, then both HTTP 200 after Pages propagation;
+live pages, TOC rows, EN `36 of 39` / VI `36/39` badges and 8 sitemap entries
+verified.
+Prior HEAD `6db9eb73` was Unit 35 “Automation Benefits and Project
+Justifications” (13 source pages / printed pp. 441–453, 11 `h4`,
+8 vector figures, 3 equations mislabelled `(33-1)`–`(33-3)`, 7 refs;
+offset printed = PDF + 14).
+Before that `23bf5293` was Unit 34 “Maintenance, Long-Term Support and
 System Management” (18 source pages / printed pp. 421–438, 10 `h4`,
 4 vector figures, 1 table / 21 rows, 43 equations, 4 refs; offset
 printed = PDF + 11).
@@ -48,8 +55,8 @@ Business Integration” (8 source pages / printed pp. 333–340, 3 vector
 figures, 0 tables, 6 + 2 refs, 1 author bio); before that `63eae9f8` was Unit
 24 “Industrial Networks” (19 source pages / printed pp. 313–331, 13 vector
 figures, 3 tables, 8 refs, 2 author bios).
-**Next unit: 36 “Project Management and Execution”, PDF p. 440 / printed p. 455
-onward (printed p. 454 is absent from the supplied PDF; survey exact span before writing).**
+**Next unit: 37 “Interpersonal Skills”, PDF p. 458 / printed p. 473 onward
+(survey exact span before writing).**
 All other registered books are complete.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).
