@@ -9218,3 +9218,33 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   ten localized captions in each language.
   **ABOK is 27/39 🟠; next unit is 28 “Data Management”, PDF p.355 /
   printed p.363 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 28, 2026-12-01
+- Published `cf8c5c74`: “Data Management” by Diana C. Bouchard, PDF
+  pp.355–364 / printed pp.363–372 (`PAGES_SRC = 10`).
+  **Printed = PDF + 8** (changed from +7); printed p.362 is absent and PDF
+  p.365 / printed p.373 begins Topic 29 “Software” by Jonas Berge.
+- Surveyed via `work/extract_render_abok28.py`, `work/abok_ch28_text.txt`,
+  `work/abok_ch28_brief.md` and renders `work/abok_p355.png`–`p364.png`.
+  Parallel agents wrote ten vector figures and three prose halves; the shell
+  was written centrally. New modules `build/abok_ch28.py`, `abok_ch28a.py`,
+  `abok_ch28b.py`, `abok_ch28c.py` and `abokfig28.py`.
+- Content: 6 highlights, 15 numbered sections 28.1–28.15 plus one author bio
+  (16 `h4` per language), ten vector figures (database structure tables,
+  ER diagram, relational tables, SQL query, report screen, compression
+  deadband, transaction/master files, sort results, data-quality aspects
+  and four common data problems), no tables, no equations and no footnotes,
+  seven references in one list and one bio. Preserved details include
+  “Standard Query Language”, curly-quoted `%Coriolis` / `%Acid`, the
+  unclosed SQL parenthesis, `such are Oracle`, `“expiry date”`,
+  10-minute sampling / 10% volume, record keys `28295`–`31110`, all four
+  quality categories and all seven reference imprints.
+- QA: `work/qa_abok_fig28.py` PASS (10/10 XML-valid, in-bounds,
+  non-overlapping); `work/qa_abok_unit28.py` PASS EN/VI — 10 figures,
+  0 tables, 0 equations, 16 `h4`, 6 highlights, 1 ref list / 7 items,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 28/39, 8 sitemap entries.
+  The Spanish guard initially hit the surname “Son” in reference 5; the
+  gate whitelists that proper name. `check_links.py` broken 0; sitemap
+  1,382 URLs; 39 TOC rows with 28 done.
+  **ABOK is 28/39 🟠; next unit is 29 “Software”, PDF p.365 / printed
+  p.373 onward.**

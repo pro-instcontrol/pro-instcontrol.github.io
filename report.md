@@ -2661,4 +2661,40 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 28 “Data Management”; survey PDF p.355 / printed p.363
   onward before writing.**
 
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 28, 2026-12-01
+
+- Unit 28 “Data Management” by Diana C. Bouchard was published in
+  `cf8c5c74`: PDF pp. 355–364 / printed pp. 363–372 (`PAGES_SRC = 10`).
+  The offset changes from printed = PDF + 7 to **printed = PDF + 8**;
+  printed p.362 is absent and PDF p.365 / printed p.373 begins Topic 29
+  “Software” by Jonas Berge. No page is missing inside the unit span.
+- Coverage: 6 topic highlights, 15 numbered sections 28.1–28.15 plus the
+  author bio (16 `h4` per language), 10 vector figures (database structures,
+  an entity-relationship diagram, an SQL query and report screen, compression
+  deadband, transaction/master files, sort results, data-quality aspects and
+  common data problems), no tables, no equations and no footnotes, seven
+  bibliography entries in one list and one author bio. Figure 28-9 has a
+  table-like body but remains a printed figure, so no HTML table was emitted.
+- Printed quirks kept or documented include the SQL expansion “Standard
+  Query Language”, curly quotes around `%Coriolis` and `%Acid`, the unclosed
+  parenthesis and `< 10000;` in the query, `such are Oracle` in 28.11,
+  `“expiry date”`, the 10-minute sampling / 10%-volume values, the four
+  data-quality categories and all their dimensions, the `28295`–`31110`
+  record keys, and every year/volume/issue/page detail in the seven
+  references. Running heads and the new +8 offset are recorded in the
+  bilingual source note.
+- New files: `build/abok_ch28.py`, `abok_ch28a.py`, `abok_ch28b.py`,
+  `abok_ch28c.py`, `abokfig28.py`, `work/extract_render_abok28.py`,
+  `work/abok_ch28_text.txt`, `work/abok_ch28_brief.md`,
+  `work/qa_abok_fig28.py` and `work/qa_abok_unit28.py`.
+- QA: `work/qa_abok_fig28.py` PASS (10/10 XML-valid, in-bounds,
+  non-overlapping figures); `work/qa_abok_unit28.py` PASS EN/VI — 10 figures,
+  0 tables, 0 equations, 16 `h4`, 6 highlights, 1 reference list / 7 items,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 28/39 and 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,382 URLs. TOC rows 39, done rows 28.
+  The Spanish guard initially flagged the bibliography author “S. H. Son”;
+  the QA gate now whitelists that proper name without altering the source.
+  **Next unit: 29 “Software”; survey PDF p.365 / printed p.373 onward before
+  writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
