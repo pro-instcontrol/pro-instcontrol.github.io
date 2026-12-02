@@ -9541,3 +9541,46 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   and 8 sitemap entries.
   **ABOK is 37/39 🟠; next unit is 38 “Appendix A: Control Equipment
   Structure”, PDF p.468 / printed p.483 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 38, 2026-12-02
+- Published `ecdfd9ea` (follow-up Vietnamese bio spacing fix `870b3d8c`):
+  “Appendix A: Control Equipment Structure” by Sam Herb,
+  **PDF pp.499–511 / printed pp.483–495** (`PAGES_SRC = 13`). The
+  survey corrected the earlier boundary assumption: PDF pp.468–475 are
+  section-divider overview pages and pp.476–498 are the Index; Appendix A
+  is physically after the Index. Offset is **printed = PDF − 16** and
+  printed p.496 is absent from the supplied PDF.
+- Source docs `work/abok_ch38_survey.md`, `abok_ch38_brief.md`,
+  `abok_ch38_writer_contract.md` and `abok_ch38_figures.md` were written
+  centrally; parallel agents produced four figure modules
+  (`abokfig38a.py`–`abokfig38d.py`) and four prose modules
+  (`abok_ch38a.py`–`abok_ch38d.py`), plus the shell (`abok_ch38.py`).
+- Content: 10 highlights, 15 `h4` (A.1–A.13, Standards and About the
+  Author), 14 vector figures A-1…A-14, 0 tables, 0 equations,
+  0 footnotes, 3 numbered references and 2 standards entries in a
+  separate note. Preserved the A-11 ARC source credit, A-14 curly quotes,
+  `IEC 61131-3`, `ANSI/ISA-50 Series, Parts 2-6`, `IEC 61158 Series,
+  Parts 1-6`, `Vol. XII, No. 12`, `Donald P. Eckman award` and the
+  inconsistent `single-loop` / `Single-loop` / `Single-Loop` spellings.
+  OCR artifacts from the page images were corrected.
+- Build fix: prose module C initially imported Figure A-12 from figure
+  module C, but that figure is supplied by figure module D. Added the
+  correct `abokfig38d as G` import and changed the two `fig(12, ...)`
+  calls to `G.fig_f3812()`; the full build then succeeded.
+- QA: `work/qa_abok_fig38.py` PASS — 14 XML-valid in-bounds SVGs with
+  exact captions, all required printed labels, no duplicate IDs and no
+  overlaps; `work/qa_abok_unit38.py` PASS EN/VI — figures 1–14, 0 tables/
+  equations, 15 `h4`, 10 highlights, 1 ref list / 3 items, 3 notes,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 38/39, 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,402 URLs, 1,387 with language
+  siblings; 39 TOC rows with 38 done.
+- Live: raw GitHub immediately confirmed both new EN/VI pages, sitemap
+  entries and the EN `38 of 39` badge. The two deep URLs initially
+  returned 404 and the live catalog still showed `37 of 39` while Pages
+  served the Unit 37 build. After propagation both deep URLs returned
+  HTTP 200; live pages show 14 figures / 14 captions / 15 `h4` / 3 refs,
+  TOC rows, EN `38 of 39` and VI `38/39` badges, and 8 sitemap entries.
+  The follow-up bio fix `870b3d8c` is confirmed in raw GitHub but had not
+  yet appeared in the live snapshot at verification time.
+  **ABOK is 38/39 🟠; next unit is 39 “Index”, PDF pp.476–498 / printed
+  p.497 onward (survey exact span before writing).**
