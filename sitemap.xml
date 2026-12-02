@@ -770,6 +770,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch34-maintenance-long-term-support-and-system-management/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch35-automation-benefits-and-project-justifications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch35-automation-benefits-and-project-justifications/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch35-automation-benefits-and-project-justifications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch35-automation-benefits-and-project-justifications/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/handbook-power-plant-instrumentation-control/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/handbook-power-plant-instrumentation-control/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/handbook-power-plant-instrumentation-control/"/>
@@ -4971,6 +4977,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch34-maintenance-long-term-support-and-system-management/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch34-maintenance-long-term-support-and-system-management/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch34-maintenance-long-term-support-and-system-management/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch35-automation-benefits-and-project-justifications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch35-automation-benefits-and-project-justifications/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/ch35-automation-benefits-and-project-justifications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/ch35-automation-benefits-and-project-justifications/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/handbook-power-plant-instrumentation-control/</loc>
