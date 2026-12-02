@@ -1361,6 +1361,7 @@ BOOKS = {
             16: "ch16-environmental-monitoring",
             17: "ch17-building-automation",
             18: "ch18-alarm-management",
+            19: "ch19-reliability",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
