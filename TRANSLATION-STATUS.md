@@ -9580,7 +9580,7 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   served the Unit 37 build. After propagation both deep URLs returned
   HTTP 200; live pages show 14 figures / 14 captions / 15 `h4` / 3 refs,
   TOC rows, EN `38 of 39` and VI `38/39` badges, and 8 sitemap entries.
-  The follow-up bio fix `870b3d8c` is confirmed in raw GitHub but had not
-  yet appeared in the live snapshot at verification time.
+  A recheck after the next Pages build confirmed `870b3d8c` in the live VI
+  page (`thưởng ISA Eagle` and `giải thưởng Donald P. Eckman`).
   **ABOK is 38/39 🟠; next unit is 39 “Index”, PDF pp.476–498 / printed
   p.497 onward (survey exact span before writing).**
