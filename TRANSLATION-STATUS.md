@@ -9428,3 +9428,38 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   0; sitemap 1,394 URLs; 39 TOC rows with 34 done.
   **ABOK is 34/39 🟠; next unit is 35 “Automation Benefits and Project
   Justifications”, PDF p.427 / printed p.441 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 35, 2026-12-02
+- Published `6db9eb73`: “Automation Benefits and Project Justifications”
+  by Peter G. Martin, PDF pp.427–439 / printed pp.441–453
+  (`PAGES_SRC = 13`). Offset changes to **printed = PDF + 14**;
+  PDF p.440 / printed p.455 begins Topic 36 “Project Management and
+  Execution” by Michael D. Whitt. Printed p.454 is absent from the
+  supplied PDF; no page is missing inside the span.
+- Five parallel agents produced two figure modules and three prose
+  modules; the shell and QA gates were central. New modules
+  `build/abok_ch35.py`, `abok_ch35a.py`, `abok_ch35b.py`,
+  `abok_ch35c.py`, `abokfig35a.py`, `abokfig35b.py`. Source docs:
+  `work/abok_ch35_survey.md`, `abok_ch35_brief.md`,
+  `abok_ch35_writer_contract.md`, `abok_ch35_equations.md`.
+- Content: 8 highlights, 10 numbered headings 35.1–35.7 plus bio
+  (11 `h4` per language), 8 vector figures, 0 HTML tables, 3
+  displayed equations mislabelled `(33-1)`, `(33-2)`, `(33-3)`,
+  7 references, one author bio.
+- Corrected figure placement after agent integration: Figure 35-3
+  belongs at the start of 35.4, matching the printed source, rather
+  than at the end of 35.3.
+- Preserved the duplicate Figure 35-2/35-3 caption, Figure 35-7's
+  printed value order (`23.2%`, `28.5%`, `16.1%`, `9.3%`, `7.6%`,
+  `15.3%`), `3.4:1`, `37.8%`, `less than 35%`, `Cost &amp; Effect`,
+  `don't worry`, `Real Time Accounting`, `WORK STRUCTURE – VII`,
+  and `YEL`.
+- QA: `work/qa_abok_fig35.py` PASS — 8 XML-valid in-bounds SVGs,
+  all required printed labels, zero text-box overlaps;
+  `work/qa_abok_unit35.py` PASS EN/VI — 8 figures, 0 tables,
+  3 equations with `(33-1)`–`(33-3)`, 11 `h4`, 8 highlights,
+  1 ref list / 7 items, 0 CJK / bare `&` / Spanish / VI-in-EN,
+  badge 35/39, 8 sitemap entries. `check_links.py` broken 0;
+  sitemap 1,396 URLs; 39 TOC rows with 35 done.
+  **ABOK is 35/39 🟠; next unit is 36 “Project Management and
+  Execution”, PDF p.440 / printed p.455 onward.**

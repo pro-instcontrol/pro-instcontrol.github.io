@@ -5,12 +5,14 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 34
-“Maintenance, Long-Term Support and System Management” (`23bf5293`) is live at **34/39 🟠** — 18 source pages /
-printed pp. 421–438, 9 numbered sections + author bio (10 `h4`), 4 vector figures,
-1 table / 21 rows, 43 metric equations, 8 highlights, 4 refs, author’s note.
-**Next unit: 35 “Automation Benefits and Project Justifications”, PDF p. 427 /
-printed p. 441 onward (survey exact span before writing).**
+**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 35
+“Automation Benefits and Project Justifications” (`6db9eb73`) is live at **35/39 🟠** — 13 source pages /
+printed pp. 441–453, 10 numbered sections + author bio (11 `h4`), 8 vector figures,
+0 HTML tables, 3 equations mislabelled `(33-1)`–`(33-3)`, 8 highlights, 7 refs.
+Prior HEAD `23bf5293` was Unit 34 “Maintenance, Long-Term Support and System Management”
+at 34/39 (18 source pages, 4 figures, 1 table / 21 rows, 43 equations).
+**Next unit: 36 “Project Management and Execution”, PDF p. 440 / printed p. 455 onward
+(printed p. 454 is absent from the supplied PDF; survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
