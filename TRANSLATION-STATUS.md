@@ -9280,3 +9280,35 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   fixed before the build.
   **ABOK is 29/39 🟠; next unit is 30 “Custom Software”, PDF p.375 /
   printed p.383 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 30, 2026-12-01
+- Published `3b152112`: “Custom Software” by Richard “Dick” Caro, PDF
+  pp.375–379 / printed pp.383–387 (`PAGES_SRC = 5`). Offset stays +8
+  inside the unit; **printed pp.388–390 are absent from the supplied
+  PDF**, which jumps to PDF p.380 / printed p.391 and Topic 31
+  “Operator Training”. Unit 30 ends cleanly on printed p.387, so no
+  MISSING PAGE placeholder was emitted.
+- Surveyed via `work/extract_render_abok30.py`, `work/abok_ch30_text.txt`,
+  `work/abok_ch30_brief.md` and renders `work/abok_p375.png`–`p379.png`.
+  Parallel agents wrote the two prose halves; the shell and the single
+  table module were written centrally. New modules `build/abok_ch30.py`,
+  `abok_ch30a.py`, `abok_ch30b.py` and `abok_tbl301.py`; no figure module.
+- Content: 5 highlights, 7 numbered sections 30.1–30.7 plus one author
+  bio (8 `h4` per language), no figures, one table (Table 30-1 with
+  eight language/platform/comment rows), no equations and no footnotes,
+  one W3C reference and one bio. Preserved details include `paragraph
+  30.2.1` with no matching subsection, `Java Script` in the table versus
+  `JavaScript` in prose, `Visual Basic.net` versus `Visual Basic.NET`,
+  `C# (C-Sharp)`, `see-sharp`, `XHTML (extended HTML.)`,
+  `Microsoft Window’s platforms`, `Macromedia DreamWeaver`,
+  `Sun Microsystems`, `“outsourcing.”`, `“independent”`, `“5.25.aa”`
+  and the bio's standards and book titles.
+- QA: `work/qa_abok_unit30.py` PASS EN/VI — 0 figures, 1 table / 9 `<tr>`,
+  0 equations, 8 `h4`, 5 highlights, 1 ref list / 1 item,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 30/39, 8 sitemap entries.
+  The placeholder counter was narrowed to real `<i>MISSING PAGE</i>` or
+  quoted occurrences so the explanatory source-note sentence is not
+  flagged. `check_links.py` broken 0; sitemap 1,386 URLs; 39 TOC rows
+  with 30 done.
+  **ABOK is 30/39 🟠; next unit is 31 “Operator Training”, PDF p.380 /
+  printed p.391 onward.**

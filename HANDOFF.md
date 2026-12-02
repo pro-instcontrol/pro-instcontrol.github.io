@@ -1,15 +1,19 @@
-# HANDOFF — Campaign state 2026-12-01 (ABOK Unit 29 published)
+# HANDOFF — Campaign state 2026-12-01 (ABOK Unit 30 published)
 
 **State now (2026-12-01):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `5849a164`** is the new
-*Automation Body of Knowledge* reader, **Unit 29 at 29/39 🟠**
-(“Software”: 10 source pages / printed pp. 373–382,
-35 numbered sections 29.1–29.9 with subsections + author bio = 36 `h4`,
-6 vector figures, 7 highlights, 2 refs, no tables/equations/footnotes).
-Prior HEAD `cf8c5c74` was Unit 28 “Data Management”
+(final unit `1559e9de`). **Live chapter HEAD `3b152112`** is the new
+*Automation Body of Knowledge* reader, **Unit 30 at 30/39 🟠**
+(“Custom Software”: 5 source pages / printed pp. 383–387,
+7 numbered sections 30.1–30.7 + author bio = 8 `h4`, 1 table,
+5 highlights, 1 ref, no figures/equations/footnotes; printed pp.388–390
+are absent from the supplied PDF but the unit ends cleanly).
+Prior HEAD `5849a164` was Unit 29 “Software”
+(10 source pages / printed pp. 373–382, 35 numbered sections + author bio
+= 36 `h4`, 6 vector figures, 7 highlights, 2 refs, no tables/equations).
+Before that `cf8c5c74` was Unit 28 “Data Management”
 (10 source pages / printed pp. 363–372, 15 numbered sections + author bio
 = 16 `h4`, 10 vector figures, 6 highlights, 7 refs, no tables/equations).
 Before that `30517d1b` was Unit 27 “Operator Interface”
@@ -23,7 +27,7 @@ Business Integration” (8 source pages / printed pp. 333–340, 3 vector
 figures, 0 tables, 6 + 2 refs, 1 author bio); before that `63eae9f8` was Unit
 24 “Industrial Networks” (19 source pages / printed pp. 313–331, 13 vector
 figures, 3 tables, 8 refs, 2 author bios).
-**Next unit: 30 “Custom Software”, PDF p. 375 / printed p. 383 onward
+**Next unit: 31 “Operator Training”, PDF p. 380 / printed p. 391 onward
 (survey exact span before writing).**
 All other registered books are complete.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”

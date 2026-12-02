@@ -2736,4 +2736,39 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 30 “Custom Software”; survey PDF p.375 / printed p.383
   onward before writing.**
 
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 30, 2026-12-01
+
+- Unit 30 “Custom Software” by Richard “Dick” Caro was published in
+  `3b152112`: PDF pp. 375–379 / printed pp. 383–387 (`PAGES_SRC = 5`).
+  The offset is printed = PDF + 8 inside the unit, but the supplied PDF
+  then jumps to printed p.391 at PDF p.380: **printed pp.388–390 are
+  absent from the source**. Unit 30 ends cleanly on printed p.387 with
+  references and the author bio, so no MISSING PAGE placeholder was
+  emitted; the gap is documented in the bilingual source note.
+- Coverage: 5 topic highlights, 7 numbered sections 30.1–30.7 with no
+  numbered subsections plus the author bio (8 `h4` per language), no
+  figures, one table (Table 30-1, 8 language rows), no equations and no
+  footnotes, one W3C reference and one author bio.
+- Printed quirks kept or documented include the broken cross-reference
+  `paragraph 30.2.1`, `Java Script` in the table versus `JavaScript` in
+  prose, `Visual Basic.net` versus `Visual Basic.NET`, `C# (C-Sharp)`,
+  `see-sharp`, `XHTML (extended HTML.)`, `Microsoft Window’s platforms`,
+  `Macromedia DreamWeaver`, `Sun Microsystems`, the quoted `“outsourcing.”`
+  and `“independent”`, the `“5.25.aa”` revision example, and the bio's
+  `BS ChE`, `MS ChE`, `ISA SP50`, `ISA/ANSI-50.02`, `IEC 61158` and
+  `Life-Fellow`.
+- New files: `build/abok_ch30.py`, `abok_ch30a.py`, `abok_ch30b.py`,
+  `abok_tbl301.py`, `work/extract_render_abok30.py`,
+  `work/abok_ch30_text.txt`, `work/abok_ch30_brief.md` and
+  `work/qa_abok_unit30.py`. No figure module or figure QA was needed.
+- QA: `work/qa_abok_unit30.py` PASS EN/VI — 0 figures, 1 table / 9 `<tr>`,
+  0 equations, 8 `h4`, 5 highlights, 1 reference list / 1 item, 0 CJK /
+  bare `&` / Spanish / VI-in-EN, badge 30/39 and 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,386 URLs. TOC rows 39, done rows
+  30. The QA gate was narrowed so the source note's explanatory
+  “no MISSING PAGE placeholder is emitted” sentence is not mistaken for
+  a real placeholder.
+  **Next unit: 31 “Operator Training”; survey PDF p.380 / printed p.391
+  onward before writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
