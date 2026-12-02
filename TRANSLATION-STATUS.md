@@ -9504,3 +9504,40 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   and 8 sitemap entries.
   **ABOK is 36/39 🟠; next unit is 37 “Interpersonal Skills”, PDF p.458 /
   printed p.473 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 37, 2026-12-02
+- Published `1afba2c4`: “Interpersonal Skills” by David Adler, PDF
+  pp.458–467 / printed pp.473–482 (`PAGES_SRC = 10`). Offset stays
+  **printed = PDF + 15**; PDF p.468 / printed p.483 opens Appendix A.
+  No page is missing inside the span.
+- Source docs `work/abok_ch37_survey.md`, `abok_ch37_brief.md`,
+  `abok_ch37_writer_contract.md`, `abok_ch37_figures.md` were written
+  centrally; parallel agents produced `build/abokfig37.py`,
+  `build/abok_ch37a.py`, `abok_ch37b.py` and `abok_ch37c.py`.
+- Corrected an authoritative transcription miss found by zooming the page
+  image: the Leadership box of Figure 37-1 has five lines, `Motivation`,
+  `Meetings`, `Teams`, `Stakeholders`, `Consensus`, not four. The figure
+  module, figure QA label list and transcription were all updated.
+- Content: 17 highlights, 20 numbered headings 37.1–37.6 plus author
+  bio (21 `h4` per language), 1 vector figure, 0 tables, 0 equations,
+  0 footnotes, 15 numbered references and one bio. Preserved
+  `E-Mail Etiquette` against `37.2.3 E-mail Etiquette`, `Interviews`
+  against `Interview Styles`, `20%` / `80%`, `25%`, `1) ... 2) ...
+  3) ...`, `Targeted Selection®`, `37 different times`,
+  `www.wilsonlearning.com (retrieved 06/21/2005)`, `Lilly’s`,
+  `“Engineering Excellence Award”` and `Engineers’`. OCR artifacts
+  `Indi\ufffevidual`, `McGraw\ufffeHill` and `automa\ufffetion` were
+  corrected from the images to `Individual`, `McGraw-Hill` and
+  `automation`.
+- QA: `work/qa_abok_fig37.py` PASS — 1 XML-valid in-bounds SVG with all
+  18 printed labels, no overlaps; `work/qa_abok_unit37.py` PASS EN/VI —
+  1 figure, 0 tables/equations, 21 `h4`, 17 highlights, 1 ref list /
+  15 items, 0 CJK / bare `&` / Spanish / VI-in-EN, badge 37/39,
+  8 sitemap entries. `check_links.py` broken 0; sitemap 1,400 URLs;
+  39 TOC rows with 37 done.
+- Live: deep EN/VI URLs initially 404 while Pages still served the Unit 36
+  build, then both HTTP 200 after propagation. Live pages show 1 figure /
+  21 `h4` / 15 refs, TOC rows, EN `37 of 39` and VI `37/39` badges,
+  and 8 sitemap entries.
+  **ABOK is 37/39 🟠; next unit is 38 “Appendix A: Control Equipment
+  Structure”, PDF p.468 / printed p.483 onward.**

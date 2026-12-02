@@ -5,19 +5,19 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 36
-“Project Management and Execution” by Michael D. Whitt (`51aead4e`) is live at **36/39 🟠** —
-18 source pages / printed pp. 455–472, 24 numbered headings 36.1–36.6 + author bio
-(25 `h4`), 22 highlights, 6 vector figures, 1 HTML table (Table 36-1, 18 `<tr>`
-including a trailing blank row), 0 equations, 7 footnotes, 5 refs. Offset changes to
-**printed = PDF + 15**; PDF p.458 / printed p.473 opens Topic 37, and printed p.454
-is absent from the supplied PDF. Deep EN/VI URLs initially 404 after the push, then
-both HTTP 200 after Pages propagation; live pages show 6 figures / 1 table / 25 `h4`,
-TOC rows, EN `36 of 39` and VI `36/39` catalog badges, and 8 sitemap entries.
-Prior HEAD `6db9eb73` was Unit 35 “Automation Benefits and Project Justifications”
-at 35/39 (13 source pages, 11 `h4`, 8 vector figures, 3 mislabelled equations, 7 refs).
-**Next unit: 37 “Interpersonal Skills”, PDF p. 458 / printed p. 473 onward
-(survey exact span before writing).**
+**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 37
+“Interpersonal Skills” by David Adler (`1afba2c4`) is live at **37/39 🟠** —
+10 source pages / printed pp. 473–482, 20 numbered headings 37.1–37.6 + author
+bio (21 `h4`), 17 highlights, 1 vector figure, 0 tables, 0 equations,
+0 footnotes, 15 refs. Offset stays **printed = PDF + 15**; PDF p.468 /
+printed p.483 opens Appendix A. Deep EN/VI URLs initially 404 after the push,
+then both HTTP 200 after Pages propagation; live pages show 1 figure /
+21 `h4` / 15 refs, TOC rows, EN `37 of 39` and VI `37/39` catalog badges,
+and 8 sitemap entries.
+Prior HEAD `51aead4e` was Unit 36 “Project Management and Execution” at 36/39
+(18 source pages, 6 vector figures, 1 table / 18 `<tr>`, 7 footnotes, 5 refs).
+**Next unit: 38 “Appendix A: Control Equipment Structure”, PDF p. 468 / printed
+p. 483 onward (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
