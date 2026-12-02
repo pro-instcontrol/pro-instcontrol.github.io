@@ -9073,3 +9073,43 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   `Wireless Protected Access` and both author bios.
   **ABOK is 23/39 🟠; next unit is 24 “Industrial Networks”, PDF p.307 /
   printed p.313 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 24, 2026-12-01
+- Published `63eae9f8`: “Industrial Networks” by Tom Phinney and Dick Caro,
+  PDF pp.307–325 / printed pp.313–331 (`PAGES_SRC = 19`).
+  **Printed = PDF + 6**; printed p.332 is absent; PDF p.326 /
+  printed p.333 begins Topic 25 “Manufacturing Execution Systems &amp;
+  Business Integration”.
+- Surveyed via `work/extract_render_abok24.py`, `work/abok_ch24_text.txt`,
+  `work/abok_ch24_brief.md` and renders `work/abok_p307.png`–`work/abok_p325.png`.
+  Delegated figures, tables and three prose halves in parallel (this unit is
+  nearly twice the size of Unit 23), then wrote the shell and registered the
+  unit. New modules `build/abok_ch24.py`, `abok_ch24a.py`, `abok_ch24b.py`,
+  `abok_ch24c.py`, `abokfig24.py` and `abok_tbl241.py`.
+- Content: 16 highlights, 27 numbered sections 24.1–24.3 plus two-author bio
+  (28 `h4` per language), 13 figures (AS-i modules/cables, DeviceNet cables,
+  Foundation mark, chicken foot, H1 marshalling, HSE wiring, Interbus, Modbus
+  structure, Profibus trunk/spur), three tables (Modbus physical layers,
+  24-command Modbus set, WorldFIP profiles / 35 `<tr>`), eight numbered
+  bibliography entries and no equations. Preserved details include
+  `Hunk 1 (H1)` / `Hunk 2 (H2)`, `Profibus PD/PA Coupler`,
+  `User Datagram Protocol`, `Gerätestammdaten`, `ISO 3309- HDLC`,
+  `IEEE802.3`, `Modbus+ (Plus)`, the empty Table 24-1 cell, `Profile 1:`–
+  `Profile 4:`, `(Chicken Foot)` only on Fig 24-8, 31,250 bps, ControlNet
+  5 Mbps / 99 nodes, Interbus 13 km / 400 m / 20 m and 4,096 I/O, 10/100/1000
+  Mbps, 240/125 addresses, 9–32 VDC, IEC 61158/61804, LonTalk ANSI/EIA
+  709.1, IEEE 1473-L, `Source: Interbus Club`, and `Standards &amp; Practices`.
+- QA caught a literal `<tr>` string in the source note (counted as an HTML
+  row by the page gate); replaced with plain wording and rebuilt. Final:
+  `work/qa_abok_fig24.py` PASS (13/13 XML-valid, in-bounds, non-overlapping),
+  `work/qa_abok_unit24.py` PASS EN/VI — 13 figures, 3 tables / 35 `<tr>`,
+  0 equations, 28 `h4`, 1 ref list / 8 items, 16 highlights, 0 CJK / bare
+  `&` / Spanish / VI-in-EN, badge 24/39, 8 sitemap entries. `check_links.py`
+  broken 0; sitemap 1,374 URLs; 39 TOC rows with 24 done.
+  Live EN/VI chapter URLs returned 200 on the second cache-busted check (the
+  first round 404'd while Pages propagated), both TOCs list Unit 24, the
+  catalog badge reads 24/39, and live content checks found all 13 figure
+  captions, three tables, `Read FIFO Queue`, `13 km`, `Gerätestammdaten` and
+  both author bios.
+  **ABOK is 24/39 🟠; next unit is 25 “Manufacturing Execution Systems
+  &amp; Business Integration”, PDF p.326 / printed p.333 onward.**

@@ -5,11 +5,11 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 23
-“Digital Communications” (`7780d848`) is live at **23/39 🟠** — 14 source pages /
-printed pp. 299–312, 8 vector figures, 2 tables, 3 refs, 2 author bios.
-**Next unit: 24 “Industrial Networks”, PDF p. 307 / printed p. 313 onward
-(survey exact span before writing).**
+**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 24
+“Industrial Networks” (`63eae9f8`) is live at **24/39 🟠** — 19 source pages /
+printed pp. 313–331, 13 vector figures, 3 tables, 8 refs, 2 author bios.
+**Next unit: 25 “Manufacturing Execution Systems &amp; Business Integration”,
+PDF p. 326 / printed p. 333 onward (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -2537,5 +2537,34 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   `check_links.py` broken 0; sitemap 1,372 URLs. TOC rows 39, done rows 23.
   **Next unit: 24 “Industrial Networks”; survey PDF p.307 / printed p.313
   onward before writing.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 24, 2026-12-01
+
+- Unit 24 “Industrial Networks” by Tom Phinney and Dick Caro was published in
+  `63eae9f8`: PDF pp. 307–325 / printed pp. 313–331 (`PAGES_SRC = 19`). The
+  offset stays at printed = PDF + 6; printed p.332 is absent and PDF p.326 /
+  printed p.333 opens Topic 25 “Manufacturing Execution Systems &amp; Business
+  Integration”.
+- Coverage: 16 topic highlights, 27 numbered sections 24.1–24.3 plus the
+  two-author bio (28 `h4` per language), 13 vector figures, three tables
+  (35 rows), eight bibliography entries in one numbered list and no equations.
+  Printed quirks kept or documented include `Hunk 1 (H1)` / `Hunk 2 (H2)`,
+  `Profibus PD/PA Coupler`, `User Datagram Protocol`, `Gerätestammdaten`,
+  `ISO 3309- HDLC`, `IEEE802.3`, `Modbus+ (Plus)`, the empty first cell in
+  Table 24-1 row 2, `Profile 1:` … `Profile 4:`, the `(Chicken Foot)` suffix
+  only on Figure 24-8, and the escaped `Standards &amp; Practices`.
+- New files: `build/abok_ch24.py`, `abok_ch24a.py`, `abok_ch24b.py`,
+  `abok_ch24c.py`, `abokfig24.py`, `abok_tbl241.py`,
+  `work/extract_render_abok24.py`, `work/abok_ch24_text.txt`,
+  `work/abok_ch24_brief.md`, `work/qa_abok_fig24.py` and
+  `work/qa_abok_unit24.py`.
+- QA: `work/qa_abok_fig24.py` PASS (13/13 XML-valid, in-bounds,
+  non-overlapping figures); `work/qa_abok_unit24.py` PASS EN/VI — 13 figures,
+  3 tables / 35 `<tr>`, 0 equations, 28 `h4`, 1 reference list / 8 items,
+  16 highlights, 0 CJK / bare `&` / Spanish / VI-in-EN, badge 24/39 and
+  8 sitemap entries. `check_links.py` broken 0; sitemap 1,374 URLs. TOC rows
+  39, done rows 24.
+  **Next unit: 25 “Manufacturing Execution Systems &amp; Business
+  Integration”; survey PDF p.326 / printed p.333 onward before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

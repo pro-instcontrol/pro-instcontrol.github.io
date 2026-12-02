@@ -1,20 +1,20 @@
-# HANDOFF — Campaign state 2026-12-01 (ABOK Unit 23 published)
+# HANDOFF — Campaign state 2026-12-01 (ABOK Unit 24 published)
 
 **State now (2026-12-01):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `7780d848`** is the new
-*Automation Body of Knowledge* reader, **Unit 23 at 23/39 🟠**
-(“Digital Communications”: 14 source pages / printed pp. 299–312, 8 vector
-figures, 2 tables, 3 refs, 2 author bios, no equations).
-Prior HEAD `20d30785` was Unit 22 “Safe Use and Application of Electrical
+(final unit `1559e9de`). **Live chapter HEAD `63eae9f8`** is the new
+*Automation Body of Knowledge* reader, **Unit 24 at 24/39 🟠**
+(“Industrial Networks”: 19 source pages / printed pp. 313–331, 13 vector
+figures, 3 tables, 8 refs, 2 author bios, no equations).
+Prior HEAD `7780d848` was Unit 23 “Digital Communications” (14 source pages /
+printed pp. 299–312, 8 vector figures, 2 tables, 3 refs, 2 author bios);
+before that `20d30785` was Unit 22 “Safe Use and Application of Electrical
 Apparatus” (14 source pages / printed pp. 283–296, 3 vector figures, 6 tables,
-20 refs, no equations); before that `602b4337` was Unit 21 “Electrical
-Installations” (19 source pages / printed pp. 263–281, 10 vector figures, 3
-tables, 14 refs, 3 author bios).
-**Next unit: 24 “Industrial Networks”, PDF p. 307 / printed p. 313 onward
-(survey exact span before writing).**
+20 refs, no equations).
+**Next unit: 25 “Manufacturing Execution Systems & Business Integration”,
+PDF p. 326 / printed p. 333 onward (survey exact span before writing).**
 All other registered books are complete.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).
