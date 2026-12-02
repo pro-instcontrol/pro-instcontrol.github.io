@@ -149,8 +149,8 @@ def body_vi():
                "Control, viết cuốn sách Understanding Distributed Processor "
                "Systems for Control và phát triển năm khóa học trực tuyến "
                "cùng các đĩa CD về hệ thống điều khiển. Ông nhận các giải "
-               "thưởngISA Eagle và Distinguished Society service cùng giải "
-               "Donald P. Eckman award for education."))
+               "thưởng ISA Eagle và Distinguished Society service cùng giải "
+               "thưởng Donald P. Eckman award for education."))
     b.append(note(_source_note("vi")))
     b.append(p("<i>Bản dịch không chính thức để học tập. Nội dung gốc © 2006 ISA — "
                "The Instrumentation, Systems, and Automation Society.</i>"))
