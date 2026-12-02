@@ -48,6 +48,7 @@ SLUGS["abok"] = {
     22: "ch22-safe-use-of-electrical-apparatus",
     23: "ch23-digital-communications",
     24: "ch24-industrial-networks",
+    25: "ch25-manufacturing-execution-systems",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,

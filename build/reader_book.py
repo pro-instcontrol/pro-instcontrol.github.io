@@ -1367,6 +1367,7 @@ BOOKS = {
             22: "ch22-safe-use-of-electrical-apparatus",
             23: "ch23-digital-communications",
             24: "ch24-industrial-networks",
+            25: "ch25-manufacturing-execution-systems",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
