@@ -9180,3 +9180,41 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   `www.isa.org`.
   **ABOK is 26/39 🟠; next unit is 27 “Operator Interface”, PDF p.344 /
   printed p.351 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 27, 2026-12-01
+- Published `30517d1b`: “Operator Interface” by Jonas Berge, PDF
+  pp.344–354 / printed pp.351–361 (`PAGES_SRC = 11`). **Printed = PDF + 7**
+  unchanged; printed p.362 is absent and PDF p.355 / printed p.363 begins
+  Topic 28 “Data Management”. No gap inside the span.
+- Surveyed via `work/extract_render_abok27.py`, `work/abok_ch27_text.txt`,
+  `work/abok_ch27_brief.md` and renders `work/abok_p344.png`–
+  `work/abok_p354.png`. The EEMUA attribute list on printed p.360 is a
+  hanging text list, not a table, so no table module was created. Parallel
+  agents produced the ten vector figures and three prose halves; the shell
+  was written centrally. New modules `build/abok_ch27.py`,
+  `abok_ch27a.py`, `abok_ch27b.py`, `abok_ch27c.py` and `abokfig27.py`.
+- Content: 6 highlights, 40 numbered sections 27.1–27.8 (27.2.1–11,
+  27.3.1–6, 27.4.1–7, 27.5.1–5, 27.7.1–3) plus one author bio (41 `h4`
+  per language), ten vector figures (nine redrawn software screenshots and
+  one ergonomic drawing), no tables, no equations and no footnotes, and
+  six references in one `refs()` list. Preserved details include
+  `OLE_DB`, `OPC-XML-DA`, `OPC-A&amp;E`, `Advanced and generic reporting`,
+  `Distributing reports`, the printed explanation `a luminance equal to
+  one lumen per square meter`, the different EEMUA names in body and
+  reference 6, `EC-MK-WP-ECC–V1.0` versus `EC-MK-WP-EP-1.2`,
+  `Publication No.191`, `Smar's`, `16 colors`, `500-1,000 lux`, the
+  10 alarms / 10 minutes rule and the 10%/20% ceilings. All source
+  credits are kept verbatim (`Screenshot: Wonderware InTouch`,
+  `Screenshot: Software Toolbox Symbol Factory`, `Screenshot: SMAR
+  SYSTEM302` seven times, `Courtesy: Evans Console`).
+- QA: `work/qa_abok_fig27.py` PASS (10/10 XML-valid, in-bounds,
+  non-overlapping); `work/qa_abok_unit27.py` PASS EN/VI — 10 figures,
+  0 tables, 0 equations, 41 `h4`, 6 highlights, 1 ref list / 6 items,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 27/39, 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,380 URLs; 39 TOC rows with 27 done.
+  Live EN/VI chapter URLs initially 404 from Pages negative caching, then
+  200 on the second cache-busted check; both TOCs list Unit 27, the
+  catalog badges read `27 of 39` / `27/39`, and live pages contain all
+  ten localized captions in each language.
+  **ABOK is 27/39 🟠; next unit is 28 “Data Management”, PDF p.355 /
+  printed p.363 onward.**

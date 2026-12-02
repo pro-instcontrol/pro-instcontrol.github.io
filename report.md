@@ -5,11 +5,11 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 26
-“System and Network Security” (`215aadb1`) is live at **26/39 🟠** — 10 source pages /
-printed pp. 341–350, 27 numbered sections, 6 footnotes, 2 refs, 1 author bio,
-no figures or tables.
-**Next unit: 27 “Operator Interface”, PDF p. 344 / printed p. 351 onward
+**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 27
+“Operator Interface” (`30517d1b`) is live at **27/39 🟠** — 11 source pages /
+printed pp. 351–361, 40 numbered sections + author bio (41 `h4`), 10 vector figures,
+6 highlights, 6 refs, no tables or equations.
+**Next unit: 28 “Data Management”, PDF p. 355 / printed p. 363 onward
 (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
@@ -2622,6 +2622,43 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   entries. `check_links.py` broken 0; sitemap 1,378 URLs. TOC rows 39, done
   rows 26.
   **Next unit: 27 “Operator Interface”; survey PDF p.344 / printed p.351
+  onward before writing.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 27, 2026-12-01
+
+- Unit 27 “Operator Interface” by Jonas Berge was published in
+  `30517d1b`: PDF pp. 344–354 / printed pp. 351–361 (`PAGES_SRC = 11`).
+  The offset remains printed = PDF + 7; printed p.362 is absent and PDF
+  p.355 / printed p.363 opens Topic 28 “Data Management”. No page is
+  missing inside the unit span.
+- Coverage: 6 topic highlights, 40 numbered sections (27.1–27.8 with
+  27.2.1–11, 27.3.1–6, 27.4.1–7, 27.5.1–5, 27.7.1–3) plus the author bio
+  (41 `h4` per language), **10 vector figures** (nine redrawn software
+  screenshots plus one ergonomic drawing), **no tables, no equations and
+  no footnotes**, and 6 references in a single `refs()` list. All source
+  credits (`Screenshot: Wonderware InTouch`, `Screenshot: Software Toolbox
+  Symbol Factory`, `Screenshot: SMAR SYSTEM302` ×7, `Courtesy: Evans
+  Console`) are retained verbatim. Printed quirks preserved include
+  `OLE_DB`, `OPC-XML-DA`, `Advanced and generic reporting`, `Distributing
+  reports`, `a luminance equal to one lumen per square meter`, the two
+  distinct EEMUA names, `EC-MK-WP-ECC–V1.0` (en dash) versus
+  `EC-MK-WP-EP-1.2` (hyphens), `Publication No.191`, `Smar's`,
+  `16 colors`, `500-1,000 lux`, 10 alarms / 10 minutes and the 10%/20%
+  ceilings. The EEMUA attribute list is a hanging text list, not a table.
+- New files: `build/abok_ch27.py`, `abok_ch27a.py`, `abok_ch27b.py`,
+  `abok_ch27c.py`, `abokfig27.py`, `work/extract_render_abok27.py`,
+  `work/abok_ch27_text.txt`, `work/abok_ch27_brief.md`,
+  `work/qa_abok_fig27.py` and `work/qa_abok_unit27.py`.
+- QA: `work/qa_abok_fig27.py` PASS (10/10 XML-valid, in-bounds,
+  non-overlapping vectors); `work/qa_abok_unit27.py` PASS EN/VI — 10
+  figures, 0 tables, 0 equations, 41 `h4`, 6 highlights, 1 ref list / 6
+  items, 0 CJK / bare `&` / Spanish / VI-in-EN, badge 27/39 and 8 sitemap
+  entries. `check_links.py` broken 0; sitemap 1,380 URLs. TOC rows 39,
+  done rows 27. Live EN/VI deep URLs initially 404 from Pages negative
+  caching, then both returned 200 with 10 localized captions each; live
+  TOC rows, `27 of 39` / `27/39` catalog badges and live sitemap entries
+  verified.
+  **Next unit: 28 “Data Management”; survey PDF p.355 / printed p.363
   onward before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
