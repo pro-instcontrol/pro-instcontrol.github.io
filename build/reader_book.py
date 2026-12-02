@@ -1379,6 +1379,7 @@ BOOKS = {
             34: "ch34-maintenance-long-term-support-and-system-management",
             35: "ch35-automation-benefits-and-project-justifications",
             36: "ch36-project-management-and-execution",
+            37: "ch37-interpersonal-skills",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),

@@ -60,6 +60,7 @@ SLUGS["abok"] = {
     34: "ch34-maintenance-long-term-support-and-system-management",
     35: "ch35-automation-benefits-and-project-justifications",
     36: "ch36-project-management-and-execution",
+    37: "ch37-interpersonal-skills",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
