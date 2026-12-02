@@ -1362,6 +1362,7 @@ BOOKS = {
             17: "ch17-building-automation",
             18: "ch18-alarm-management",
             19: "ch19-reliability",
+            20: "ch20-process-safety-and-sis",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
