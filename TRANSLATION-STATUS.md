@@ -8963,3 +8963,41 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   the equation strip and the author bio verified live.
   **ABOK is 20/39 🟠; next unit is 21 “Electrical Installations”, PDF p.260 /
   printed p.263 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 21, 2026-12-01
+- Published `602b4337`: “Electrical Installations” by Victor Maggioli Sr.,
+  Graham Elvis and Lawrence (Larry) M. Thompson, PDF pp.260–278 / printed
+  pp.263–281 (`PAGES_SRC = 19`). Offset stays **printed = PDF + 3**; printed
+  p.282 is absent and PDF p.279 / printed p.283 opens Topic 22 “Safe use and
+  application of electrical apparatus”. Coverage includes twelve highlights,
+  21.1–21.12 (48 numbered headings + one `About the Authors` = 49 `h4` per
+  language), ten vector figures, three tables, fourteen references in four
+  groups and no equations.
+- Verified `work/abok_ch21_survey.md`, `work/abok_ch21_brief.md`, the rendered
+  pages `work/abok_p260.png`–`work/abok_p278.png` and the OCR text
+  `work/abok_ch21_text.txt`. Added `build/abok_ch21.py`, `abok_ch21a.py`,
+  `abok_ch21b.py`, `abok_ch21c.py`, `abokfig21_a.py`, `abokfig21_b.py` and
+  `abok_tbl211.py`. Workflow: survey/brief first, then six parallel agents
+  (figures A/B, tables, prose A/B/C), then central shell, registration, build
+  and QA. One integration fix was needed: prose B called figures 21-6/21-7
+  through the figure-A module import and was corrected to use figure B.
+- Printed quirks retained or documented include the escaped byline
+  `&amp;`, `2.11.3.3`/`2.11.3.4`, the motto `It depends upon the application.`,
+  25/10/5 ohms, 3 m (10 ft) triads, 1 MHz, 60dB (1000:1) at 9 m (29 ft), 80dB
+  (10000:1) at 90 m (290 ft), 500 mm (19.7 in) at 144 MHz, 200 mm (7.9 in),
+  `>5nS`/`&lt;5nS`, `0.1500 HP`, eight-cycle transfer, 4 ms, 90V/120V, NEMA
+  Type 4/4X/6P/7/8/9/10, `Data/communications (See note 2)`, fuse rejection
+  fractions and GFCI 4 mA/10 mA. Table 21-3 has six data rows plus its header,
+  so the three-table page total is 39 `<tr>`; the brief was corrected from 38.
+- Build chain produced 39 TOC rows with 21 done, sitemap 1,368 URLs and
+  `check_links.py` broken 0. `work/qa_abok_fig21.py` PASS (10/10 XML-valid,
+  in-bounds, non-overlapping figures) and `work/qa_abok_unit21.py` PASS EN/VI —
+  10 figs, 3 tables / 39 rows, 0 equations, 49 `h4`, 4 ref lists / 14 items,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 21/39 and 8 sitemap entries.
+  Live TOC and catalog pages returned 200; the new deep chapter URLs were
+  negative-cached 404 at the first check and then returned 200 with cache
+  busting, with localized titles, all ten figure captions, three table
+  captions, the dropped heading numbers, four reference groups and three
+  author bios verified live.
+  **ABOK is 21/39 🟠; next unit is 22 “Safe use and application of electrical
+  apparatus”, PDF p.279 / printed p.283 onward.**

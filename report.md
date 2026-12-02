@@ -2442,4 +2442,37 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 21 “Electrical Installations”; survey PDF p. 260 / printed
   p. 263 onward before writing.**
 
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 21, 2026-12-01
+
+- Unit 21 “Electrical Installations” by Victor Maggioli Sr., Graham Elvis and
+  Lawrence (Larry) M. Thompson was published in `602b4337`: PDF pp. 260–278 /
+  printed pp. 263–281 (`PAGES_SRC = 19`). The offset stays at printed = PDF + 3;
+  printed p.282 is absent and PDF p.279 / printed p.283 opens Topic 22 “Safe use
+  and application of electrical apparatus”.
+- Coverage includes twelve topic highlights ending with “It depends upon the
+  application.”, 21.1–21.12 (48 numbered headings plus three author bios under
+  `About the Authors` = 49 `h4`), ten vector figures, three tables, fourteen
+  references (5 ISA / 6 IEEE / 2 NFPA / 1 Other) and no equations. Printed
+  quirks retained or documented include the escaped byline ampersand, the
+  dropped `21.` prefix in `2.11.3.3` and `2.11.3.4`, 25/10/5 ohms, 3 m (10 ft)
+  triads, the 1 MHz single/multiple-point rule, 60dB/80dB shield attenuation,
+  `>5nS`/`&lt;5nS` TVSS response times, `0.1500 HP`, offline 4 ms and 90V/120V,
+  NEMA Types 4/4X/6P/7/8/9/10, the fuse rejection fractions and GFCI 4 mA/10 mA.
+- New files: `build/abok_ch21.py`, `abok_ch21a.py`, `abok_ch21b.py`,
+  `abok_ch21c.py`, `abokfig21_a.py`, `abokfig21_b.py`, `abok_tbl211.py`,
+  `work/abok_ch21_survey.md`, `work/abok_ch21_brief.md`,
+  `work/qa_abok_fig21.py` and `work/qa_abok_unit21.py`.
+- QA for unit 21: `work/qa_abok_fig21.py` PASS (10/10 XML-valid, in-bounds,
+  non-overlapping vector figures); `work/qa_abok_unit21.py` PASS EN/VI — 10
+  figures, 3 tables / 39 rows, 0 equations, 49 `h4`, 1 `h2`/`h3`, 4 reference
+  lists / 14 items, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with
+  21 done, badge 21/39, 8 sitemap entries. `check_links.py` broken 0;
+  sitemap 1,368 URLs. Live TOC and catalog pages returned 200; the two new
+  chapter deep URLs were negative-cached 404 at the first check and then
+  returned 200 on retry, with localized titles, all ten figure captions, three
+  table captions, the dropped heading numbers, reference groups and three
+  author bios verified live.
+  **Next unit: 22 “Safe use and application of electrical apparatus”; survey
+  PDF p. 279 / printed p. 283 onward before writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
