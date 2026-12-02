@@ -53,6 +53,7 @@ SLUGS["abok"] = {
     27: "ch27-operator-interface",
     28: "ch28-data-management",
     29: "ch29-software",
+    30: "ch30-custom-software",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,

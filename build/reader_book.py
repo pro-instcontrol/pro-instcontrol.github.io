@@ -1372,6 +1372,7 @@ BOOKS = {
             27: "ch27-operator-interface",
             28: "ch28-data-management",
             29: "ch29-software",
+            30: "ch30-custom-software",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
