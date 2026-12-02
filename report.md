@@ -5,12 +5,12 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 32
-“Checkout, System Testing, and Startup” (`7aab18ff`) is live at **32/39 🟠** — 12 source pages /
-printed pp. 397–408, 17 numbered sections + author bio (18 `h4`), 1 vector flowchart,
-1 table / 27 rows, 6 highlights, 6 refs, no equations or footnotes.
-**Next unit: 33 “Troubleshooting”, PDF p. 398 / printed p. 409 onward
-(survey exact span before writing).**
+**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 33
+“Troubleshooting” (`d9d3365e`) is live at **33/39 🟠** — 11 source pages /
+printed pp. 409–419, 25 numbered sections + author bio (26 `h4`), 6 vector figures,
+4 highlights, 3 refs, no tables, equations or footnotes.
+**Next unit: 34 “Maintenance, Long-Term Support and System Management”, PDF p. 409 /
+printed p. 421 onward (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -2848,5 +2848,47 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   rows 32.
   **Next unit: 33 “Troubleshooting”; survey PDF p.398 / printed p.409
   onward before writing.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 33, 2026-12-02
+
+- Unit 33 “Troubleshooting” by William L. Mostia, Jr. was published in
+  `d9d3365e`: PDF pp. 398–408 / printed pp. 409–419 (`PAGES_SRC = 11`).
+  The offset stays **printed = PDF + 11**; PDF p.409 / printed p.421
+  opens Topic 34 “Maintenance, Long-Term Support and System Management”
+  by Joseph D. Patton, Jr., which is outside the unit. No page is
+  missing inside the span.
+- Coverage: 4 topic highlights, 25 numbered headings 33.1–33.7 with
+  subsections plus the author bio (26 `h4` per language), six vector
+  redraws (transmitter flowchart, seven-step framework, linear
+  troubleshooting P&ID, “Divide and Conquer”, and two “Circle the
+  Wagons” diagrams), no tables, equations or footnotes, three
+  bibliography entries in one list and one author bio. Bold run-in
+  labels such as `Communication`, `Symptoms`, `The Manual` and
+  `Logical Methods` remain `<b>` labels rather than headings.
+- New files: `work/extract_render_abok33.py`, `work/abok_ch33_text.txt`,
+  `work/abok_ch33_survey.md`, `work/abok_ch33_brief.md`,
+  `work/abok_ch33_writer_contract.md`, `build/abokfig33a.py`,
+  `build/abokfig33b.py`, `build/abok_ch33a.py`, `build/abok_ch33b.py`,
+  `build/abok_ch33.py`, `work/qa_abok_fig33.py`,
+  `work/qa_abok_fig33_labels.py` and `work/qa_abok_unit33.py`.
+  Writer B initially imported Figure 33-3 from the wrong figure module
+  and was corrected before the build.
+- Printed quirks kept or documented include the uppercase `STEP 3`
+  heading, `Test The Proposed Solution`, `A troubleshooter must be able
+  speak`, `troubleshooting actions that involved on-line systems`,
+  `such the linear approach`, `Divide that in two`, `somewhat like akin
+  to`, `that that has similarities`, the reversed-quote
+  `”out-of-the-box thinking”`, `POWER TRANSMITTER WITH 100%`,
+  `0% / 4 mA`, `100%, 25%, 50%, 75%`, `I/O timeout`, `RS-485`, `MMS`,
+  `SP84`, `SP91`, `SP12`, `pp. 65 – 69` and `Texas A&amp;M`.
+- QA: `work/qa_abok_fig33.py` PASS (6 XML-valid in-bounds figures,
+  89/19/19/7/8/12 labels, no overlaps); `work/qa_abok_fig33_labels.py`
+  PASS (all 71 required printed labels present); `work/qa_abok_unit33.py`
+  PASS EN/VI — 6 figures, 0 tables, 0 equations, 26 `h4`, 4 highlights,
+  1 reference list / 3 items, 0 CJK / bare `&` / Spanish / VI-in-EN,
+  badge 33/39 and 8 sitemap entries. `check_links.py` broken 0;
+  sitemap 1,392 URLs. TOC rows 39, done rows 33.
+  **Next unit: 34 “Maintenance, Long-Term Support and System
+  Management”; survey PDF p.409 / printed p.421 onward before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

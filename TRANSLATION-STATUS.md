@@ -9369,3 +9369,31 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   39 TOC rows with 32 done.
   **ABOK is 32/39 🟠; next unit is 33 “Troubleshooting”, PDF p.398 /
   printed p.409 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 33, 2026-12-02
+- Published `d9d3365e`: “Troubleshooting” by William L. Mostia, Jr.,
+  PDF pp.398–408 / printed pp.409–419 (`PAGES_SRC = 11`).
+  Offset stays **printed = PDF + 11**; PDF p.409 / printed p.421
+  begins Topic 34 “Maintenance, Long-Term Support and System
+  Management” by Joseph D. Patton, Jr. No page is missing in the span.
+- Parallel agents produced two figure modules and two prose halves; the
+  shell, brief, survey, contract and QA gates were written centrally.
+  New modules `build/abok_ch33.py`, `abok_ch33a.py`, `abok_ch33b.py`,
+  `abokfig33a.py`, `abokfig33b.py`. Fixed writer B's Figure 33-3 import.
+- Content: 4 highlights, 25 numbered headings 33.1–33.7 plus bio
+  (26 `h4` per language), six vector figures, no tables/equations, 3
+  references and one bio. Printed run-in labels remain `<b>` text.
+  Preserved `STEP 3`, `Test The Proposed Solution`, `A troubleshooter
+  must be able speak`, `such the linear approach`, `Divide that in two`,
+  `somewhat like akin to`, `that that has similarities`, the reversed
+  quote `”out-of-the-box thinking”`, `POWER TRANSMITTER WITH 100%`,
+  `0% / 4 mA`, `100%, 25%, 50%, 75%`, `I/O timeout`, `RS-485`, `MMS`,
+  `SP84`, `SP91`, `SP12`, `pp. 65 – 69` and `Texas A&amp;M`.
+- QA: `work/qa_abok_fig33.py` PASS (6 figures, no off-canvas/overlap);
+  `work/qa_abok_fig33_labels.py` PASS (all 71 required printed labels);
+  `work/qa_abok_unit33.py` PASS EN/VI — 6 figures, 0 tables, 26 `h4`,
+  4 highlights, 1 ref list / 3 items, 0 CJK / bare `&` / Spanish /
+  VI-in-EN, badge 33/39, 8 sitemap entries. `check_links.py` broken 0;
+  sitemap 1,392 URLs; 39 TOC rows with 33 done.
+  **ABOK is 33/39 🟠; next unit is 34 “Maintenance, Long-Term Support
+  and System Management”, PDF p.409 / printed p.421 onward.**
