@@ -1,4 +1,4 @@
-# HANDOFF — Campaign state 2026-12-01 (ABOK Unit 16 published)
+# HANDOFF — Campaign state 2026-12-01 (ABOK Unit 17 published)
 
 **State now (2026-12-01):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`

@@ -41,6 +41,7 @@ SLUGS["abok"] = {
     15: "ch15-environmental",
     16: "ch16-environmental-monitoring",
     17: "ch17-building-automation",
+    18: "ch18-alarm-management",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,

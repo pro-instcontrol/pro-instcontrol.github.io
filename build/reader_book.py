@@ -1312,7 +1312,7 @@ BOOKS = {
             15: ("Environmental", "Môi trường"),
             16: ("Environmental monitoring", "Giám sát môi trường"),
             17: ("Building automation", "Tự động hóa tòa nhà"),
-            18: ("Alarm management", "Quản lý báo động"),
+            18: ("Alarm management", "Quản lý cảnh báo"),
             19: ("Reliability", "Độ tin cậy"),
             20: ("Process safety and safety instrumented systems",
                  "An toàn quá trình và hệ thống đo lường an toàn"),
@@ -1360,6 +1360,7 @@ BOOKS = {
             15: "ch15-environmental",
             16: "ch16-environmental-monitoring",
             17: "ch17-building-automation",
+            18: "ch18-alarm-management",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
