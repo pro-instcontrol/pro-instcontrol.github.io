@@ -9397,3 +9397,34 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   sitemap 1,392 URLs; 39 TOC rows with 33 done.
   **ABOK is 33/39 🟠; next unit is 34 “Maintenance, Long-Term Support
   and System Management”, PDF p.409 / printed p.421 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 34, 2026-12-02
+- Published `23bf5293`: “Maintenance, Long-Term Support and System
+  Management” by Joseph D. Patton, Jr., PDF pp.409–426 / printed
+  pp.421–438 (`PAGES_SRC = 18`). Offset stays **printed = PDF + 11**;
+  PDF p.427 / printed p.441 begins Topic 35 “Automation Benefits and
+  Project Justifications” by Peter G. Martin. Printed pp.439–440 are
+  absent from the supplied PDF; no page is missing inside the span.
+- Six parallel agents produced two figure modules, the 21-row table
+  and three prose halves; the shell and QA gates were central. New
+  modules `build/abok_ch34.py`, `abok_ch34a.py`, `abok_ch34b.py`,
+  `abok_ch34c.py`, `abok_tbl341.py`, `abokfig34a.py`, `abokfig34b.py`.
+- Content: 8 highlights, 9 numbered headings 34.1–34.6 plus bio
+  (10 `h4` per language), 4 vector figures, 1 table / 21 rows, 43
+  displayed equations, 4 references, an `Author’s note` and one bio.
+  `work/abok_ch34_metrics.md` holds the authoritative equation order;
+  all 43 emitted equations matched it exactly.
+- Preserved `Cl.`/`El.`, missing `H10`, `A11`, `referred to a
+  benchmarks`, `Information is replacing inventory.`, `Granger or The
+  Home Depot`, `controlled Automat`, `Go/no go indications`,
+  `Materials &amp; labels resist anticipated solvents &amp; water`,
+  `trestore`, `8,760`, `8,738`, `0.9975`, `99.75% Uptime`, and the
+  20 numbered supportability guideline groups.
+- QA: `work/qa_abok_fig34.py` PASS; `work/qa_abok_unit34.py` PASS EN/VI
+  — 4 figures, 1 table / 22 `<tr>`, 43 equations, 10 `h4`, 8
+  highlights, 1 ref list / 4 items, 0 CJK / bare `&` / Spanish /
+  VI-in-EN, badge 34/39, 8 sitemap entries. The Spanish gate
+  whitelists the printed `El.` metric prefix. `check_links.py` broken
+  0; sitemap 1,394 URLs; 39 TOC rows with 34 done.
+  **ABOK is 34/39 🟠; next unit is 35 “Automation Benefits and Project
+  Justifications”, PDF p.427 / printed p.441 onward.**

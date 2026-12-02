@@ -5,12 +5,12 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 33
-“Troubleshooting” (`d9d3365e`) is live at **33/39 🟠** — 11 source pages /
-printed pp. 409–419, 25 numbered sections + author bio (26 `h4`), 6 vector figures,
-4 highlights, 3 refs, no tables, equations or footnotes.
-**Next unit: 34 “Maintenance, Long-Term Support and System Management”, PDF p. 409 /
-printed p. 421 onward (survey exact span before writing).**
+**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 34
+“Maintenance, Long-Term Support and System Management” (`23bf5293`) is live at **34/39 🟠** — 18 source pages /
+printed pp. 421–438, 9 numbered sections + author bio (10 `h4`), 4 vector figures,
+1 table / 21 rows, 43 metric equations, 8 highlights, 4 refs, author’s note.
+**Next unit: 35 “Automation Benefits and Project Justifications”, PDF p. 427 /
+printed p. 441 onward (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -2890,5 +2890,47 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   sitemap 1,392 URLs. TOC rows 39, done rows 33.
   **Next unit: 34 “Maintenance, Long-Term Support and System
   Management”; survey PDF p.409 / printed p.421 onward before writing.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 34, 2026-12-02
+
+- Unit 34 “Maintenance, Long-Term Support and System Management” by
+  Joseph D. Patton, Jr. was published in `23bf5293`: PDF pp. 409–426 /
+  printed pp. 421–438 (`PAGES_SRC = 18`). The offset stays **printed =
+  PDF + 11**; PDF p.427 / printed p.441 opens Topic 35 “Automation
+  Benefits and Project Justifications” by Peter G. Martin. Printed
+  pp.439–440 are absent from the supplied PDF, but no page is missing
+  inside the unit span.
+- Coverage: 8 topic highlights, 9 numbered headings 34.1–34.6 with
+  subsections plus the author bio (10 `h4` per language), four vector
+  redraws (cost iceberg, three-legged support stool, maintenance
+  branch tree, maintenance sequence timeline), Table 34-1 with 21
+  equipment-data elements, 43 displayed metric equations (42
+  definitions and one worked availability calculation), four
+  bibliography entries, an `Author’s note` paragraph and one bio.
+- New files: `work/extract_render_abok34.py`, `work/abok_ch34_text.txt`,
+  `work/abok_ch34_survey.md`, `work/abok_ch34_brief.md`,
+  `work/abok_ch34_writer_contract.md`, `work/abok_ch34_metrics.md`,
+  `build/abokfig34a.py`, `abokfig34b.py`, `abok_tbl341.py`,
+  `abok_ch34a.py`, `abok_ch34b.py`, `abok_ch34c.py`, `abok_ch34.py`,
+  `work/qa_abok_fig34.py` and `work/qa_abok_unit34.py`.
+- Printed quirks kept or documented include `Cl.` and `El.` with a
+  lowercase l, the missing `H10`, `A11` at the top of printed p.432,
+  `referred to a benchmarks`, `Information is replacing inventory.`,
+  `Granger or The Home Depot`, `controlled Automat`, `Go/no go
+  indications`, `Center zero and increase clockwise`, `Plugs cold,
+  receptacles hot`, `Materials &amp; labels resist anticipated solvents
+  &amp; water`, `General &amp; Administrative (G&amp;A) $`, `trestore`,
+  `8,760`, `8,738`, `0.9975` and `99.75% Uptime`. The 43 equations were
+  compared byte-for-byte against `work/abok_ch34_metrics.md`.
+- QA: `work/qa_abok_fig34.py` PASS (4 XML-valid in-bounds figures,
+  3/4/14/18 labels, all required labels present, zero overlaps);
+  `work/qa_abok_unit34.py` PASS EN/VI — 4 figures, 1 table / 22 `<tr>`,
+  43 equations, 10 `h4`, 8 highlights, 1 reference list / 4 items,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 34/39, 8 sitemap
+  entries. The Spanish gate whitelists the printed `El.` metric prefix.
+  `check_links.py` broken 0; sitemap 1,394 URLs. TOC rows 39, done
+  rows 34.
+  **Next unit: 35 “Automation Benefits and Project Justifications”;
+  survey PDF p.427 / printed p.441 onward before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
