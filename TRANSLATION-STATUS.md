@@ -9037,3 +9037,39 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   and author bio verified live.
   **ABOK is 22/39 🟠; next unit is 23 “Digital Communications”, PDF p.293 /
   printed p.299 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 23, 2026-12-01
+- Published `7780d848`: “Digital Communications” by Dick Caro and Tom Phinney,
+  PDF pp.293–306 / printed pp.299–312 (`PAGES_SRC = 14`). Offset changes to
+  **printed = PDF + 6**; printed pp.297–298 are absent, and PDF p.307 /
+  printed p.313 begins Topic 24 “Industrial Networks”.
+- Surveyed with `work/extract_render_abok23.py`, `work/abok_ch23_text.txt`,
+  `work/abok_ch23_brief.md` and renders `work/abok_p293.png`–`work/abok_p306.png`,
+  then delegated figures, tables and two prose halves in parallel before
+  adding the shell and registering the unit. New modules `build/abok_ch23.py`,
+  `abok_ch23a.py`, `abok_ch23b.py`, `abokfig23.py` and `abok_tbl231.py`.
+- Content: five highlights, 25 numbered sections 23.1–23.6 plus the
+  two-author bio (26 `h4` per language), eight figures (OSI/OPC layers,
+  star, multidrop, daisy-chain, ring, dual counter-rotating ring, mesh,
+  wireless mesh), two tables (mastering methods, IANA ports), three
+  bibliography entries in one list and no equations. Preserved printed
+  details include `5BaseT Ethernet`, `44418`, `Worldwide Web http`,
+  `Universal Datagram Protocol`, `Dynamic Host Communications Protocol`,
+  `Wireless Protected Access`, `Ed. 1.0 b:2005`, `between two IP address`,
+  the `10^-8`/`10^-20` error rates, CRC-32/CRC-16, ECC >25% bandwidth,
+  4–64-bit MAC addresses, IPv4 32 bit / IPv6 128 bit, fewer than 15 hops,
+  RFID 64–128 bit, passive ≈3 m / active ≈10 m, ISA SP100, EPC Global,
+  ISO/IEC PAS, EAN/UPC, EDI, UN/EDIFACT, and the escaped
+  `Standards &amp; Practices`.
+- Build chain: 39 TOC rows with 23 done, 1,372 sitemap URLs and
+  `check_links.py` broken 0. `work/qa_abok_fig23.py` PASS (8/8 XML-valid,
+  in-bounds, non-overlapping figures); `work/qa_abok_unit23.py` PASS EN/VI —
+  8 figures, 2 tables / 13 `<tr>`, 0 equations, 26 `h4`, 1 ref list / 3
+  items, 0 CJK / bare `&` / Spanish / VI-in-EN, badge 23/39 and 8 sitemap
+  entries. Live EN/VI chapter URLs returned 200 after the first cache-busted
+  check (an earlier set of deep-path checks 404'd while Pages propagated);
+  both TOCs list Unit 23, the catalog badge reads 23/39, and the live pages
+  carry all eight figure captions, both table captions, port `44418`,
+  `Wireless Protected Access` and both author bios.
+  **ABOK is 23/39 🟠; next unit is 24 “Industrial Networks”, PDF p.307 /
+  printed p.313 onward.**

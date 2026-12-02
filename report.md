@@ -5,10 +5,10 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 16
-“Environmental Monitoring” (`36a8ff6f`) is live at **16/39 🟠** — 9 source pages /
-printed pp. 207–215, 5 vector figures, 1 unnumbered equation, 8 refs.
-**Next unit: 17 “Building Automation”, PDF p. 218 / printed p. 216 onward
+**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 23
+“Digital Communications” (`7780d848`) is live at **23/39 🟠** — 14 source pages /
+printed pp. 299–312, 8 vector figures, 2 tables, 3 refs, 2 author bios.
+**Next unit: 24 “Industrial Networks”, PDF p. 307 / printed p. 313 onward
 (survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
@@ -2509,6 +2509,33 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   captions, six table captions, all marking examples, reference groups and the
   author bio verified live.
   **Next unit: 23 “Digital Communications”; survey PDF p. 293 / printed p. 299
+  onward before writing.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 23, 2026-12-01
+
+- Unit 23 “Digital Communications” by Dick Caro and Tom Phinney was published in
+  `7780d848`: PDF pp. 293–306 / printed pp. 299–312 (`PAGES_SRC = 14`). The
+  offset changes to printed = PDF + 6; printed pp. 297–298 are absent after
+  Unit 22, and PDF p.307 / printed p.313 opens Topic 24 “Industrial Networks”.
+- Coverage: five topic highlights (including `Bibliography`, omitting
+  `Introduction`), 25 numbered sections 23.1–23.6 plus the two-author bio
+  (26 `h4` per language), eight vector figures, two tables, three bibliography
+  entries in one list and no equations. Printed quirks kept or documented:
+  `5BaseT Ethernet`, EtherNet/IP port `44418`, `Worldwide Web http`,
+  `Universal Datagram Protocol`, `Dynamic Host Communications Protocol`,
+  `Wireless Protected Access`, `Ed. 1.0 b:2005`, `International
+  Electrotechnical Committee`, `between two IP address`, and the escaped
+  `Standards &amp; Practices`.
+- New files: `build/abok_ch23.py`, `abok_ch23a.py`, `abok_ch23b.py`,
+  `abokfig23.py`, `abok_tbl231.py`, `work/extract_render_abok23.py`,
+  `work/abok_ch23_text.txt`, `work/abok_ch23_brief.md`,
+  `work/qa_abok_fig23.py` and `work/qa_abok_unit23.py`.
+- QA: `work/qa_abok_fig23.py` PASS (8/8 XML-valid, in-bounds, non-overlapping
+  figures); `work/qa_abok_unit23.py` PASS EN/VI — 8 figures, 2 tables / 13
+  `<tr>`, 0 equations, 26 `h4`, 1 reference list / 3 items, 5 highlights,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 23/39 and 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,372 URLs. TOC rows 39, done rows 23.
+  **Next unit: 24 “Industrial Networks”; survey PDF p.307 / printed p.313
   onward before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
