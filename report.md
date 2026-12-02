@@ -2409,4 +2409,37 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 20 “Process Safety and Safety Instrumented Systems”; survey
   PDF p. 248 / printed p. 251 onward before writing.**
 
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 20, 2026-12-01
+
+- Unit 20 “Process Safety and Safety Instrumented Systems” by Paul Gruhn was
+  published in `4a079593`: PDF pp. 248–259 / printed pp. 251–262
+  (`PAGES_SRC = 12`). The offset is **printed = PDF + 3**; printed p.250 is
+  absent and PDF p.260 / printed p.263 begins Topic 21 “Electrical
+  Installations”.
+- Coverage includes four topic highlights, 20.1–20.8.4 (22 numbered headings
+  plus the author bio), three vector figures, two tables, one unnumbered
+  risk-reduction equation, 18 references in four subsections, and the nine
+  Key Points and five Rules of Thumb lists.
+- New files: `build/abok_ch20.py`, `build/abok_ch20a.py`, `build/abok_ch20b.py`,
+  `build/abokfig20.py`, `build/abok_tbl201.py`, `work/abok_ch20_survey.md`,
+  `work/abok_ch20_brief.md`, `work/qa_abok_fig20.py` and
+  `work/qa_abok_unit20.py`. Printed quirks retained or documented include
+  `Hazard &amp; Risk Analysis`, `SIS Design &amp; Engineering`, the Trevor
+  Kletz quote, OSHA 29 CFR 1910.119, the LOPA example ending at 1/10,000 and
+  SIL 1, `KISS`, TT2301/XV5301/XV5302, prefix decimals in Table 20-1, the ten
+  Table 20-2 notes with `1oo2`/`2oo3`, `ASM®`, `TÜV` and the four reference
+  subsections.
+- QA for unit 20: `work/qa_abok_fig20.py` PASS (3/3 XML-valid, in-bounds,
+  non-overlapping vector figures); `work/qa_abok_unit20.py` PASS EN/VI — 3
+  figures, 2 tables / 9 rows, 1 equation, 23 `h4`, 1 `h2`/`h3`, 4 reference
+  lists / 18 items, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with
+  20 done, badge 20/39, 8 sitemap entries. `check_links.py` broken 0;
+  sitemap 1,366 URLs.
+  Live TOC and catalog pages returned 200; the two new chapter deep URLs were
+  still negative-cached 404 at the first check and then returned 200 on retry,
+  with localized titles, figure/table captions, the equation strip and the
+  author bio verified live.
+  **Next unit: 21 “Electrical Installations”; survey PDF p. 260 / printed
+  p. 263 onward before writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

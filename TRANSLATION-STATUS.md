@@ -8932,3 +8932,34 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   bio verified live.
   **ABOK is 19/39 🟠; next unit is 20 “Process Safety and Safety Instrumented
   Systems”, PDF p.248 / printed p.251 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 20, 2026-12-01
+- Published `4a079593`: “Process Safety and Safety Instrumented Systems” by
+  Paul Gruhn, PDF pp.248–259 / printed pp.251–262 (`PAGES_SRC = 12`). The
+  offset is **printed = PDF + 3**; printed p.250 is absent and PDF p.260 /
+  printed p.263 opens Topic 21 “Electrical Installations”. Coverage includes
+  four highlights, 20.1–20.8.4, three vector figures, two tables, one
+  unnumbered risk-reduction equation, 18 references in four subsections and
+  the singular author bio.
+- Verified `work/abok_ch20_survey.md`, `work/abok_ch20_brief.md`, the rendered
+  pages `work/abok_p248.png`–`work/abok_p259.png` and the OCR text
+  `work/abok_ch20_text.txt`. Added `build/abok_ch20.py`, `abok_ch20a.py`,
+  `abok_ch20b.py`, `abokfig20.py` and `abok_tbl201.py`.
+- Printed quirks retained or documented include escaped ampersands in
+  `Hazard &amp; Risk Analysis` and `SIS Design &amp; Engineering`, Trevor
+  Kletz's `What you don’t have, can’t leak.`, the 50-billion-hour OSHA study,
+  the LOPA example of 1/year against 1/10,000 with BPCS 10, operators 10,
+  relief valves 100 and resulting SIL 1, `KISS`, TT2301 at 410 degrees with
+  XV5301/XV5302 within three seconds at SIL 2, prefix decimals in Table 20-1,
+  all ten Table 20-2 notes with `1oo2`/`2oo3` and the editor's series-wired
+  switch explanation, `ASM®`, `TÜV`, nine Key Points and five Rules of Thumb.
+- Build chain produced 39 TOC rows with 20 done, sitemap 1,366 URLs and
+  `check_links.py` broken 0. `work/qa_abok_fig20.py` PASS (3/3 figures) and
+  `work/qa_abok_unit20.py` PASS EN/VI — 3 figs, 2 tables / 9 rows, 1 equation,
+  23 `h4`, 4 ref lists / 18 items, 0 CJK / bare `&` / Spanish / VI-in-EN,
+  badge 20/39 and 8 sitemap entries. Live TOC and catalog pages returned 200;
+  the new deep chapter URLs were still negative-cached 404 at the first check
+  and then returned 200 on retry, with localized titles, figure/table captions,
+  the equation strip and the author bio verified live.
+  **ABOK is 20/39 🟠; next unit is 21 “Electrical Installations”, PDF p.260 /
+  printed p.263 onward.**
