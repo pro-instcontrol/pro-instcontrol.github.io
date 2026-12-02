@@ -2771,4 +2771,41 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 31 “Operator Training”; survey PDF p.380 / printed p.391
   onward before writing.**
 
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 31, 2026-12-01
+
+- Unit 31 “Operator Training” by Joseph A. Ruder was published in
+  `63052902`: PDF pp. 380–385 / printed pp. 391–396 (`PAGES_SRC = 6`).
+  The offset changes from printed = PDF + 8 to **printed = PDF + 11**;
+  the three printed pages missing from the previous unit are absorbed
+  here. PDF p.386 / printed p.397 begins Topic 32 “Checkout, System
+  Testing, and Startup” by Michael Cable. No page is missing inside
+  the unit span.
+- Coverage: 4 topic highlights, 16 numbered headings 31.1–31.6 with
+  subsections plus the author bio (17 `h4` per language), no figures,
+  one table (Table 31-1, 7 operating modes), no equations and no
+  footnotes, four bibliography entries in one list and one author bio.
+- Printed quirks kept or documented include the table's full ARC credit
+  with `ARC Insight # 2005 –21MPH` versus `#2005-21MPH` in reference 1,
+  the OJT/CBT/CR legend, the space before every `%`, the en-dash Startup
+  and hyphenated Shutdown labels, `Both can to be used`, `help students
+  retained`, `hard to put hard numbers`, the six adult-memory
+  percentages, the quoted `“train the trainer”`, `“Click and Drag”`,
+  `“unlearning”`, `“human touch”`, `“virtual plant”`, `“tie back”`,
+  `“what if”` and `“steady state”`, and the bio's `Nestlé Purina
+  PetCare`, `E&amp;I engineer`, `Fisher-Provox`, `advance control
+  workshops` and `Principal Control engineer`.
+- New files: `build/abok_ch31.py`, `abok_ch31a.py`, `abok_ch31b.py`,
+  `abok_tbl311.py`, `work/extract_render_abok31.py`,
+  `work/abok_ch31_text.txt`, `work/abok_ch31_brief.md` and
+  `work/qa_abok_unit31.py`. No figure module or figure QA was needed.
+- QA: `work/qa_abok_unit31.py` PASS EN/VI — 0 figures, 1 table / 8
+  `<tr>`, 0 equations, 17 `h4`, 4 highlights, 1 reference list / 4
+  items, 0 CJK / bare `&` / Spanish / VI-in-EN, badge 31/39 and 8
+  sitemap entries. `check_links.py` broken 0; sitemap 1,388 URLs. TOC
+  rows 39, done rows 31. The VI-leakage gate was taught to whitelist
+  the company proper name `Nestlé`. Module A initially had unescaped
+  quotation marks and was corrected before the build.
+  **Next unit: 32 “Checkout, System Testing, and Startup”; survey PDF
+  p.386 / printed p.397 onward before writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

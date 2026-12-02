@@ -9312,3 +9312,33 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   with 30 done.
   **ABOK is 30/39 🟠; next unit is 31 “Operator Training”, PDF p.380 /
   printed p.391 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 31, 2026-12-01
+- Published `63052902`: “Operator Training” by Joseph A. Ruder, PDF
+  pp.380–385 / printed pp.391–396 (`PAGES_SRC = 6`). Offset changes to
+  **printed = PDF + 11**, absorbing the three printed pages missing
+  from Unit 30; PDF p.386 / printed p.397 begins Topic 32 “Checkout,
+  System Testing, and Startup” by Michael Cable.
+- Surveyed via `work/extract_render_abok31.py`, `work/abok_ch31_text.txt`,
+  `work/abok_ch31_brief.md` and renders `work/abok_p380.png`–`p385.png`.
+  Parallel agents wrote the two prose halves; the shell and Table 31-1
+  module were written centrally. New modules `build/abok_ch31.py`,
+  `abok_ch31a.py`, `abok_ch31b.py` and `abok_tbl311.py`.
+- Content: 4 highlights, 16 numbered headings 31.1–31.6 plus one author
+  bio (17 `h4` per language), no figures, one table (Table 31-1 with
+  seven operating modes and percentages), no equations and no
+  footnotes, four references in one list and one bio. Preserved details
+  include the ARC table credit, `ARC Insight # 2005 –21MPH` versus
+  `#2005-21MPH` in reference 1, `Both can to be used`, `help students
+  retained`, the six adult-memory percentages, the OJT/CBT/CR legend,
+  all quoted learning terms, and the bio's `Nestlé Purina PetCare`,
+  `E&amp;I engineer`, `Fisher-Provox` and `advance control workshops`.
+- QA: `work/qa_abok_unit31.py` PASS EN/VI — 0 figures, 1 table / 8
+  `<tr>`, 0 equations, 17 `h4`, 4 highlights, 1 ref list / 4 items,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 31/39, 8 sitemap
+  entries. The VI-leakage gate now whitelists `Nestlé`, and module A's
+  unescaped quotation marks were fixed before the build.
+  `check_links.py` broken 0; sitemap 1,388 URLs; 39 TOC rows with
+  31 done.
+  **ABOK is 31/39 🟠; next unit is 32 “Checkout, System Testing, and
+  Startup”, PDF p.386 / printed p.397 onward.**
