@@ -9001,3 +9001,39 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   author bios verified live.
   **ABOK is 21/39 🟠; next unit is 22 “Safe use and application of electrical
   apparatus”, PDF p.279 / printed p.283 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 22, 2026-12-01
+- Published `20d30785`: “Safe Use and Application of Electrical Apparatus” by
+  Ernie Magison, PDF pp.279–292 / printed pp.283–296 (`PAGES_SRC = 14`). Offset
+  changes to **printed = PDF + 4**; printed p.282 is absent after Unit 21, and
+  PDF p.293 / printed p.299 begins Topic 23 “Digital Communications” (printed
+  pp.297–298 absent). Coverage includes three highlights, 22.1–22.5, three
+  vector figures, six tables, twenty references in five lists, an
+  acknowledgment and the singular author bio.
+- Verified `work/abok_ch22_survey.md`, `work/abok_ch22_brief.md`, the rendered
+  pages `work/abok_p279.png`–`work/abok_p292.png` and the OCR text
+  `work/abok_ch22_text.txt`. Added `build/abok_ch22.py`, `abok_ch22a.py`,
+  `abok_ch22b.py`, `abokfig22.py` and `abok_tbl221.py`. Workflow: survey/brief
+  first, then four parallel agents (figures, tables, prose A/B), then shell,
+  registration, build and QA.
+- Six tables: Table 22-1 material classes, an unnumbered material-group
+  equivalence box, an unnumbered temperature-class table, Table 22-2 protection
+  concepts, Table 22-3 Class II methods and Table 22-4 IEC recommendations.
+  Preserved printed details include `Group A –Acetylene`, `etc..`,
+  `of by damage`, `ao ignition`, `tDA20 or tDA21or tDA22`, `ortDB22`, `IP6X`,
+  the Zone/Division equivalences, ia factors 1.5/1.5/1.0, 40 microjoules,
+  marking examples such as `Class I. Zone 2, IIA, T6` and `Ex d e mb IIC, T4`,
+  and the escaped `Class I, Zones 0, 1 &amp; 2` standard title.
+- Build chain produced 39 TOC rows with 22 done, sitemap 1,370 URLs and
+  `check_links.py` broken 0. `work/qa_abok_fig22.py` PASS (3/3 XML-valid,
+  in-bounds, non-overlapping figures) and `work/qa_abok_unit22.py` PASS EN/VI —
+  3 figs, 6 tables / 44 rows, 0 equations, 10 `h4`, 5 ref lists / 20 items,
+  0 CJK / bare `&` / Spanish / VI-in-EN, badge 22/39 and 8 sitemap entries.
+  Table 22-1's `Division 1`/`Division 2` group-header rows use
+  `<tr class="grp">`, so QA counts `<tr`. Live TOC and catalog pages returned
+  200; the new deep chapter URLs were negative-cached 404 at first check and
+  then returned 200 with cache-busting queries, with localized titles, all
+  three figure captions, six table captions, marking examples, reference groups
+  and author bio verified live.
+  **ABOK is 22/39 🟠; next unit is 23 “Digital Communications”, PDF p.293 /
+  printed p.299 onward.**

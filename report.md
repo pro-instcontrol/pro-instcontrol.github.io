@@ -2475,4 +2475,40 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **Next unit: 22 “Safe use and application of electrical apparatus”; survey
   PDF p. 279 / printed p. 283 onward before writing.**
 
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 22, 2026-12-01
+
+- Unit 22 “Safe Use and Application of Electrical Apparatus” by Ernie Magison
+  was published in `20d30785`: PDF pp. 279–292 / printed pp. 283–296
+  (`PAGES_SRC = 14`). The offset changes to printed = PDF + 4; printed p.282 is
+  absent after Unit 21 and PDF p.293 / printed p.299 opens Topic 23 “Digital
+  Communications” (printed pp.297–298 absent).
+- Coverage includes three topic highlights, 22.1–22.5 (9 numbered headings plus
+  the author bio = 10 `h4`), three vector figures, six tables (four numbered,
+  plus the material-group equivalence box and the temperature-class table),
+  twenty references in five lists and no equations. Printed quirks retained or
+  documented include `Group A –Acetylene`, `Material group IIA - equivalent to
+  Group D`, `Class I. Zone 2, IIA, T6`, `of by damage`, `etc..`, `ao ignition`,
+  `Class I, Zones 0, 1 &amp; 2`, 30V AC / 42.4V peak / 60V DC, ia factors
+  1.5/1.5/1.0, 40 microjoules, `Ex d e mb IIC, T4`, the acknowledgment to
+  William G. Lawrence, P.E., FM Approvals, and 4 ISA / 4 IEC / 6 NFPA / 3
+  websites / 3 books references.
+- New files: `build/abok_ch22.py`, `abok_ch22a.py`, `abok_ch22b.py`,
+  `abokfig22.py`, `abok_tbl221.py`, `work/abok_ch22_survey.md`,
+  `work/abok_ch22_brief.md`, `work/extract_render_abok22.py`,
+  `work/qa_abok_fig22.py` and `work/qa_abok_unit22.py`.
+- QA for unit 22: `work/qa_abok_fig22.py` PASS (3/3 XML-valid, in-bounds,
+  non-overlapping vector figures); `work/qa_abok_unit22.py` PASS EN/VI — 3
+  figures, 6 tables / 44 rows, 0 equations, 10 `h4`, 1 `h2`/`h3`, 5 reference
+  lists / 20 items, 0 CJK / bare `&` / Spanish / VI-in-EN, 39 TOC rows with
+  22 done, badge 22/39, 8 sitemap entries. `check_links.py` broken 0;
+  sitemap 1,370 URLs. Note that two `Division 1`/`Division 2` rows in Table
+  22-1 are group-header rows (`<tr class="grp">`), so the QA counts `<tr`
+  rather than literal `<tr>`. Live TOC and catalog pages returned 200; the two
+  new chapter deep URLs were negative-cached 404 at the first check and then
+  returned 200 with cache-busting queries, with localized titles, three figure
+  captions, six table captions, all marking examples, reference groups and the
+  author bio verified live.
+  **Next unit: 23 “Digital Communications”; survey PDF p. 293 / printed p. 299
+  onward before writing.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
