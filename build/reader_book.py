@@ -1364,6 +1364,7 @@ BOOKS = {
             19: "ch19-reliability",
             20: "ch20-process-safety-and-sis",
             21: "ch21-electrical-installations",
+            22: "ch22-safe-use-of-electrical-apparatus",
         },
         "copyright_en": ("Original work © 2006 ISA — The Instrumentation, Systems, and "
                          "Automation Society"),
