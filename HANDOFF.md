@@ -1,19 +1,20 @@
-# HANDOFF — Campaign state 2026-12-01 (ABOK Unit 25 published)
+# HANDOFF — Campaign state 2026-12-01 (ABOK Unit 26 published)
 
 **State now (2026-12-01):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
 reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Live chapter HEAD `493d3e0a`** is the new
-*Automation Body of Knowledge* reader, **Unit 25 at 25/39 🟠**
-(“Manufacturing Execution Systems &amp; Business Integration”: 8 source pages /
-printed pp. 333–340, 3 vector figures, 0 tables, 6 + 2 refs, 1 author bio).
-Prior HEAD `63eae9f8` was Unit 24 “Industrial Networks” (19 source pages /
-printed pp. 313–331, 13 vector figures, 3 tables, 8 refs, 2 author bios);
-before that `7780d848` was Unit 23 “Digital Communications” (14 source pages /
-printed pp. 299–312, 8 vector figures, 2 tables, 3 refs, 2 author bios).
-**Next unit: 26 “System and Network Security”, PDF p. 334 / printed p. 341
-onward (survey exact span before writing).**
+(final unit `1559e9de`). **Live chapter HEAD `215aadb1`** is the new
+*Automation Body of Knowledge* reader, **Unit 26 at 26/39 🟠**
+(“System and Network Security”: 10 source pages / printed pp. 341–350,
+27 numbered sections, 6 footnotes, 2 refs, 1 author bio, no figures/tables).
+Prior HEAD `493d3e0a` was Unit 25 “Manufacturing Execution Systems &amp;
+Business Integration” (8 source pages / printed pp. 333–340, 3 vector
+figures, 0 tables, 6 + 2 refs, 1 author bio); before that `63eae9f8` was Unit
+24 “Industrial Networks” (19 source pages / printed pp. 313–331, 13 vector
+figures, 3 tables, 8 refs, 2 author bios).
+**Next unit: 27 “Operator Interface”, PDF p. 344 / printed p. 351 onward
+(survey exact span before writing).**
 All other registered books are complete.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).

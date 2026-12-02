@@ -5,12 +5,12 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 25
-“Manufacturing Execution Systems &amp; Business Integration” (`493d3e0a`) is live at
-**25/39 🟠** — 8 source pages / printed pp. 333–340, 3 vector figures, 0 tables,
-6 + 2 refs, 1 author bio.
-**Next unit: 26 “System and Network Security”, PDF p. 334 / printed p. 341
-onward (survey exact span before writing).**
+**Latest publication (2026-12-01):** *A Guide to the Automation Body of Knowledge* Unit 26
+“System and Network Security” (`215aadb1`) is live at **26/39 🟠** — 10 source pages /
+printed pp. 341–350, 27 numbered sections, 6 footnotes, 2 refs, 1 author bio,
+no figures or tables.
+**Next unit: 27 “Operator Interface”, PDF p. 344 / printed p. 351 onward
+(survey exact span before writing).**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -2595,5 +2595,33 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   `check_links.py` broken 0; sitemap 1,376 URLs. TOC rows 39, done rows 25.
   **Next unit: 26 “System and Network Security”; survey PDF p.334 /
   printed p.341 onward before writing.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 26, 2026-12-01
+
+- Unit 26 “System and Network Security” by Robert C. Webb was published in
+  `215aadb1`: PDF pp. 334–343 / printed pp. 341–350 (`PAGES_SRC = 10`). The
+  offset stays at printed = PDF + 7; no page is missing, and PDF p.344 /
+  printed p.351 opens Topic 27 “Operator Interface”.
+- Coverage: 4 topic highlights, 27 numbered sections (26.1–26.5, including
+  26.1.1–2, 26.2.1–13 and 26.3.1–7) plus the author bio (28 `h4` per
+  language), **no figures, no tables and no equations**, six numbered
+  footnotes rendered as bilingual `note()` blocks with stable `<sup>` markers,
+  2 references in one `refs()` list and one bio. Printed quirks kept or
+  documented include `principals`, `how they will coordination`, `and or`,
+  `incapable to doing what is needed`, the em/en/spaced-hyphen dash
+  distinctions, `Role Based`, `Post Installation`, `Finalize &amp; Implement
+  Operational Security Measures`, ANSI/ISA-TR99.00.01/02-2004, ISA SP99 and
+  CIDX.
+- New files: `build/abok_ch26.py`, `abok_ch26a.py`, `abok_ch26b.py`,
+  `work/extract_render_abok26.py`, `work/abok_ch26_text.txt`,
+  `work/abok_ch26_brief.md` and `work/qa_abok_unit26.py`. No figure or table
+  module was created.
+- QA: `work/qa_abok_unit26.py` PASS EN/VI — 0 figures, 0 tables, 0 equations,
+  28 `h4`, 4 highlights, 6 footnote markers/labels in order, 1 reference list
+  / 2 items, 0 CJK / bare `&` / Spanish / VI-in-EN, badge 26/39 and 8 sitemap
+  entries. `check_links.py` broken 0; sitemap 1,378 URLs. TOC rows 39, done
+  rows 26.
+  **Next unit: 27 “Operator Interface”; survey PDF p.344 / printed p.351
+  onward before writing.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

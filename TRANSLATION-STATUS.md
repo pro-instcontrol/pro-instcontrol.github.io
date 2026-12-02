@@ -9146,3 +9146,37 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   `Kanbans`, both reference lists and the author bio.
   **ABOK is 25/39 🟠; next unit is 26 “System and Network Security”, PDF
   p.334 / printed p.341 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 26, 2026-12-01
+- Published `215aadb1`: “System and Network Security” by Robert C. Webb,
+  PDF pp.334–343 / printed pp.341–350 (`PAGES_SRC = 10`).
+  **Printed = PDF + 7** unchanged; no gap inside the span; PDF p.344 /
+  printed p.351 begins Topic 27 “Operator Interface”.
+- Surveyed via `work/extract_render_abok26.py`, `work/abok_ch26_text.txt`,
+  `work/abok_ch26_brief.md` and renders `work/abok_p334.png`–`work/abok_p343.png`.
+  All 10 pages were checked visually: **zero figures, zero tables, zero
+  equations**. Parallel agents wrote the two prose halves; the shell was
+  written centrally. New modules `build/abok_ch26.py`, `abok_ch26a.py`,
+  `abok_ch26b.py`; no figure or table module needed.
+- Content: 4 highlights, 27 numbered sections 26.1–26.5 plus one-author bio
+  (28 `h4` per language), six numbered footnotes rendered as `note()` blocks
+  with `<sup>` markers 1–6 in both languages, one `refs()` list of 2 items
+  and one bio. Preserved details include the Duke Energy operational-security
+  definition, DCS/PLC/SCADA/BPCS/SIS/IED scope, social engineering and IED
+  examples, ISA SP99 program elements, the 80-page ISA Technical Report,
+  9/3/4/7/3/2 item lists in 26.3.2–26.3.7, `ANSI/ISA-TR99.00.01-2004`,
+  `ANSI/ISA-TR99.00.02-2004`, CIDX, `www.isa.org`, and the printed oddities
+  `principals`, `how they will coordination`, `and or`,
+  `incapable to doing what is needed`, `Role Based`, `Post Installation`,
+  and the em/en/spaced-hyphen dash distinctions.
+- QA: `work/qa_abok_unit26.py` PASS EN/VI — 0 figures, 0 tables, 0 equations,
+  28 `h4`, 4 highlights, 6 footnote labels and markers in order, 1 ref list
+  / 2 items, 0 CJK / bare `&` / Spanish / VI-in-EN, badge 26/39, 8 sitemap
+  entries. `check_links.py` broken 0; sitemap 1,378 URLs; 39 TOC rows with
+  26 done. Live EN/VI chapter URLs returned 200 on the first cache-busted
+  check; both TOCs list Unit 26, the catalog badge reads 26/39, and live
+  content checks found the author bio, both ISA-TR99 standards, the escaped
+  ampersand heading, `principals`, `how they will coordination`, CIDX and
+  `www.isa.org`.
+  **ABOK is 26/39 🟠; next unit is 27 “Operator Interface”, PDF p.344 /
+  printed p.351 onward.**
