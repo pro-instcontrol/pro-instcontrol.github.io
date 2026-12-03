@@ -1,18 +1,20 @@
-# HANDOFF — Campaign state 2026-12-02 (FII Unit 2 published — reader advancing)
+# HANDOFF — Campaign state 2026-12-02 (FII Unit 3 published — reader advancing)
 
 **State now (2026-12-02):** all previously queued EN/VI units remain complete 🟢, and the
 newly registered *Fundamentals of Industrial Instrumentation* (`fii`) reader is
-advancing at **2/24 🟠**. All 15 originally registered reader books are complete
+advancing at **3/24 🟠**. All 15 originally registered reader books are complete
 (flagship Book 6 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8,
 IPC `ipc` 8/8, PPIC `ppic` 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden
 `bcv` 1/1), plus McMillan 22/22 🟢, Hydrocarbon Processing 19/19 🟢 and ABOK 39/39 🟢.
-**Pushed chapter HEAD `3b95a9a0`** is FII Unit 2 “Dynamic Characteristics”
-(PDF pp.27–38 = printed pp.7–18, `PAGES_SRC = 12`, offset **printed = PDF − 20**;
-5 learning objectives, 13 `h4`, 8 vector figures, 50 displayed equation groups,
-6 translated problems, 0 tables/refs). `check_links.py` broken 0; unit QA PASS EN/VI;
-catalog badge `2 of 24` / `2/24`; sitemap 1,412 URLs. Live deep-URL verification is
-blocked by the environment. Prior HEAD `24c66858` was FII Unit 1 “Introduction”
-(PDF pp.21–26 = printed pp.1–6, 4 figures, 11 displayed equations, 20 `h4`).
+**Pushed chapter HEAD `bc4c81ae`** is FII Unit 3 “Strain, Load, and Torque Measurement”
+(PDF pp.39–58 = printed pp.19–38, `PAGES_SRC = 20`, offset **printed = PDF − 20**;
+9 learning objectives, 31 `h4`, 14 vector figures, 72 displayed equation groups,
+1 composition table with 8 material rows, 1 problem, 0 refs). `check_links.py`
+broken 0; unit QA PASS EN/VI; catalog badge `3 of 24` / `3/24`; sitemap 1,414 URLs.
+Live deep-URL verification is blocked by the environment. Prior HEAD `3b95a9a0` was
+FII Unit 2 “Dynamic Characteristics” (PDF pp.27–38 = printed pp.7–18, 8 figures,
+50 displayed equations, 13 `h4`, 6 problems); before that `24c66858` was FII Unit 1
+“Introduction” (PDF pp.21–26 = printed pp.1–6, 4 figures, 11 displayed equations, 20 `h4`).
 Before that `0120517c` completed ABOK at **39/39 🟢** with Unit 39 “Index”
 (PDF pp.476–498 = printed pp.497–519, 1,004 bilingual index entries, printed typo
 `fevelopment 404` retained); live EN/VI badges showed `39 of 39` / `39/39`.
@@ -85,8 +87,8 @@ Business Integration” (8 source pages / printed pp. 333–340, 3 vector
 figures, 0 tables, 6 + 2 refs, 1 author bio); before that `63eae9f8` was Unit
 24 “Industrial Networks” (19 source pages / printed pp. 313–331, 13 vector
 figures, 3 tables, 8 refs, 2 author bios).
-**Next unit:** FII Unit 3 “Strain, Load, and Torque Measurement”, PDF pp.39–58 / printed pp.19–38.
-All previously queued books are complete; `fii` is the active reader at 2/24.
+**Next unit:** FII Unit 4 “Temperature Sensors”, PDF pp.59–80 / printed pp.39–60.
+All previously queued books are complete; `fii` is the active reader at 3/24.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).
 Before that `fcea673e` was ABOK Unit 8 “Discrete input/output devices and general
@@ -575,7 +577,7 @@ Information Systems* (215 pp, refinery I&C) — see `report.md`/handoff note.
 and Emerson Chapters 2–15 do one by one" — the Emerson leg is **complete at 15/15**; Book 8 is
 complete at 8/8 (Ch.2–8 done), Baumann at 32/32 (Ch.2–32 done), PPIC at 11/11 (Ch.1–11 done) and
 IPC at 8/8 (Ch.1–8 done). Both formerly located-but-unregistered candidates are now
-registered: *Fundamentals of Industrial Instrumentation* (348 pp, `fii` at 2/24) and
+registered: *Fundamentals of Industrial Instrumentation* (348 pp, `fii` at 3/24) and
 *A Guide to the Automation Body of Knowledge*, 2nd ed. (511 pp, `abok` 39/39).
 
 ---

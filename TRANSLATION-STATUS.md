@@ -9678,5 +9678,39 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   1,397 language siblings.
 - Live: the push to `origin main` succeeded, but outbound deep-URL checking
   remained blocked by the environment, so live verification is pending.
-  **FII is 2/24 🟠; next unit is 3 “Strain, Load, and Torque Measurement”,
+  **FII reached 2/24 🟠; next unit was 3 “Strain, Load, and Torque Measurement”,
   PDF pp.39–58 / printed pp.19–38.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 3, 2026-12-02
+- Published `bc4c81ae`: “Strain, Load, and Torque Measurement”, **PDF pp.39–58 =
+  printed pp.19–38** (`PAGES_SRC = 20`), offset **printed = PDF − 20**. PDF p.39
+  is the chapter opener carrying chapter number 3.
+- New files: `work/fii_ch03_survey.md`, `work/fii_ch03_text.txt`,
+  `build/fiifig03.py` (14 bilingual vector figures), `build/fii_ch03.py` and
+  `work/qa_fii_unit03.py`. Registration added the Unit 3 slug to
+  `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved the
+  `books_site.py` badge to `("progress", 24, 3)`. All built FII units were
+  regenerated so Unit 2 now links forward to Unit 3.
+- Content: 9 learning objectives, 31 `h4` (3.1, 3.2, 3.2.1–3.2.8, 3.3,
+  3.3.1–3.3.4, 3.4, 3.5, Appendix, A.1–A.2, 3.6, 3.6.1–3.6.7, 3.6.7.1–3.6.7.2
+  and Problem), 14 XML-valid SVGs, **72 displayed equation groups**, 1 composition
+  table with 8 material rows and 9 `<tr>` including the header, 1 translated
+  problem and 0 references. Figure 3A.1 stays in printed order between Figs. 3.7
+  and 3.8.
+- Fidelity: source quirks were kept from page images and high-resolution crops —
+  the `Wheastone` caption spelling, `Measurement of reaction force is cradled
+  shaft bearing`, `45º`, the cantilever `b²` versus figure `h` inconsistency,
+  `10¹⁶`, `10²⁰ atoms/cm³`, `500 μΩm`, `3.47 mV/V`, `5.2 mV/V`, `5 KHz`,
+  `10 MHz`, `100 to 150 KHz` and all problem values. Appendix denominator
+  `(1+r)[1+(1/r)]` was confirmed from a crop.
+- QA: `python build/reader_fii.py` rebuilt all three built units;
+  `reader_book.py fii`, `books_site.py`, `make_sitemap.py`, `check_links.py`,
+  `work/qa_fii_unit03.py`, `work/qa_fii_unit02.py` and `work/qa_fii_unit01.py`
+  all PASS — broken 0; Unit 3 figs 1–14, 14 valid SVGs, 13 `Figure 3.*` captions
+  plus 1 `Figure 3A.1`, 72 equations, 31 `h4`, 9 goals, 1 table / 9 rows,
+  1 problem, 2 notes, 3/24 progress badge, 8 sitemap entries, 0 CJK / bare `&` /
+  Spanish / VI-in-EN; sitemap 1,414 URLs and 1,399 language siblings.
+- Live: the push to `origin main` succeeded, but outbound deep-URL checking
+  remained blocked by the environment, so live verification is pending.
+  **FII is 3/24 🟠; next unit is 4 “Temperature Sensors”, PDF pp.59–80 /
+  printed pp.39–60.**
