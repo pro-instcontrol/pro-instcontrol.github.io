@@ -1458,6 +1458,7 @@ BOOKS = {
             4: "ch04-temperature-sensors",
             5: "ch05-displacement-measurement",
             6: "ch06-pressure-sensors",
+            7: "ch07-flowmeter",
         },
         "copyright_en": "Original work © 2011 Wiley India Pvt. Ltd.",
         "copyright_vi": "Bản gốc © 2011 Wiley India Pvt. Ltd.",
