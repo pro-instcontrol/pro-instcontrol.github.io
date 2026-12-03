@@ -9746,5 +9746,43 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   Spanish / VI-in-EN; sitemap 1,416 URLs and 1,401 language siblings.
 - Live: the push to `origin main` succeeded, but outbound deep-URL checking
   remained blocked by the environment, so live verification is pending.
-  **FII is 4/24 🟠; next unit is 5 “Displacement Measurement”, PDF pp.81–96 /
+  **FII reached 4/24 🟠; next unit was 5 “Displacement Measurement”, PDF pp.81–96 /
   printed pp.61–76.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 5, 2026-12-02
+- Published `0bbc260a`: “Displacement Measurement”, **PDF pp.81–96 = printed pp.61–76**
+  (`PAGES_SRC = 16`), offset **printed = PDF − 20**. PDF p.81 is the chapter opener
+  carrying chapter number 5.
+- New files: `work/fii_ch05_survey.md`, `work/fii_ch05_text.txt`,
+  `build/fiifig05_common.py`, `build/fiifig05a.py`, `build/fiifig05b.py`,
+  `build/fiifig05.py` (27 bilingual vector figures), `build/fii_ch05.py` and
+  `work/qa_fii_unit05.py`. Registration added the Unit 5 slug to
+  `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved the
+  `books_site.py` badge to `("progress", 24, 5)`. All built FII units were
+  regenerated so Unit 4 now links forward to Unit 5.
+- Content: 3 learning objectives, 12 `h4`, 27 XML-valid SVGs, **24 displayed
+  equation lines**, 0 tables, 3 problems and 0 references. Figures 5.16 and 5.17
+  keep their two printed panels within one numbered figure.
+- Fidelity: page images preserved Eqs. (5.1)–(5.6), `Φ = (π/2) − tan⁻¹ ωτp`,
+  `τp = Lp/Rp`, `ω = 1/τ`, `−20 dB/decade`, `p = xmax/√(2ε)`, `s = p + xmax`,
+  the permittivity constants, the capacitor-microphone transfer functions, all
+  four extreme-condition bullets and all problem values. Text-layer `∈` was
+  corrected to ε, εo and εr; `106 Ω` was read from the page image as 10<sup>6</sup> Ω.
+  Source wording such as `in between`, `will never be a zero`, `in series
+  opposition`, `on the either side` and `then do single capacitor types` was
+  retained in English.
+- QA: `python build/reader_fii.py` rebuilt all five built units;
+  `reader_book.py fii`, `books_site.py`, `make_sitemap.py`, `check_links.py`,
+  and QA gates for Units 1–5 all PASS — broken 0; Unit 5 figs 1–27, 27 valid
+  SVGs, 27 captions, 24 equations, 12 `h4`, 3 goals, 3 problems, 2 notes,
+  5/24 progress badge, 8 sitemap entries, 0 CJK / bare `&` / Spanish / VI-in-EN;
+  sitemap 1,418 URLs and 1,403 language siblings. Full EN/VI pages and the figure
+  sheet were visually checked via local HTTP server.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 4
+  build; both returned HTTP 200 after one propagation check. Live pages contain
+  27 unique `fig-N` figures with localized captions, both TOCs list Unit 5,
+  catalog badges show `5 of 24` / `5/24`, and the live sitemap has 2 `<loc>`
+  entries plus 6 hreflang alternates for Unit 5. The only live bare ampersands
+  are the two pre-existing Google Fonts URL separators in the shell.
+  **FII is 5/24 🟠; next unit is 6 “Pressure Sensors”, PDF pp.97–110 /
+  printed pp.77–90.**
