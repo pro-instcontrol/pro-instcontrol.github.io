@@ -9870,3 +9870,46 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   the two pre-existing Google Fonts URL separators in the shell.
   **FII is 7/24 🟠; next unit is 8 “Flapper–Nozzle System”, PDF pp.145–154 /
   printed pp.125–134.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 8, 2026-12-02
+- Published `53908af8`: “Flapper-Nozzle System”, **PDF pp.145–154 = printed
+  pp.125–134** (`PAGES_SRC = 10`), offset **printed = PDF − 20**. PDF p.145 is the
+  chapter opener carrying chapter number 8.
+- Source extraction: as for Unit 7, the PDF on `D:` is outside the Python sandbox,
+  so `work/fii_ch08_text.txt` was derived from `work/fii_raw.txt`.
+  `work/fii_ch08_survey.md` records the structure. No page renders were available;
+  figures and equations were reconstructed from the text layer and figure labels.
+- New files: `build/fii_ch08_data.py` (5 objectives, 17 equations, bilingual notes),
+  `build/fii_ch08.py`, vector figures `build/fiifig08_common.py` and
+  `build/fiifig08.py` (13 figures), and QA gate `work/qa_fii_unit08.py`.
+  Registration added the Unit 8 slug to `fii_common.SLUGS`, its `done` entry in
+  `reader_book.py`, and moved the `books_site.py` badge to
+  `("progress", 24, 8)`. All built FII units were regenerated so Unit 7 links
+  forward to Unit 8.
+- Content: 5 learning objectives, 9 `h4`, 13 XML-valid SVGs, **17 displayed
+  equation lines**, 0 tables, 0 problems and 0 references. The scrambled opener
+  was restored to printed order and the garbled (8.1)–(8.2) notation was
+  reconstructed from the surviving operands and figure labels.
+- Fidelity: printed quirks preserved in English include `discharge co-efficient`,
+  `Slop = Knx`, `from a electronic controller`, `pressure indication in pressure
+  gauge g2`, `nullifies the benefits` and `23 to 115 psi`. All printed numerical
+  data (nozzle 0.8 mm, orifice 0.4 mm, K = 8000 psi/inch, Pn bounds, I/P ranges,
+  bender voltage and minimum nozzle opening) were retained.
+- QA: `python build/reader_fii.py` rebuilt all eight built units; `reader_book.py
+  fii`, `books_site.py`, `make_sitemap.py`, `check_links.py`, and QA gates for
+  Units 1–8 all PASS — broken 0; Unit 8 figs 1–13, 13 valid SVGs, 13 captions,
+  17 equations, 9 `h4`, 5 goals, 2 notes, 8/24 progress badge, 8 sitemap
+  entries, 0 CJK / bare `&` / Spanish / VI-in-EN; sitemap 1,424 URLs and 1,409
+  language siblings. The Unit 7 gate was made progress-neutral because the
+  catalog badge advanced to 8/24. Full EN/VI pages and the figure sheet were
+  visually checked via local HTTP server screenshots.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 7
+  build; both returned HTTP 200 after one propagation check. Live EN/VI pages
+  contain 13 unique `fig-N` figures with localized captions, 17 equations, 9
+  `h4`, 0 CJK, 0 Spanish guard hits and 0 Vietnamese leakage into English prose.
+  Both TOCs list Unit 8, catalog badges show `8 of 24` / `8/24`, and the live
+  sitemap has 2 `<loc>` entries plus 6 hreflang alternates for Unit 8. The only
+  live bare ampersands are the two pre-existing Google Fonts URL separators in
+  the shell.
+  **FII is 8/24 🟠; next unit is 9 “Signal Conditioning Circuits”, PDF
+  pp.155–180 / printed pp.135–160.**
