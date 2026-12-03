@@ -10107,3 +10107,31 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   figures, 31 equations, TOC rows, `15 of 24` / `15/24` catalog badges and 8
   live sitemap entries. **FII is 15/24 🟠; next unit is 16 “Gas
   Chromatography”, PDF pp.249–254 / printed pp.229–234.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 16, 2026-12-03
+- Published `ff3552c0`: “Gas Chromatography”, **PDF pp.249–254 =
+  printed pp.229–234** (`PAGES_SRC = 6`), offset **printed = PDF − 20**. PDF
+  p.249 is the chapter opener; Chapter 17 starts at PDF p.255 / printed p.235.
+- New files: `build/fiifig16.py`, `build/fii_ch16a/b.py`,
+  `build/fii_ch16_data.py`, `build/fii_ch16.py`, and QA gates
+  `work/qa_fii_fig16.py` / `work/qa_fii_unit16.py`. Registration updated in
+  `fii_common.py`, `reader_book.py` and `books_site.py` (badge 16/24); all
+  built FII units regenerated for forward navigation.
+- Content: 6 objectives, 12 `h4`, 3 vector figures, 4 displayed equation lines
+  with no numbers, 0 tables/problems/refs. Page images corrected the OCR-only
+  “stationery phase” to printed `stationary phase`. Preserved `pressurised`,
+  `ionisation`, `co-efficient`, `gas–solid`, `Gas–liquid`, `Diatomaceous
+  Earth`, `equipments`, `competitors products`, `delectability`,
+  `quantisation`, `1.6–9.5 mm`, `50–150 m`, `0.25 mm`, `1 micron`,
+  `1–10 μl`, `0.5–10 ml`, `20 μl`, `20%`, `K′`, `tR`, `tM` and `α`.
+- QA: `reader_fii.py` rebuilt all sixteen built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py`, `qa_fii_fig16.py` and
+  `qa_fii_unit16.py` all PASS — broken 0; Unit 16 figs 1–3, 3 localized
+  captions, 4 equations, no equation numbers, 12 `h4`, 6 goals, 16/24 badge,
+  8 sitemap entries, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN;
+  sitemap 1,440 URLs and 1,425 language siblings.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 15
+  build; after propagation both returned HTTP 200 with 3 correctly captioned
+  figures, 4 equations, TOC rows, `16 of 24` / `16/24` catalog badges and 8
+  live sitemap entries. **FII is 16/24 🟠; next unit is 17 “Pollution
+  Measurement”, PDF pp.255–260 / printed pp.235–240.**

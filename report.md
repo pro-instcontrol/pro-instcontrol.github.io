@@ -3406,4 +3406,42 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   live sitemap entries. **FII is 15/24 🟠; next unit is 16 “Gas
   Chromatography”, PDF pp.249–254 / printed pp.229–234.**
 
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 16, 2026-12-03
+- Published `ff3552c0`: “Gas Chromatography”, **PDF pp.249–254 =
+  printed pp.229–234** (`PAGES_SRC = 6`), offset **printed = PDF − 20**. PDF
+  p.249 is the chapter opener carrying chapter number 16; Chapter 17 starts at
+  PDF p.255 / printed p.235.
+- New files: `build/fiifig16.py`, prose modules `build/fii_ch16a.py` /
+  `fii_ch16b.py`, shared data `build/fii_ch16_data.py`, integrator
+  `build/fii_ch16.py`, and QA gates `work/qa_fii_fig16.py` /
+  `work/qa_fii_unit16.py`. Registration added the Unit 16 slug to
+  `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved the
+  `books_site.py` badge to `("progress", 24, 16)`. All built FII units were
+  regenerated so Unit 15 links forward to Unit 16.
+- Content: 6 learning objectives, 12 `h4`, 3 vector figures, **4 displayed
+  equation lines**, all unnumbered (partition co-efficient, speed inequality,
+  retention factor and selectivity factor), 0 tables, 0 problems and 0
+  references. Coverage runs from column types and injection through detector
+  classification, separation and chromatogram behaviour, quantitative peak
+  analysis, and liquid chromatography solvent delivery.
+- Fidelity: page images corrected the OCR-only “stationery phase” to printed
+  `stationary phase`. Retained `pressurised`, `ionisation`, `co-efficient`,
+  `gas–solid`, `Gas–liquid`, `Diatomaceous Earth`, `equipments`,
+  `competitors products`, `delectability`, `quantisation`, the values
+  `1.6–9.5 mm`, `50–150 m`, `0.25 mm`, `1 micron`, `1–10 μl`, `0.5–10 ml`,
+  `20 μl`, `20%`, and the notation `K′`, `t<sub>R</sub>`, `t<sub>M</sub>`
+  and `α`.
+- QA: `python build/reader_fii.py` rebuilt all sixteen built units;
+  `reader_book.py fii`, `books_site.py`, `make_sitemap.py`, `check_links.py`,
+  `work/qa_fii_fig16.py` and `work/qa_fii_unit16.py` all PASS — broken 0;
+  Unit 16 figs 1–3, 3 valid SVGs with localized captions, 4 equations, no
+  equation numbers, 12 `h4`, 6 goals, 0 tables, 16/24 badge, 8 sitemap
+  entries, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN; sitemap
+  1,440 URLs and 1,425 language siblings.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 15
+  build; after propagation both returned HTTP 200 with 3 correctly captioned
+  figures, 4 equations, TOC rows, `16 of 24` / `16/24` catalog badges and 8
+  live sitemap entries. **FII is 16/24 🟠; next unit is 17 “Pollution
+  Measurement”, PDF pp.255–260 / printed pp.235–240.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
