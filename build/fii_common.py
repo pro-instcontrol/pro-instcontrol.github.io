@@ -42,6 +42,7 @@ SLUGS["fii"] = {
     16: "ch16-gas-chromatography",
     17: "ch17-pollution-measurement",
     18: "ch18-smart-sensors",
+    19: "ch19-bibliography",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,

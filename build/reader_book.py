@@ -1470,6 +1470,7 @@ BOOKS = {
             16: "ch16-gas-chromatography",
             17: "ch17-pollution-measurement",
             18: "ch18-smart-sensors",
+            19: "ch19-bibliography",
         },
         "copyright_en": "Original work © 2011 Wiley India Pvt. Ltd.",
         "copyright_vi": "Bản gốc © 2011 Wiley India Pvt. Ltd.",
