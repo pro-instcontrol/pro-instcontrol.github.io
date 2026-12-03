@@ -10200,3 +10200,35 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   figures, 1 equation, TOC rows, `18 of 24` / `18/24 chương` catalog badges
   and 8 live sitemap entries. **FII is 18/24 🟠; next unit is 19
   “Bibliography”, PDF pp.267–268 / printed pp.247–248.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 19, 2026-12-03
+- Published `8453c3e2`: “Bibliography”, **PDF pp.267–268 =
+  printed pp.247–248** (`PAGES_SRC = 2`), offset **printed = PDF − 20**. PDF
+  p.267 carries the heading and entries 1–21; PDF p.268 carries the running
+  header `248 • BIBLIOGRAPHY` and entries 22–35.
+- New files: `build/fii_ch19_data.py`, `build/fii_ch19.py`, and gate
+  `work/qa_fii_unit19.py`. Survey: `work/fii_ch19_brief.md`; rendered pages:
+  `work/fii_unit19_pages/`. No figure supplier because the unit has 0 figures.
+  Registration updated in `fii_common.py`, `reader_book.py` and `books_site.py`
+  (badge 19/24); all built FII units regenerated for forward navigation.
+- Content: 35 numbered references, 0 figures/equations/tables/`h4`/objectives/
+  problems/chapter notes. Entries remain in printed English in both views
+  because they are bibliographic metadata; the Vietnamese view localizes the
+  heading, introduction, notes and copyright line. Book and article titles are
+  italicized. Corrected OCR-only `Mesaurement` to printed `Measurement` in
+  entry 18; preserved printed `Breckenbridge` in entry 32 alongside Chapter
+  18’s `Brekenbridge`, plus `critical component`, `fibre and electro optics`,
+  `O2 tensions`, `in ed. T. K. Ghose, A. K. Fiechter, and N. Blakebrough`,
+  `Thomson Brooks`, `Kogakusha`, `Addison-Wesley Publishing Company`,
+  `R. Ohba (edited)`, `N. Zuech (edited)`, both URLs and escaped ampersands.
+- QA: `reader_fii.py` rebuilt all nineteen built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py` and `qa_fii_unit19.py`
+  all PASS — broken 0; 1 reference list with 35 `<li>`, 0 figures, 0 equations,
+  0 `h4`, 0 tables, 19/24 badge, 8 sitemap entries, 0 CJK / bare `&` / named
+  entities / Spanish / VI-in-EN; sitemap 1,446 URLs and 1,431 language
+  siblings.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 18
+  build; after propagation both returned HTTP 200 with 35 references, TOC
+  rows, `19 of 24` / `19/24 chương` catalog badges and 8 live sitemap entries.
+  **FII is 19/24 🟠; next unit is 20 “Solutions to Problems”, PDF pp.269–314 /
+  printed pp.249–294.**

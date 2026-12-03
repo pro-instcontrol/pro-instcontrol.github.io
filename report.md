@@ -3527,4 +3527,43 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   and 8 live sitemap entries. **FII is 18/24 🟠; next unit is 19
   “Bibliography”, PDF pp.267–268 / printed pp.247–248.**
 
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 19, 2026-12-03
+- Published `8453c3e2`: “Bibliography”, **PDF pp.267–268 =
+  printed pp.247–248** (`PAGES_SRC = 2`), offset **printed = PDF − 20**. PDF
+  p.267 carries the large “Bibliography” heading and entries 1–21; PDF p.268
+  carries the running header `248 • BIBLIOGRAPHY` and entries 22–35. The next
+  editorial unit, “Solutions to Problems”, begins at PDF p.269 / printed p.249.
+- New files: shared data `build/fii_ch19_data.py`, bilingual integrator
+  `build/fii_ch19.py`, and page gate `work/qa_fii_unit19.py`. The authoritative
+  survey is `work/fii_ch19_brief.md`; rendered source pages are in
+  `work/fii_unit19_pages/`. No figure supplier was needed: the unit has zero
+  figures. Registration added the Unit 19 slug to `fii_common.SLUGS`, its
+  `done` entry in `reader_book.py`, and moved the `books_site.py` badge to
+  `("progress", 24, 19)`. All built FII units were regenerated so Unit 18
+  links forward to Unit 19.
+- Content: **35 numbered references**, 0 learning objectives, 0 `h4`, 0
+  figures, 0 equations, 0 tables, 0 problems and 0 chapter-specific notes.
+  Entries remain in printed English in both views because author names,
+  titles, journals, publishers, URLs and years are bibliographic metadata;
+  the Vietnamese view localizes the heading, introduction, key-term note,
+  source note and copyright line. Book and article titles are italicized.
+- Fidelity: corrected the OCR-only `Mesaurement` to the printed `Measurement`
+  in entry 18; preserved the printed `Breckenbridge` in entry 32 alongside
+  Chapter 18’s `Brekenbridge`; retained `critical component`, `fibre and
+  electro optics`, `in ed. T. K. Ghose, A. K. Fiechter, and N. Blakebrough`,
+  `O2 tensions`, `Thomson Brooks`, `Kogakusha`, `Addison-Wesley Publishing
+  Company`, `R. Ohba (edited)`, `N. Zuech (edited)`, both URLs exactly as
+  printed, and every ampersand as `&amp;`.
+- QA: `python build/reader_fii.py` rebuilt all nineteen built units;
+  `reader_book.py fii`, `books_site.py`, `make_sitemap.py`, `check_links.py`
+  and `work/qa_fii_unit19.py` all PASS — broken 0; the unit has 1 reference
+  list with 35 `<li>`, 0 figures, 0 equations, 0 `h4`, 0 tables, 19/24 badge,
+  8 sitemap entries, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN;
+  sitemap 1,446 URLs and 1,431 language siblings.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 18
+  build; after propagation both returned HTTP 200 with 35 references, TOC
+  rows, `19 of 24` / `19/24 chương` catalog badges and 8 live sitemap entries.
+  **FII is 19/24 🟠; next unit is 20 “Solutions to Problems”, PDF pp.269–314 /
+  printed pp.249–294.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
