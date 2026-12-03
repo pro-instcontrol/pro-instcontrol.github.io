@@ -36,6 +36,7 @@ SLUGS["fii"] = {
     10: "ch10-piezoelectric-sensors",
     11: "ch11-ultrasonic-sensors",
     12: "ch12-measurement-of-magnetic-field",
+    13: "ch13-optoelectronic-sensors",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,

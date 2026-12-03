@@ -1464,6 +1464,7 @@ BOOKS = {
             10: "ch10-piezoelectric-sensors",
             11: "ch11-ultrasonic-sensors",
             12: "ch12-measurement-of-magnetic-field",
+            13: "ch13-optoelectronic-sensors",
         },
         "copyright_en": "Original work © 2011 Wiley India Pvt. Ltd.",
         "copyright_vi": "Bản gốc © 2011 Wiley India Pvt. Ltd.",
