@@ -1,18 +1,19 @@
-# HANDOFF — Campaign state 2026-12-02 (FII Unit 5 published — reader advancing)
+# HANDOFF — Campaign state 2026-12-02 (FII Unit 6 published — reader advancing)
 
 **State now (2026-12-02):** all previously queued EN/VI units remain complete 🟢, and the
 newly registered *Fundamentals of Industrial Instrumentation* (`fii`) reader is
-advancing at **5/24 🟠**. All 15 originally registered reader books are complete
+advancing at **6/24 🟠**. All 15 originally registered reader books are complete
 (flagship Book 6 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8,
 IPC `ipc` 8/8, PPIC `ppic` 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden
 `bcv` 1/1), plus McMillan 22/22 🟢, Hydrocarbon Processing 19/19 🟢 and ABOK 39/39 🟢.
-**Pushed chapter HEAD `0bbc260a`** is FII Unit 5 “Displacement Measurement”
-(PDF pp.81–96 = printed pp.61–76, `PAGES_SRC = 16`, offset **printed = PDF − 20**;
-3 learning objectives, 12 `h4`, 27 vector figures, 24 displayed equation lines,
-0 tables, 3 problems, 0 refs). `check_links.py` broken 0; unit QA PASS EN/VI;
-catalog badge `5 of 24` / `5/24`; sitemap 1,418 URLs. Live EN/VI deep URLs returned
-200 after one Pages propagation check; both TOCs list Unit 5 and the live sitemap
-has 8 Unit 5 entries. Prior HEAD `29d980f5` was FII Unit 4 “Temperature Sensors”
+**Pushed chapter HEAD `07790e88`** is FII Unit 6 “Pressure Sensors”
+(PDF pp.97–110 = printed pp.77–90, `PAGES_SRC = 14`, offset **printed = PDF − 20**;
+4 learning objectives, 17 `h4`, 17 vector figures, 21 displayed equation lines,
+0 tables, 2 problems, 0 refs). `check_links.py` broken 0; unit QA PASS EN/VI for
+Units 1–6; catalog badge `6 of 24` / `6/24`; sitemap 1,420 URLs / 1,405 siblings.
+Styled EN/VI pages and the figure sheet passed visual QA. Prior HEAD `0bbc260a` was
+FII Unit 5 “Displacement Measurement” (27 figures, 24 equations, 3 problems); before
+that `29d980f5` was FII Unit 4 “Temperature Sensors”
 (20 vector figures, 50 displayed equations, 4 tables, 5 problems); before that
 `bc4c81ae` was FII Unit 3 “Strain, Load, and Torque Measurement” (14 figures,
 72 displayed equations, 1 table, 1 problem); `3b95a9a0` was FII Unit 2
@@ -24,8 +25,8 @@ Before that `0120517c` completed ABOK at **39/39 🟢** with Unit 39 “Index”
 
 ## Active reader: FII (`fii`)
 - Unit map and source quirks: `work/fii_survey.md`; raw text `work/fii_raw.txt`.
-  Printed p.1 = PDF p.21, so **printed = PDF − 20**. Next is Unit 6
-  “Pressure Sensors”, printed pp.77–90 / PDF pp.97–110.
+  Printed p.1 = PDF p.21, so **printed = PDF − 20**. Next is Unit 7
+  “Flowmeter”, printed pp.91–124 / PDF pp.111–144.
 - Build with `python build/reader_fii.py` (no argument rebuilds every built
   unit and updates forward navigation), then `python build/reader_book.py fii`,
   `python build/books_site.py`, `python build/make_sitemap.py`,
@@ -90,8 +91,8 @@ Business Integration” (8 source pages / printed pp. 333–340, 3 vector
 figures, 0 tables, 6 + 2 refs, 1 author bio); before that `63eae9f8` was Unit
 24 “Industrial Networks” (19 source pages / printed pp. 313–331, 13 vector
 figures, 3 tables, 8 refs, 2 author bios).
-**Next unit:** FII Unit 6 “Pressure Sensors”, PDF pp.97–110 / printed pp.77–90.
-All previously queued books are complete; `fii` is the active reader at 5/24.
+**Next unit:** FII Unit 7 “Flowmeter”, PDF pp.111–144 / printed pp.91–124.
+All previously queued books are complete; `fii` is the active reader at 6/24.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).
 Before that `fcea673e` was ABOK Unit 8 “Discrete input/output devices and general
@@ -580,7 +581,7 @@ Information Systems* (215 pp, refinery I&C) — see `report.md`/handoff note.
 and Emerson Chapters 2–15 do one by one" — the Emerson leg is **complete at 15/15**; Book 8 is
 complete at 8/8 (Ch.2–8 done), Baumann at 32/32 (Ch.2–32 done), PPIC at 11/11 (Ch.1–11 done) and
 IPC at 8/8 (Ch.1–8 done). Both formerly located-but-unregistered candidates are now
-registered: *Fundamentals of Industrial Instrumentation* (348 pp, `fii` at 5/24) and
+registered: *Fundamentals of Industrial Instrumentation* (348 pp, `fii` at 6/24) and
 *A Guide to the Automation Body of Knowledge*, 2nd ed. (511 pp, `abok` 39/39).
 
 ---

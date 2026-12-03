@@ -9786,3 +9786,43 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   are the two pre-existing Google Fonts URL separators in the shell.
   **FII is 5/24 🟠; next unit is 6 “Pressure Sensors”, PDF pp.97–110 /
   printed pp.77–90.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 6, 2026-12-02
+- Published `07790e88`: “Pressure Sensors”, **PDF pp.97–110 = printed pp.77–90**
+  (`PAGES_SRC = 14`), offset **printed = PDF − 20**. PDF p.97 is the chapter opener
+  carrying chapter number 6.
+- New files: `work/fii_ch06_text.txt`, `work/fii_ch06_survey.md`, rendered page images
+  `work/fii6_pages/p097.png`–`p110.png`, `build/fiifig06_common.py`,
+  `build/fiifig06a.py`, `build/fiifig06b.py`, `build/fiifig06.py` (17 bilingual vector
+  figures), `build/fii_ch06.py` and `work/qa_fii_unit06.py`. Registration added the
+  Unit 6 slug to `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved
+  the `books_site.py` badge to `("progress", 24, 6)`. All built FII units were
+  regenerated so Unit 5 links forward to Unit 6.
+- Content: 4 learning objectives, 17 `h4`, 17 XML-valid SVGs, **21 displayed
+  equation lines**, 0 tables, 2 problems and 0 references. Figure 6.17 closes
+  Problem 1; Figure 6.16 is the Knudsen gauge schematic.
+- Fidelity: page images preserved Eqs. (6.1)–(6.9), the diaphragm stress/deflection
+  and natural-frequency relations, the McLeod pressure equations, the Pirani bridge
+  and sensitivity relation, the ionisation relation
+  `pᵢ = KF/[√(Tf/Tv) − 1]` and the Knudsen force relation, plus all printed unit
+  conversions and problem values. Text-layer `∈` was corrected to ε, εᵣ and εₜ.
+  Source wording such as `deflector`, `upto`, `as well as large output`,
+  `Unlike other transducer`, `Gauge is not independent of ambient temperature
+  change` and `non linearity` was retained in English.
+- QA: `python build/reader_fii.py` rebuilt all six built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py`, and QA gates for Units 1–6
+  all PASS — broken 0; Unit 6 figs 1–17, 17 valid SVGs, 17 captions, 21 equations,
+  17 `h4`, 4 goals, 2 problems, 2 notes, 6/24 progress badge, 8 sitemap entries,
+  0 CJK / bare `&` / Spanish / VI-in-EN; sitemap 1,420 URLs and 1,405 language
+  siblings. The Unit 5 gate was made progress-neutral because the catalog badge
+  advanced to 6/24. Full EN/VI pages were visually checked via local HTTP server;
+  the figure sheet was checked separately.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 5 build;
+  both returned HTTP 200 after one propagation check. Live EN/VI pages contain
+  17 unique `fig-N` figures with localized captions, 21 equations, 17 `h4`, 0 CJK,
+  0 Spanish guard hits and 0 Vietnamese leakage into English prose. Both TOCs list
+  Unit 6, catalog badges show `6 of 24` / `6/24`, and the live sitemap has 2 `<loc>`
+  entries plus 6 hreflang alternates for Unit 6. The only live bare ampersands are
+  the two pre-existing Google Fonts URL separators in the shell.
+  **FII is 6/24 🟠; next unit is 7 “Flowmeter”, PDF pp.111–144 /
+  printed pp.91–124.**

@@ -5,16 +5,16 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-02):** *Fundamentals of Industrial Instrumentation* Unit 5
-“Displacement Measurement” (`0bbc260a`) was pushed at **5/24 🟠**. The unit covers
-**PDF pp.81–96 = printed pp.61–76**, `PAGES_SRC = 16`, with offset
-**printed = PDF − 20**. Content: 3 learning objectives, 12 `h4`, 27 vector figures,
-24 displayed equation lines, 0 tables, 3 problems and 0 references.
-`check_links.py` broken 0; unit QA PASS EN/VI; `sitemap.xml` has 1,418 URLs with
-1,403 language siblings. Live EN/VI deep URLs returned 200 after one Pages propagation
-check; both TOCs list Unit 5, catalog badges show `5 of 24` / `5/24`, and the sitemap
-contains 8 Unit 5 entries.
-Prior publication (2026-12-02): FII Unit 4 “Temperature Sensors” (`29d980f5`)
+**Latest publication (2026-12-02):** *Fundamentals of Industrial Instrumentation* Unit 6
+“Pressure Sensors” (`07790e88`) was pushed at **6/24 🟠**. The unit covers
+**PDF pp.97–110 = printed pp.77–90**, `PAGES_SRC = 14`, with offset
+**printed = PDF − 20**. Content: 4 learning objectives, 17 `h4`, 17 vector figures,
+21 displayed equation lines, 0 tables, 2 problems and 0 references.
+`check_links.py` broken 0; unit QA PASS EN/VI for Units 1–6; `sitemap.xml` has 1,420 URLs
+with 1,405 language siblings. Full styled EN/VI pages and the figure sheet passed visual QA.
+Prior publication (2026-12-02): FII Unit 5 “Displacement Measurement” (`0bbc260a`)
+at **5/24 🟠** (PDF pp.81–96 = printed pp.61–76, 3 goals, 12 `h4`, 27 figures,
+24 equations, 3 problems). Before that: FII Unit 4 “Temperature Sensors” (`29d980f5`)
 at **4/24 🟠** (PDF pp.59–80 = printed pp.39–60, 20 figures, 50 displayed
 equations, 4 tables, 5 problems). Before that: FII Unit 3 “Strain, Load, and Torque
 Measurement” (`bc4c81ae`) at **3/24 🟠** (14 figures, 72 displayed equations,
@@ -34,7 +34,7 @@ printed typo `fevelopment 404`, TOC rows, EN `Fully translated · 39 of 39` and 
 `Đã dịch đầy đủ · 39/39` catalog badges, and 8 sitemap entries.
 Prior HEAD `665c1170` was Unit 38 “Appendix A: Control Equipment Structure”
 (13 source pages, 14 vector figures, 15 `h4`, 3 refs; offset printed = PDF − 16).
-**Next unit:** FII Unit 6 “Pressure Sensors”, PDF pp.97–110 / printed pp.77–90.
+**Next unit:** FII Unit 7 “Flowmeter”, PDF pp.111–144 / printed pp.91–124.
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
