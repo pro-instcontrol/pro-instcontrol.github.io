@@ -29,6 +29,7 @@ SLUGS["fii"] = {
     3: "ch03-strain-load-and-torque-measurement",
     4: "ch04-temperature-sensors",
     5: "ch05-displacement-measurement",
+    6: "ch06-pressure-sensors",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
