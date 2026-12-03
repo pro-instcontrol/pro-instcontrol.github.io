@@ -9582,5 +9582,38 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   TOC rows, EN `38 of 39` and VI `38/39` badges, and 8 sitemap entries.
   A recheck after the next Pages build confirmed `870b3d8c` in the live VI
   page (`thưởng ISA Eagle` and `giải thưởng Donald P. Eckman`).
-  **ABOK is 38/39 🟠; next unit is 39 “Index”, PDF pp.476–498 / printed
-  p.497 onward (survey exact span before writing).**
+  **ABOK was 38/39 🟠; next unit was 39 “Index”, PDF pp.476–498 / printed
+  p.497 onward.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 39, 2026-12-02
+- Published `0120517c`: “Index”, **PDF pp.476–498 = printed pp.497–519**
+  (`PAGES_SRC = 23`), with offset **printed = PDF + 21**. The PDF physically
+  stores the Index before Appendix A; the printed TOC places the appendix
+  first. Only PDF pp.476–498 are used.
+- Source docs `work/abok_ch39_survey.md`, `abok_ch39_writer_contract.md`,
+  `abok_ch39_text.txt` and page renders `work/abok_p476.png`–`abok_p498.png`
+  were produced centrally. A reusable `build/abok_idx39_common.py` renderer
+  takes `(printed_page, rows)` data; five writer modules
+  `build/abok_ch39a.py`–`abok_ch39e.py` carry the index, assembled by
+  `build/abok_ch39.py`.
+- Content: **1,004 bilingual index entries** (175 + 177 + 224 + 262 + 166)
+  in 23 printed-page paragraphs; 0 highlights, 0 figures, 0 HTML tables,
+  0 equations, 0 footnotes and 0 references. Three-point registration added
+  `SLUGS["abok"][39] = "ch39-index"`, `done[39]`, and the catalog badge was
+  changed from `("progress", 39, 38)` to `("full", 39, 39)`.
+- Fidelity: entry order, subentries, page links and printed dash styles kept;
+  standards, acronyms, registered marks and `(P&ID)` / `(P&IDs)` forms kept;
+  printed typo `fevelopment 404` retained on printed p.516. A text-layer
+  artifact `communications hardware` on printed p.498 was removed after the
+  page render confirmed the printed page ends at `benefits 441`.
+- QA: `work/qa_abok_unit39.py` PASS EN/VI — 23 `Printed p.` / `Trang in`
+  headings, all 1,004 English and Vietnamese term/link pairs present,
+  0 figures/tables/equations/references, 2 notes, 0 CJK / bare `&` /
+  Spanish / VI-in-EN, nav to Unit 38, 39/39 full badge, 8 sitemap entries.
+  `check_links.py` broken 0; sitemap 1,404 URLs, 1,389 with language siblings;
+  39 TOC rows all done.
+- Live: raw GitHub confirmed both pages at `0120517c`; deep URLs initially
+  404 while Pages served Unit 38, then both HTTP 200 with cache-busting. Live
+  pages show `Printed p. 497` / `Trang in 497`, `fevelopment 404`, TOC rows,
+  EN `Fully translated · 39 of 39` and VI `Đã dịch đầy đủ · 39/39` badges,
+  and 8 sitemap entries. **ABOK is 39/39 🟢; all queued work is complete.**

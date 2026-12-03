@@ -1,21 +1,19 @@
-# HANDOFF — Campaign state 2026-12-02 (ABOK Unit 38 published)
+# HANDOFF — Campaign state 2026-12-02 (ABOK Unit 39 published — campaign complete)
 
-**State now (2026-12-02):** all 15 previously registered reader books complete 🟢 (see `report.md`; flagship Book 6
-*Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic`
-11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1), plus the McMillan
-reader **complete at 22/22 🟢** and the Hydrocarbon Processing reader **complete at 19/19 🟢**
-(final unit `1559e9de`). **Pushed chapter HEAD `870b3d8c`** (`ecdfd9ea` publication + bio fix) is the new
-*Automation Body of Knowledge* reader, **Unit 38 at 38/39 🟠**
-(“Appendix A: Control Equipment Structure” by Sam Herb: 13 source pages /
-printed pp. 483–495, A.1–A.13 + Standards + author bio = 15 `h4`,
-10 highlights, 14 vector figures, 0 tables/equations/footnotes, 3 refs
-plus 2 standards entries; offset **printed = PDF − 16**; PDF stores the
-appendix after the Index and printed p.496 is absent). Deep EN/VI URLs initially 404 while Pages served the Unit 37 build, then
-both HTTP 200 after propagation; live pages show 14 figures / 15 `h4` /
-3 refs, TOC rows, EN `38 of 39` / VI `38/39` badges and 8 sitemap entries.
-Prior HEAD `1afba2c4` was Unit 37 “Interpersonal Skills”
-(10 source pages / printed pp. 473–482, 21 `h4`, 1 vector figure,
-17 highlights, 15 refs; offset printed = PDF + 15).
+**State now (2026-12-02):** every queued EN/VI unit is complete 🟢. All 15 originally registered
+reader books are complete (flagship Book 6 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15,
+IIH `iih` 8/8, IPC `ipc` 8/8, PPIC `ppic` 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden
+`bcv` 1/1), plus McMillan 22/22 🟢 and Hydrocarbon Processing 19/19 🟢. **Pushed chapter HEAD
+`0120517c`** completes the *Automation Body of Knowledge* reader at **39/39 🟢** with Unit 39
+“Index” (PDF pp.476–498 = printed pp.497–519, `PAGES_SRC = 23`, offset **printed = PDF + 21**;
+PDF stores the Index before Appendix A, while the printed TOC places the appendix first).
+Content: 1,004 bilingual index entries in 23 printed-page paragraphs, 0 figures/tables/equations/
+footnotes/references; printed typo `fevelopment 404` retained. Deep EN/VI URLs initially returned
+404 while Pages served Unit 38, then both HTTP 200 with cache-busting. Live pages show TOC rows,
+EN `Fully translated · 39 of 39` / VI `Đã dịch đầy đủ · 39/39` badges and 8 sitemap entries.
+Prior HEAD `665c1170` was Unit 38 “Appendix A: Control Equipment Structure”
+(13 source pages / printed pp.483–495, 14 vector figures, 15 `h4`, 3 refs; offset printed = PDF − 16).
+Before that `870b3d8c` was the Unit 38 bio spacing fix, and `ecdfd9ea` the Unit 38 publication.
 Before that `51aead4e` was Unit 36 “Project Management and Execution”
 (18 source pages / printed pp. 455–472, 25 `h4`, 6 vector figures,
 1 table / 18 `<tr>`, 7 footnotes, 5 refs; offset printed = PDF + 15).
@@ -60,9 +58,7 @@ Business Integration” (8 source pages / printed pp. 333–340, 3 vector
 figures, 0 tables, 6 + 2 refs, 1 author bio); before that `63eae9f8` was Unit
 24 “Industrial Networks” (19 source pages / printed pp. 313–331, 13 vector
 figures, 3 tables, 8 refs, 2 author bios).
-**Next unit: 39 “Index”, PDF pp. 476–498 / printed p. 497 onward (survey exact
-span before writing).**
-All other registered books are complete.
+**No further units are queued.** All registered books are complete.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).
 Before that `fcea673e` was ABOK Unit 8 “Discrete input/output devices and general

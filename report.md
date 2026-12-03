@@ -5,20 +5,20 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 38
-“Appendix A: Control Equipment Structure” by Sam Herb (`ecdfd9ea`, bio fix `870b3d8c`) was pushed at
-**38/39 🟠** — 13 source pages / printed pp. 483–495, offset **printed = PDF − 16**;
-the PDF physically stores the appendix after the Index and printed p.496 is
-absent. Content: 10 highlights, 15 `h4` (A.1–A.13 + Standards + author bio),
-14 vector figures, 0 tables, 0 equations, 0 footnotes, 3 numbered refs plus
-2 standards entries. Deep EN/VI URLs initially 404 while Pages still served the Unit 37 build,
-then both HTTP 200 after propagation; live pages show 14 figures /
-15 `h4` / 3 refs, TOC rows, EN `38 of 39` and VI `38/39` catalog badges,
-and 8 sitemap entries.
-Prior HEAD `1afba2c4` was Unit 37 “Interpersonal Skills” at 37/39 (10 source
-pages, 1 vector figure, 15 refs; offset printed = PDF + 15).
-**Next unit: 39 “Index”, PDF pp. 476–498 / printed p. 497 onward (survey exact
-span before writing).**
+**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 39
+“Index” (`0120517c`) was pushed at **39/39 🟢**, completing the ABOK reader and the entire
+queued EN/VI campaign. The unit covers **PDF pp.476–498 = printed pp.497–519**, `PAGES_SRC = 23`,
+with offset **printed = PDF + 21**; the PDF stores the Index before Appendix A while the printed
+TOC places the appendix first. Content: 0 highlights, 0 figures, 0 HTML tables,
+0 equations, 0 footnotes and 0 references; **1,004 bilingual index entries** are grouped into
+23 printed-page paragraphs, preserving every term, subentry, printed page number and dash style.
+Deep EN/VI URLs initially returned 404 while Pages served the Unit 38 build, then both returned
+HTTP 200 with cache-busting. Live pages show `Printed p. 497` / `Trang in 497`, the retained
+printed typo `fevelopment 404`, TOC rows, EN `Fully translated · 39 of 39` and VI
+`Đã dịch đầy đủ · 39/39` catalog badges, and 8 sitemap entries.
+Prior HEAD `665c1170` was Unit 38 “Appendix A: Control Equipment Structure”
+(13 source pages, 14 vector figures, 15 `h4`, 3 refs; offset printed = PDF − 16).
+**No further units are queued.**
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -2940,5 +2940,34 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   rows 34.
   **Next unit: 35 “Automation Benefits and Project Justifications”;
   survey PDF p.427 / printed p.441 onward before writing.**
+
+## Book 16 (A Guide to the Automation Body of Knowledge) — Unit 39, 2026-12-02
+- Published `0120517c`: the complete book Index, **PDF pp.476–498 = printed
+  pp.497–519** (`PAGES_SRC = 23`), with offset **printed = PDF + 21**. The PDF
+  physically stores the Index before Appendix A; the printed TOC places
+  Appendix A first. Units 35–38 are recorded in `HANDOFF.md` and
+  `TRANSLATION-STATUS.md`.
+- New files: `work/abok_ch39_survey.md`, `abok_ch39_writer_contract.md`,
+  `abok_ch39_text.txt`, page renders `abok_p476.png`–`abok_p498.png`,
+  `build/abok_idx39_common.py`, five writer modules `abok_ch39a.py`–`e.py`,
+  shell `abok_ch39.py`, `work/qa_abok_unit39.py` and
+  `work/check_abok39_terms.py`.
+- Content: 1,004 bilingual index entries across 23 printed-page paragraphs;
+  0 figures, 0 HTML tables, 0 equations, 0 footnotes, 0 references. Three-point
+  registration added `ch39-index`; catalog badge flipped to `full` 39/39.
+- Fidelity: all entry order, subentries, page numbers and printed dash styles
+  retained; printed typo `fevelopment 404` kept on printed p.516; standards,
+  acronyms, registered marks and `(P&ID)` / `(P&IDs)` forms preserved. One
+  text-layer artifact (`communications hardware`) was removed after the page
+  render confirmed it was absent.
+- QA: `work/qa_abok_unit39.py` PASS EN/VI — 23 page headings, 1,004/1,004
+  English and Vietnamese entries present, 0 CJK / bare `&` / Spanish /
+  VI-in-EN, 39 TOC rows all done, 8 sitemap entries. `check_links.py` broken 0;
+  sitemap 1,404 URLs, 1,389 with language siblings.
+- Live: deep URLs initially 404 while Pages served Unit 38, then both HTTP 200
+  after propagation; live EN/VI pages show `Printed p. 497` / `Trang in 497`,
+  `fevelopment 404`, TOC rows, EN `Fully translated · 39 of 39` and VI
+  `Đã dịch đầy đủ · 39/39` badges. **ABOK is 39/39 🟢 and the whole campaign
+  is complete; no further units are queued.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
