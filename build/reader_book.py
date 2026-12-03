@@ -1456,6 +1456,7 @@ BOOKS = {
             2: "ch02-dynamic-characteristics",
             3: "ch03-strain-load-and-torque-measurement",
             4: "ch04-temperature-sensors",
+            5: "ch05-displacement-measurement",
         },
         "copyright_en": "Original work © 2011 Wiley India Pvt. Ltd.",
         "copyright_vi": "Bản gốc © 2011 Wiley India Pvt. Ltd.",

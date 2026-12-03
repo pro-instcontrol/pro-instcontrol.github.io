@@ -590,6 +590,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch04-temperature-sensors/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch05-displacement-measurement/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch05-displacement-measurement/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch05-displacement-measurement/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch05-displacement-measurement/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/"/>
@@ -4857,6 +4863,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch04-temperature-sensors/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch04-temperature-sensors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch04-temperature-sensors/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch05-displacement-measurement/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch05-displacement-measurement/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch05-displacement-measurement/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch05-displacement-measurement/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/</loc>
