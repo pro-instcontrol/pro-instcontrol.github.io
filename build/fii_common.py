@@ -1,0 +1,35 @@
+# -*- coding: utf-8 -*-
+"""Page shell for the Wiley India Fundamentals of Industrial Instrumentation reader.
+
+The 348-page 2011 textbook is presented as 24 editorial units: 18 numbered
+chapters, Bibliography, Solutions, Objective Questions, two Appendices and the
+Index. Only translated units are registered for navigation.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+import bolton_common as _B  # noqa: E402
+from reader_book import BOOKS  # noqa: E402
+
+ROOT = _B.ROOT
+BOOK = _B.BOOK
+SLUGS = _B.SLUGS
+
+BOOK["fii"] = {
+    "spec": BOOKS["fii"],
+    "base": "/books/read/fundamentals-industrial-instrumentation/",
+    "base_vi": "/vi/books/read/fundamentals-industrial-instrumentation/",
+}
+
+SLUGS["fii"] = {
+    1: "ch01-introduction",
+}
+
+(p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
+ nav, page, write, build) = (
+    _B.p, _B.lead, _B.h2, _B.h3, _B.h4, _B.eq, _B.quote, _B.ul, _B.ol,
+    _B.note, _B.refs, _B.table, _B.fig, _B.keyterms, _B.nav, _B.page,
+    _B.write, _B.build,
+)

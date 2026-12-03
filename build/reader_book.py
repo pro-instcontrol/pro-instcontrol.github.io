@@ -1411,6 +1411,74 @@ BOOKS = {
                     "trang PDF − 11; lời nói đầu in xv–xvii tại PDF trang 3–5. Hình được dựng "
                     "lại dạng vector đơn giản hóa, giữ nhãn và lời ghi nguồn của bản gốc."),
     },
+    "fii": {
+        "slug": "fundamentals-industrial-instrumentation",
+        "title_en": "Fundamentals of Industrial Instrumentation",
+        "title_vi": "Cơ bản về Thiết bị đo Công nghiệp",
+        "byline_en": "Dr. Alok Barua · Wiley India, 2011",
+        "byline_vi": "TS. Alok Barua · Wiley India, 2011",
+        "pages": 348,
+        "files": 1,
+        "first_en": ("ch01-introduction", "Introduction"),
+        "first_vi": ("ch01-introduction", "Giới thiệu"),
+        "chapters": {
+            1: ("Introduction", "Giới thiệu"),
+            2: ("Dynamic Characteristics", "Đặc tính động"),
+            3: ("Strain, Load, and Torque Measurement",
+                "Đo biến dạng, tải trọng và mô-men xoắn"),
+            4: ("Temperature Sensors", "Cảm biến nhiệt độ"),
+            5: ("Displacement Measurement", "Đo dịch chuyển"),
+            6: ("Pressure Sensors", "Cảm biến áp suất"),
+            7: ("Flowmeter", "Đồng hồ đo lưu lượng"),
+            8: ("Flapper–Nozzle System", "Hệ thống cánh–vòi phun"),
+            9: ("Signal Conditioning Circuits", "Mạch điều hòa tín hiệu"),
+            10: ("Piezoelectric Sensors", "Cảm biến áp điện"),
+            11: ("Ultrasonic Sensors", "Cảm biến siêu âm"),
+            12: ("Measurement of Magnetic Field", "Đo trường từ"),
+            13: ("Optoelectronic Sensors", "Cảm biến quang điện tử"),
+            14: ("pH and Viscosity Measurement", "Đo pH và độ nhớt"),
+            15: ("Dissolved Oxygen Sensors", "Cảm biến oxy hòa tan"),
+            16: ("Gas Chromatography", "Sắc ký khí"),
+            17: ("Pollution Measurement", "Đo ô nhiễm"),
+            18: ("Smart Sensors", "Cảm biến thông minh"),
+            19: ("Bibliography", "Tài liệu tham khảo"),
+            20: ("Solutions to Problems", "Lời giải bài tập"),
+            21: ("Objective Type Questions and Answers",
+                 "Câu hỏi trắc nghiệm và đáp án"),
+            22: ("Appendix I: Tables for Orifice Meter and Venturimeter",
+                 "Phụ lục I: Bảng cho đồng hồ orifice và venturi"),
+            23: ("Appendix II: Thermocouple Tables",
+                 "Phụ lục II: Bảng nhiệt kế nhiệt điện"),
+            24: ("Index", "Chỉ mục"),
+        },
+        "done": {
+            1: "ch01-introduction",
+        },
+        "copyright_en": "Original work © 2011 Wiley India Pvt. Ltd.",
+        "copyright_vi": "Bản gốc © 2011 Wiley India Pvt. Ltd.",
+        "lede_en": ("Alok Barua's Wiley India textbook introduces industrial instrumentation "
+                    "devices, static and dynamic characteristics, measurement chains and "
+                    "signal conditioning across 18 chapters and six back-matter units."),
+        "lede_vi": ("Giáo trình Wiley India của Alok Barua giới thiệu thiết bị đo công nghiệp, "
+                    "đặc tính tĩnh và động, chuỗi đo và điều hòa tín hiệu qua 18 chương cùng "
+                    "sáu đơn vị phần cuối sách."),
+        "lede_done_en": ("All 24 units of Fundamentals of Industrial Instrumentation are "
+                         "translated in English and Vietnamese, with every figure redrawn "
+                         "as a vector."),
+        "lede_done_vi": ("Toàn bộ 24 đơn vị của Cơ bản về Thiết bị đo Công nghiệp đã được "
+                         "dịch sang tiếng Anh và tiếng Việt, với mọi hình được vẽ lại dạng "
+                         "vector."),
+        "policy_en": ("<b>About this copy.</b> The source PDF is held in the local library "
+                      "catalogue and is not republished here; this is the online contents map "
+                      "with links to units that have a bilingual translation."),
+        "policy_vi": ("<b>Cách đọc bản dịch.</b> Tệp PDF nguồn được lưu trong thư viện cục bộ và "
+                      "không được đăng lại tại đây; đây là bản đồ mục lục trực tuyến với liên "
+                      "kết tới các đơn vị đã có bản dịch song ngữ."),
+        "note_en": ("Printed p.1 starts at PDF p.21, so printed page = PDF page − 20. "
+                    "Figures are simplified vector redrawings, retaining source labels."),
+        "note_vi": ("Trang in 1 bắt đầu tại PDF trang 21, nên trang in = trang PDF − 20. "
+                    "Hình được dựng lại dạng vector đơn giản hóa, giữ nhãn của bản gốc."),
+    },
 }
 
 

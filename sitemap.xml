@@ -560,6 +560,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/exprotection-global-america-basics/ch06-atex-ce-marking-and-the-iec-ex-scheme/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch01-introduction/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch01-introduction/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch01-introduction/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch01-introduction/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/"/>
@@ -3752,6 +3764,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/work/298/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/work/299/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/work/299/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/work/299/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/work/299/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/work/3/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/work/3/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/work/3/"/>
@@ -4791,6 +4809,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/exprotection-global-america-basics/ch06-atex-ce-marking-and-the-iec-ex-scheme/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/exprotection-global-america-basics/ch06-atex-ce-marking-and-the-iec-ex-scheme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/exprotection-global-america-basics/ch06-atex-ce-marking-and-the-iec-ex-scheme/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch01-introduction/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch01-introduction/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch01-introduction/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch01-introduction/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/</loc>
@@ -7983,6 +8013,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/work/298/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/work/298/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/work/298/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/work/299/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/work/299/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/work/299/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/work/299/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/work/3/</loc>

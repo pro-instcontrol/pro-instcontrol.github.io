@@ -107,15 +107,15 @@
    "vi": "Chưa phân loại"
   }
  ],
- "totals": {
-  "files": 2688,
-  "bytes": 2304036631,
-  "pdfs": 810,
-  "unique_pdfs": 588,
-  "duplicate_sets": 214,
-  "wasted_bytes": 571049915,
-  "works": 260
- },
+  "totals": {
+   "files": 2689,
+   "bytes": 2306541687,
+   "pdfs": 811,
+   "unique_pdfs": 589,
+   "duplicate_sets": 214,
+   "wasted_bytes": 571049915,
+   "works": 261
+  },
  "extensions": [
   {
    "ext": "pdf",
@@ -24440,6 +24440,33 @@
    "desc": {
     "en": "The 2005 Hydrocarbon Processing application directory: refinery and petrochemical advanced-control installations, strategies, platforms, economics and licensors.",
     "vi": "Danh mục ứng dụng Hydrocarbon Processing 2005: các lắp đặt điều khiển tiên tiến trong lọc dầu và hóa dầu, chiến lược, nền tảng, hiệu quả kinh tế và đơn vị cấp phép."
+   }
+  },
+  {
+   "id": 299,
+   "title": "Fundamentals of Industrial Instrumentation",
+   "dir": "D:/Ebooks/Process Control and Automation",
+   "domain": "fundamentals",
+   "why": "override:fii2011|fundamentals of industrial instrumentation",
+   "docs": [
+    {
+     "path": "D:/Ebooks/Process Control and Automation/Fundamentals-of-industrial-instrumentation.pdf",
+     "title": "Fundamentals of Industrial Instrumentation",
+     "pages": 348,
+     "bytes": 2505056,
+     "copies": [],
+     "head": "Dr. Alok Barua Professor Department of Electrical Engineering Indian Institute of Technology Kharagpur Fundamentals of Industrial Instrumentation"
+    }
+   ],
+   "ndocs": 1,
+   "pages": 348,
+   "bytes": 2505056,
+   "year": 2011,
+   "copies": 0,
+   "head": "Dr. Alok Barua Professor Department of Electrical Engineering Indian Institute of Technology Kharagpur Fundamentals of Industrial Instrumentation",
+   "desc": {
+    "en": "Barua's Wiley India textbook: static and dynamic instrument characteristics, strain, temperature, displacement, pressure, flow, signal conditioning, smart sensors and pollution measurement.",
+    "vi": "Giáo trình Wiley India của Barua: đặc tính tĩnh và động của thiết bị đo, biến dạng, nhiệt độ, dịch chuyển, áp suất, lưu lượng, điều hòa tín hiệu, cảm biến thông minh và đo ô nhiễm."
    }
   }
  ]
