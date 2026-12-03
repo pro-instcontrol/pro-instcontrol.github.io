@@ -9712,5 +9712,39 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   Spanish / VI-in-EN; sitemap 1,414 URLs and 1,399 language siblings.
 - Live: the push to `origin main` succeeded, but outbound deep-URL checking
   remained blocked by the environment, so live verification is pending.
-  **FII is 3/24 🟠; next unit is 4 “Temperature Sensors”, PDF pp.59–80 /
+  **FII reached 3/24 🟠; next unit was 4 “Temperature Sensors”, PDF pp.59–80 /
   printed pp.39–60.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 4, 2026-12-02
+- Published `29d980f5`: “Temperature Sensors”, **PDF pp.59–80 = printed pp.39–60**
+  (`PAGES_SRC = 22`), offset **printed = PDF − 20**. PDF p.59 is the chapter opener
+  carrying chapter number 4.
+- New files: `work/fii_ch04_survey.md`, `work/fii_ch04_text.txt`,
+  `build/fiifig04.py` (20 bilingual vector figures), `build/fii_ch04.py` and
+  `work/qa_fii_unit04.py`. Registration added the Unit 4 slug to
+  `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved the
+  `books_site.py` badge to `("progress", 24, 4)`. All built FII units were
+  regenerated so Unit 3 now links forward to Unit 4.
+- Content: 9 learning objectives, 30 `h4` (24 numbered and 6 unnumbered, including
+  General Features, Applications in Electronic Circuit, and the three problem
+  group headings), 20 XML-valid SVGs, **50 displayed equation lines**, 4 tables
+  with 25 `<tr>` including headers, 5 numbered problems with subparts and
+  0 references. Figures 4.6/4.7 and 4.13/4.14 keep printed numeric order despite
+  text-layer reversals; Fig. 4.17 stays before §4.4.6 as printed.
+- Fidelity: page images and high-resolution crops preserved the printed
+  `Thompson effect`, `AD580` alongside `AD590` in Fig. 4.9, `218 μA ≤ T ≤ 423 μA`,
+  type-B `38°C to 1800°C`, `75; Highest sensitivity`, the `⇒` arrow, the sign
+  reversal between Eq. (4.5) and the potentiometer result, all Table 4.1 alloy
+  percentages, the grouped nickel/copper corrosion note in Table 4.4, and all
+  numerical problem data. The text-layer `ºC` artifact was corrected to `°C`.
+- QA: `python build/reader_fii.py` rebuilt all four built units;
+  `reader_book.py fii`, `books_site.py`, `make_sitemap.py`, `check_links.py`,
+  `work/qa_fii_unit04.py`, `work/qa_fii_unit03.py`, `work/qa_fii_unit02.py`
+  and `work/qa_fii_unit01.py` all PASS — broken 0; Unit 4 figs 1–20, 20 valid
+  SVGs, 20 captions, 50 equations, 30 `h4`, 9 goals, 4 tables / 25 rows,
+  5 problems, 2 notes, 4/24 progress badge, 8 sitemap entries, 0 CJK / bare `&` /
+  Spanish / VI-in-EN; sitemap 1,416 URLs and 1,401 language siblings.
+- Live: the push to `origin main` succeeded, but outbound deep-URL checking
+  remained blocked by the environment, so live verification is pending.
+  **FII is 4/24 🟠; next unit is 5 “Displacement Measurement”, PDF pp.81–96 /
+  printed pp.61–76.**

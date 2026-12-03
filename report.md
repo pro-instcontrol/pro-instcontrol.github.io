@@ -5,18 +5,19 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-02):** *Fundamentals of Industrial Instrumentation* Unit 3
-“Strain, Load, and Torque Measurement” (`bc4c81ae`) was pushed at **3/24 🟠**. The unit
-covers **PDF pp.39–58 = printed pp.19–38**, `PAGES_SRC = 20`, with offset
-**printed = PDF − 20**. Content: 9 learning objectives, 31 `h4`, 14 vector figures,
-72 displayed equation groups, 1 composition table with 8 material rows, 1 problem and
-0 references. `check_links.py` broken 0; unit QA PASS EN/VI; `sitemap.xml` has
-1,414 URLs with 1,399 language siblings. Live deep-URL verification remains blocked
-by the environment.
-Prior publication (2026-12-02): FII Unit 2 “Dynamic Characteristics” (`3b95a9a0`)
-at **2/24 🟠** (PDF pp.27–38 = printed pp.7–18, 8 figures, 50 displayed equations,
-13 `h4`, 6 problems). Before that: FII Unit 1 “Introduction” (`24c66858`) at
-**1/24 🟠** (PDF pp.21–26 = printed pp.1–6, 4 figures, 11 displayed equations, 20 `h4`).
+**Latest publication (2026-12-02):** *Fundamentals of Industrial Instrumentation* Unit 4
+“Temperature Sensors” (`29d980f5`) was pushed at **4/24 🟠**. The unit covers
+**PDF pp.59–80 = printed pp.39–60**, `PAGES_SRC = 22`, with offset
+**printed = PDF − 20**. Content: 9 learning objectives, 30 `h4`, 20 vector figures,
+50 displayed equation lines, 4 tables with 25 `<tr>` total, 5 problems and 0 references.
+`check_links.py` broken 0; unit QA PASS EN/VI; `sitemap.xml` has 1,416 URLs with
+1,401 language siblings. Live deep-URL verification remains blocked by the environment.
+Prior publication (2026-12-02): FII Unit 3 “Strain, Load, and Torque Measurement”
+(`bc4c81ae`) at **3/24 🟠** (PDF pp.39–58 = printed pp.19–38, 14 figures,
+72 displayed equations, 1 table, 1 problem). Before that: FII Unit 2
+“Dynamic Characteristics” (`3b95a9a0`) at **2/24 🟠** (8 figures, 50 displayed
+equations, 13 `h4`, 6 problems); FII Unit 1 “Introduction” (`24c66858`) at
+**1/24 🟠** (4 figures, 11 displayed equations, 20 `h4`).
 Before that: *A Guide to the Automation Body of Knowledge* Unit 39
 “Index” (`0120517c`) was pushed at **39/39 🟢**, completing the ABOK reader and the entire
 queued EN/VI campaign at that time. The unit covers **PDF pp.476–498 = printed pp.497–519**, `PAGES_SRC = 23`,
@@ -30,7 +31,7 @@ printed typo `fevelopment 404`, TOC rows, EN `Fully translated · 39 of 39` and 
 `Đã dịch đầy đủ · 39/39` catalog badges, and 8 sitemap entries.
 Prior HEAD `665c1170` was Unit 38 “Appendix A: Control Equipment Structure”
 (13 source pages, 14 vector figures, 15 `h4`, 3 refs; offset printed = PDF − 16).
-**Next unit:** FII Unit 4 “Temperature Sensors”, PDF pp.59–80 / printed pp.39–60.
+**Next unit:** FII Unit 5 “Displacement Measurement”, PDF pp.81–96 / printed pp.61–76.
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -675,7 +676,7 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
    tables / 897 rows, Ch.14 added 16 / 521, and Ch.15 added 19 / 1,108 (all three 0 figs).
    **Book complete 15/15.**
 5. ~~Register candidate Book 11~~ — *Fundamentals of Industrial Instrumentation* (348 pp,
-   2.5 MB) is now registered as `fii` at **3/24 🟠**; Unit 4 is next.
+   2.5 MB) is now registered as `fii` at **4/24 🟠**; Unit 5 is next.
 6. **Register candidate Book 12** — *A Guide to the Automation Body of Knowledge*, 2nd ed.
    (511 pp, 34 MB) — located and surveyed, not registered.
 7. ~~Book 9 `ppic` Ch.2 "Advanced Measuring (Instrumentation) Methods for Nuclear Installations"~~
@@ -3069,8 +3070,39 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   9 rows, 1 problem, 2 notes, 3/24 progress badge, 8 sitemap entries,
   0 CJK / bare `&` / Spanish / VI-in-EN; sitemap 1,414 URLs and 1,399
   language siblings.
-- Live deep-URL verification remains blocked by the environment. **FII is
-  3/24 🟠; next unit is 4 “Temperature Sensors”, PDF pp.59–80 /
+- Live deep-URL verification remains blocked by the environment. **FII reached
+  3/24 🟠; next unit was 4 “Temperature Sensors”, PDF pp.59–80 /
   printed pp.39–60.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 4, 2026-12-02
+- Published `29d980f5`: “Temperature Sensors”, **PDF pp.59–80 = printed pp.39–60**
+  (`PAGES_SRC = 22`), offset **printed = PDF − 20**. PDF p.59 is the chapter opener
+  carrying chapter number 4.
+- New files: `work/fii_ch04_survey.md`, `work/fii_ch04_text.txt`,
+  `build/fiifig04.py` (20 bilingual vector figures), `build/fii_ch04.py` and
+  `work/qa_fii_unit04.py`. Registration added the Unit 4 slug to
+  `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved the
+  `books_site.py` badge to `("progress", 24, 4)`. All built FII units were
+  regenerated so Unit 3 now links forward to Unit 4.
+- Content: 9 learning objectives, 30 `h4`, 20 XML-valid SVGs, **50 displayed
+  equation lines**, 4 tables with 25 `<tr>` including headers, 5 numbered
+  problems and 0 references. Figures 4.6/4.7 and 4.13/4.14 keep printed numeric
+  order despite text-layer reversals; Fig. 4.17 stays before §4.4.6 as printed.
+- Fidelity: page images and high-resolution crops preserved `Thompson effect`,
+  `AD580` beside `AD590`, `218 μA ≤ T ≤ 423 μA`, type-B `38°C to 1800°C`,
+  `75; Highest sensitivity`, the `⇒` arrow, the sign reversal between Eq. (4.5)
+  and the potentiometer result, all Table 4.1 alloy percentages, the grouped
+  nickel/copper corrosion note in Table 4.4, and all problem values. The
+  text-layer `ºC` artifact was corrected to `°C`.
+- QA: `python build/reader_fii.py` rebuilt all four built units;
+  `reader_book.py fii`, `books_site.py`, `make_sitemap.py`, `check_links.py`,
+  `work/qa_fii_unit04.py`, `work/qa_fii_unit03.py`, `work/qa_fii_unit02.py`
+  and `work/qa_fii_unit01.py` all PASS — broken 0; Unit 4 figs 1–20, 20 valid
+  SVGs, 50 equations, 30 `h4`, 9 goals, 4 tables / 25 rows, 5 problems,
+  2 notes, 4/24 progress badge, 8 sitemap entries, 0 CJK / bare `&` / Spanish /
+  VI-in-EN; sitemap 1,416 URLs and 1,401 language siblings.
+- Live deep-URL verification remains blocked by the environment. **FII is
+  4/24 🟠; next unit is 5 “Displacement Measurement”, PDF pp.81–96 /
+  printed pp.61–76.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
