@@ -5,15 +5,17 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-03):** *Fundamentals of Industrial Instrumentation* Unit 9
-“Signal Conditioning Circuits” (`12ddc184`) was pushed at **9/24 🟠**. The unit covers
-**PDF pp.155–180 = printed pp.135–160**, `PAGES_SRC = 26`, with offset
-**printed = PDF − 20**. Content: 4 learning objectives, 33 `h4`, 22 vector figures,
-127 displayed equation lines, 1 table, 0 problems and 0 references.
-`check_links.py` broken 0; unit QA PASS EN/VI for Units 1–9; `sitemap.xml` has 1,426 URLs
-with 1,411 language siblings. Live EN/VI pages, TOC rows, `9 of 24` / `9/24` badges and
+**Latest publication (2026-12-03):** *Fundamentals of Industrial Instrumentation* Unit 10
+“Piezoelectric Sensors” (`b789afcf`) was pushed at **10/24 🟠**. The unit covers
+**PDF pp.181–192 = printed pp.161–172**, `PAGES_SRC = 12`, with offset
+**printed = PDF − 20**. Content: 3 learning objectives, 17 `h4`, 17 vector figures,
+20 displayed equation lines, 0 tables, 0 problems and 0 references.
+`check_links.py` broken 0; unit QA PASS EN/VI for Units 1–10; `sitemap.xml` has 1,428 URLs
+with 1,413 language siblings. Live EN/VI pages, TOC rows, `10 of 24` / `10/24` badges and
 8 sitemap entries verified after Pages propagation.
-Prior publication (2026-12-02): FII Unit 8 “Flapper-Nozzle System” (`53908af8`)
+Prior publication (2026-12-03): FII Unit 9 “Signal Conditioning Circuits” (`12ddc184`)
+at **9/24 🟠** (PDF pp.155–180 = printed pp.135–160, 4 goals, 33 `h4`, 22 figures,
+127 equations, 1 table); before that FII Unit 8 “Flapper-Nozzle System” (`53908af8`)
 at **8/24 🟠** (PDF pp.145–154 = printed pp.125–134, 5 goals, 9 `h4`, 13 figures,
 17 equations); FII Unit 7 “Flowmeter” (`f3804270`)
 at **7/24 🟠** (PDF pp.111–144 = printed pp.91–124, 19 goals, 47 `h4`, 37 figures,
@@ -41,7 +43,7 @@ printed typo `fevelopment 404`, TOC rows, EN `Fully translated · 39 of 39` and 
 `Đã dịch đầy đủ · 39/39` catalog badges, and 8 sitemap entries.
 Prior HEAD `665c1170` was Unit 38 “Appendix A: Control Equipment Structure”
 (13 source pages, 14 vector figures, 15 `h4`, 3 refs; offset printed = PDF − 16).
-**Next unit:** FII Unit 9 “Signal Conditioning Circuits”, PDF pp.155–180 / printed pp.135–160.
+**Next unit:** FII Unit 11 “Ultrasonic Sensors”, PDF pp.193–202 / printed pp.173–182.
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -3187,5 +3189,37 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   127 equations, 1 table, TOC rows, `9 of 24` / `9/24` catalog badges and 8 live
   sitemap entries. **FII is 9/24 🟠; next unit is 10 “Piezoelectric Sensors”, PDF
   pp.181–192 / printed pp.161–172.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 10, 2026-12-03
+- Published `b789afcf`: “Piezoelectric Sensors”, **PDF pp.181–192 = printed
+  pp.161–172** (`PAGES_SRC = 12`), offset **printed = PDF − 20**. PDF p.181 is the
+  chapter opener carrying chapter number 10.
+- New files: `work/fii_ch10_brief.md`, two figure suppliers
+  `build/fiifig10_a/b.py` merged by `build/fiifig10.py`, three prose modules
+  `build/fii_ch10a…c.py`, shared data `build/fii_ch10_data.py`, integrator
+  `build/fii_ch10.py` and built-page gate `work/qa_fii_unit10.py`. Registration added
+  the Unit 10 slug to `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved
+  the `books_site.py` badge to `("progress", 24, 10)`. All built FII units were
+  regenerated so Unit 9 links forward to Unit 10.
+- Content: 3 learning objectives, 17 `h4`, 17 XML-valid vector figures and **20
+  displayed equation lines**; 0 tables, 0 problems and 0 references. Covers
+  piezoelectricity and materials, transducers and equivalent circuits, charge
+  amplifiers, acceleration and force measurement, response characteristics and
+  pyroelectric/actuator applications.
+- Fidelity: the raw text layer reverses the Fig. 10.4/10.5 caption order; printed order
+  was restored as Fig. 10.4 axes then Fig. 10.5 electrode transducer. The printed typo
+  `sensorine` was corrected to `seismic pickup` in the source note. Page renders were
+  used for all circuit labels and equations.
+- QA: `python build/reader_fii.py` rebuilt all ten built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py` and `work/qa_fii_unit10.py`
+  all PASS — broken 0; Unit 10 figs 1–17, 17 valid SVGs with localized captions, 20
+  equations, 17 `h4`, 3 goals, 0 tables, 10/24 progress badge, 8 sitemap entries,
+  0 CJK / bare `&` / named entities / Spanish / VI-in-EN; sitemap 1,428 URLs and 1,413
+  language siblings.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 9 build;
+  after propagation both returned HTTP 200 with 17 correctly captioned figures each,
+  20 equations, 17 `h4`, TOC rows, `10 of 24` / `10/24` catalog badges and 8 live
+  sitemap entries. **FII is 10/24 🟠; next unit is 11 “Ultrasonic Sensors”, PDF
+  pp.193–202 / printed pp.173–182.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

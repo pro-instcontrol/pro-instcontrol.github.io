@@ -9940,3 +9940,32 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   127 equations, 1 table, TOC rows, `9 of 24` / `9/24` catalog badges and 8 live
   sitemap entries. **FII is 9/24 🟠; next unit is 10 “Piezoelectric Sensors”, PDF
   pp.181–192 / printed pp.161–172.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 10, 2026-12-03
+- Published `b789afcf`: “Piezoelectric Sensors”, **PDF pp.181–192 = printed
+  pp.161–172** (`PAGES_SRC = 12`), offset **printed = PDF − 20**. PDF p.181 is the
+  chapter opener carrying chapter number 10.
+- Source renders `work/fii_unit10_pages/p181.png`–`p192.png` and two contact sheets
+  were used because the text layer reverses the Fig. 10.4/10.5 caption order and
+  scrambles circuit labels and equations. The brief `work/fii_ch10_brief.md` fixed
+  the module map: two figure suppliers (`fiifig10_a/b.py`) merged by `fiifig10.py`,
+  three prose modules (`fii_ch10a…c.py`), shared `fii_ch10_data.py` and integrator
+  `fii_ch10.py`.
+- Content: 3 learning objectives, 17 `h4`, 17 XML-valid vector figures and **20
+  displayed equation lines**; 0 tables, 0 problems and 0 references. Coverage runs
+  from piezoelectricity and materials through transducers/equivalent circuits,
+  charge amplifiers, acceleration and force measurement, response characteristics
+  and pyroelectric/actuator applications. Printed Fig. 10.4 axes then Fig. 10.5
+  electrode transducer order was restored; the printed typo `sensorine` was
+  corrected to `seismic pickup` in the source note.
+- QA: `python build/reader_fii.py` rebuilt all ten built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py` and the new gate
+  `work/qa_fii_unit10.py` all PASS — broken 0; Unit 10 figs 1–17, 17 localized
+  captions, 20 equations, 17 `h4`, 3 goals, 0 tables, 10/24 badge, 8 sitemap
+  entries, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN; sitemap 1,428
+  URLs and 1,413 language siblings.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 9 build;
+  after propagation both returned HTTP 200 with 17 correctly captioned figures each,
+  20 equations, 17 `h4`, TOC rows, `10 of 24` / `10/24` catalog badges and 8 live
+  sitemap entries. **FII is 10/24 🟠; next unit is 11 “Ultrasonic Sensors”, PDF
+  pp.193–202 / printed pp.173–182.**
