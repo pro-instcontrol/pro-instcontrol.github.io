@@ -1469,6 +1469,7 @@ BOOKS = {
             15: "ch15-dissolved-oxygen-sensors",
             16: "ch16-gas-chromatography",
             17: "ch17-pollution-measurement",
+            18: "ch18-smart-sensors",
         },
         "copyright_en": "Original work © 2011 Wiley India Pvt. Ltd.",
         "copyright_vi": "Bản gốc © 2011 Wiley India Pvt. Ltd.",

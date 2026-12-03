@@ -668,6 +668,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch17-pollution-measurement/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch18-smart-sensors/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch18-smart-sensors/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch18-smart-sensors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch18-smart-sensors/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/"/>
@@ -5013,6 +5019,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch17-pollution-measurement/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch17-pollution-measurement/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch17-pollution-measurement/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch18-smart-sensors/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch18-smart-sensors/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch18-smart-sensors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch18-smart-sensors/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/</loc>

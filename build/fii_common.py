@@ -41,6 +41,7 @@ SLUGS["fii"] = {
     15: "ch15-dissolved-oxygen-sensors",
     16: "ch16-gas-chromatography",
     17: "ch17-pollution-measurement",
+    18: "ch18-smart-sensors",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
