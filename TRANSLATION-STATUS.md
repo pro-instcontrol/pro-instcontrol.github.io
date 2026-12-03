@@ -10165,3 +10165,38 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   TOC rows, `17 of 24` / `17/24` catalog badges and 8 live sitemap entries.
   **FII is 17/24 🟠; next unit is 18 “Smart Sensors”, PDF pp.261–266 /
   printed pp.241–246.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 18, 2026-12-03
+- Published `d93c1b95`: “Smart Sensors”, **PDF pp.261–266 =
+  printed pp.241–246** (`PAGES_SRC = 6`), offset **printed = PDF − 20**. PDF
+  p.261 is the chapter opener; the book-wide bibliography starts at PDF p.267 /
+  printed p.247.
+- New files: `build/fiifig18.py` (4 vector figures), `build/fii_ch18a/b.py`,
+  `build/fii_ch18_data.py`, `build/fii_ch18.py`, `work/qa_fii_fig18.py` and
+  `work/qa_fii_unit18.py`. The authoritative survey is
+  `work/fii_ch18_brief.md`; rendered source pages are in
+  `work/fii_unit18_pages/`. Registration updated in `fii_common.py`,
+  `reader_book.py` and `books_site.py` (badge 18/24); all built FII units
+  regenerated for forward navigation.
+- Content: 3 objectives, 8 `h4`, 4 figures (18.1–18.4), 1 unnumbered displayed
+  equation, 0 tables/problems/chapter refs. Preserved `senor system`,
+  `digitalised`, `femto farads`, `application specific integrated circuit
+  (ASIC)`, `system-on-chip (SOC)`, `Built-in Self-Test (BIST)`, `device under
+  test (DUT)`, `4 to 20 mA`, `Charge-coupled device (CCD)`, `Bulk CMOS`,
+  `Silicon-on-insulator (SOI)`, `null voltage`, `common bus`, `crisp or fuzzy
+  data`, and `V<sub>ref</sub> = V<sub>0</sub>[1 + α<sub>v</sub>(T −
+  T<sub>0</sub>)]`. The Brekenbridge and Husson definition is a block quotation
+  in both languages. The book-wide bibliography was excluded.
+- QA: `reader_fii.py` rebuilt all eighteen built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py`, `qa_fii_fig18.py` and
+  `qa_fii_unit18.py` all PASS — broken 0; all figures are XML-valid with
+  localized captions, complete aria labels and no off-canvas or overlapping
+  text. Unit 18 has 4 figures, 1 equation, no equation numbers, 8 `h4`, 3
+  goals, 0 tables, 18/24 badge, 8 sitemap entries, 0 CJK / bare `&` / named
+  entities / Spanish / VI-in-EN; sitemap 1,444 URLs and 1,429 language
+  siblings.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 17
+  build; after propagation both returned HTTP 200 with 4 correctly captioned
+  figures, 1 equation, TOC rows, `18 of 24` / `18/24 chương` catalog badges
+  and 8 live sitemap entries. **FII is 18/24 🟠; next unit is 19
+  “Bibliography”, PDF pp.267–268 / printed pp.247–248.**

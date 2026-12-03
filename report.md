@@ -3483,4 +3483,48 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **FII is 17/24 🟠; next unit is 18 “Smart Sensors”, PDF pp.261–266 /
   printed pp.241–246.**
 
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 18, 2026-12-03
+- Published `d93c1b95`: “Smart Sensors”, **PDF pp.261–266 =
+  printed pp.241–246** (`PAGES_SRC = 6`), offset **printed = PDF − 20**. PDF
+  p.261 is the chapter opener carrying chapter number 18; the book-wide
+  bibliography begins at PDF p.267 / printed p.247.
+- New files: figure supplier `build/fiifig18.py` with four vector diagrams,
+  prose modules `build/fii_ch18a.py` / `fii_ch18b.py`, shared data
+  `build/fii_ch18_data.py`, integrator `build/fii_ch18.py`, figure gate
+  `work/qa_fii_fig18.py` and page gate `work/qa_fii_unit18.py`. The authoritative
+  source survey is `work/fii_ch18_brief.md`; rendered source pages are in
+  `work/fii_unit18_pages/`. Registration added the Unit 18 slug to
+  `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved the
+  `books_site.py` badge to `("progress", 24, 18)`. All built FII units were
+  regenerated so Unit 17 links forward to Unit 18.
+- Content: 3 learning objectives, 8 `h4`, **4 vector figures** (18.1–18.4),
+  **1 unnumbered displayed equation**, 0 tables, 0 problems and 0 chapter
+  references. Coverage runs from integrated/smart/intelligent sensor
+  definitions through logical functions, on-chip signal processing,
+  self-calibration, BIST self-testing, multisensing, communication and
+  application fields.
+- Fidelity: retained printed `senor system`, `digitalised`, `femto farads`,
+  `application specific integrated circuit (ASIC)`, `system-on-chip (SOC)`,
+  `Built-in Self-Test (BIST)`, `device under test (DUT)`, `4 to 20 mA`,
+  `Charge-coupled device (CCD)`, `Bulk CMOS`, `Silicon-on-insulator (SOI)`,
+  `null voltage`, `common bus`, `crisp or fuzzy data`, and the equation
+  `V<sub>ref</sub> = V<sub>0</sub>[1 + α<sub>v</sub>(T − T<sub>0</sub>)]`.
+  The Brekenbridge and Husson definition is reproduced as a block quotation
+  in both languages. The book-wide bibliography beginning at PDF p.267 was
+  excluded from the unit because it belongs to the whole book.
+- QA: `python build/reader_fii.py` rebuilt all eighteen built units;
+  `reader_book.py fii`, `books_site.py`, `make_sitemap.py`, `check_links.py`,
+  `work/qa_fii_fig18.py` and `work/qa_fii_unit18.py` all PASS — broken 0;
+  all four figures are XML-valid with `viewBox="0 0 680 H"`, localized
+  captions, complete aria labels and no CJK / bare `&` / named entities /
+  off-canvas or overlapping text. The built page has 4 figures, 1 equation,
+  no equation numbers, 8 `h4`, 3 goals, 0 tables, 18/24 badge, 8 sitemap
+  entries, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN; sitemap
+  1,444 URLs and 1,429 language siblings.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 17
+  build; after propagation both returned HTTP 200 with 4 correctly captioned
+  figures, 1 equation, TOC rows, `18 of 24` / `18/24 chương` catalog badges
+  and 8 live sitemap entries. **FII is 18/24 🟠; next unit is 19
+  “Bibliography”, PDF pp.267–268 / printed pp.247–248.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
