@@ -10135,3 +10135,33 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   figures, 4 equations, TOC rows, `16 of 24` / `16/24` catalog badges and 8
   live sitemap entries. **FII is 16/24 🟠; next unit is 17 “Pollution
   Measurement”, PDF pp.255–260 / printed pp.235–240.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 17, 2026-12-03
+- Published `8e394c55`: “Pollution Measurement”, **PDF pp.255–260 =
+  printed pp.235–240** (`PAGES_SRC = 6`), offset **printed = PDF − 20**. PDF
+  p.255 is the chapter opener; Chapter 18 starts at PDF p.261 / printed p.241.
+- New files: `build/fii_ch17a/b.py`, `build/fii_ch17_data.py`,
+  `build/fii_ch17.py`, and gate `work/qa_fii_unit17.py`. No figure supplier
+  because the chapter has no figures. Registration updated in `fii_common.py`,
+  `reader_book.py` and `books_site.py` (badge 17/24); all built FII units
+  regenerated for forward navigation.
+- Content: 4 objectives, 12 `h4`, 0 figures, 4 unnumbered displayed equations,
+  3 tables / 14 `<tr>`, 0 problems/refs. Preserved `photospectrometry`,
+  `non-dispersive infra-red`, `re-liberate`, `electro chemical analysis`,
+  `self-reproducing–type`, `co-existent`, `exited state`, `analyzer’s
+  separate`, `colour`, `10–70 mg/m³`, `120 mg/m³`, `0.003 to 0.03 m³/min`,
+  `3–15 μm`, `4.67 μm`, `253.7 nm`, `235 Mm⁻¹`, `20 km`, `PM 10`, `50 μg/m³`,
+  `NOx`, `NO₂*`, `CH*` and `e−`. Retained both source inconsistencies:
+  “four major pollutants” versus “five pollutants”, and Table 17.3’s
+  `Marginal` versus the prose’s `moderate`.
+- QA: `reader_fii.py` rebuilt all seventeen built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py` and `qa_fii_unit17.py`
+  all PASS — broken 0; Unit 17 has 0 figures, 4 equations, no equation
+  numbers, 12 `h4`, 4 goals, 3 tables / 14 `<tr>`, 17/24 badge, 8 sitemap
+  entries, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN; sitemap
+  1,442 URLs and 1,427 language siblings.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 16
+  build; after propagation both returned HTTP 200 with 4 equations, 3 tables,
+  TOC rows, `17 of 24` / `17/24` catalog badges and 8 live sitemap entries.
+  **FII is 17/24 🟠; next unit is 18 “Smart Sensors”, PDF pp.261–266 /
+  printed pp.241–246.**
