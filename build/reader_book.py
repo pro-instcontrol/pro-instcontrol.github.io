@@ -1459,6 +1459,7 @@ BOOKS = {
             5: "ch05-displacement-measurement",
             6: "ch06-pressure-sensors",
             7: "ch07-flowmeter",
+            8: "ch08-flapper-nozzle-system",
         },
         "copyright_en": "Original work © 2011 Wiley India Pvt. Ltd.",
         "copyright_vi": "Bản gốc © 2011 Wiley India Pvt. Ltd.",
