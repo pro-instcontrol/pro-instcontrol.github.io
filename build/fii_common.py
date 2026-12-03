@@ -26,6 +26,7 @@ BOOK["fii"] = {
 SLUGS["fii"] = {
     1: "ch01-introduction",
     2: "ch02-dynamic-characteristics",
+    3: "ch03-strain-load-and-torque-measurement",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
