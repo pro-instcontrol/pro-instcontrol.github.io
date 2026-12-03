@@ -9997,3 +9997,30 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   23 equations, 12 `h4`, 1 table, TOC rows, `11 of 24` / `11/24` catalog badges and
   8 live sitemap entries. **FII is 11/24 🟠; next unit is 12 “Measurement of Magnetic
   Field”, PDF pp.203–208 / printed pp.183–188.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 12, 2026-12-03
+- Published `e2f4b668`: “Measurement of Magnetic Field”, **PDF pp.203–208 = printed
+  pp.183–188** (`PAGES_SRC = 6`), offset **printed = PDF − 20**. PDF p.203 is the
+  chapter opener carrying chapter number 12.
+- Source renders `work/fii_unit12_pages/p203.png`–`p208.png` and a contact sheet
+  were used because the text layer flattens all six equations. The brief
+  `work/fii_ch12_brief.md` fixed the module map: one figure supplier `fiifig12.py`,
+  two prose modules `fii_ch12a/b.py`, shared `fii_ch12_data.py` and integrator
+  `fii_ch12.py`.
+- Content: 2 learning objectives, 12 `h4` (eleven numbered sections plus `Problems`),
+  5 XML-valid vector figures, **6 displayed equation lines**, 0 tables, 3 problems
+  and 0 references. Printed `4Ω × 10−7 H/m`, `φ = A cosα B`, `(1/√2)NABω`,
+  `E_H = K_H IB/t`, lowercase `hall co-efficient` and problem 3's `− 0.35 V` and
+  `−8 × 10−3 Vm/A – Weber/m²` are retained.
+- QA: `python build/reader_fii.py` rebuilt all twelve built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py` and the new gate
+  `work/qa_fii_unit12.py` all PASS — broken 0; Unit 12 figs 1–5, 5 localized
+  captions, 6 equations, 12 `h4`, 2 goals, 3 problem labels, 0 tables, 12/24 badge,
+  8 sitemap entries, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN;
+  sitemap 1,432 URLs and 1,417 language siblings. First built-page QA caught
+  Vietnamese text in four EN `h4` bilingual spans; those calls were corrected.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 11 build;
+  after propagation both returned HTTP 200 with 5 correctly captioned figures each,
+  6 equations, 12 `h4`, 3 problems, TOC rows, `12 of 24` / `12/24` catalog badges
+  and 8 live sitemap entries. **FII is 12/24 🟠; next unit is 13 “Optoelectronic
+  Sensors”, PDF pp.209–222 / printed pp.189–202.**

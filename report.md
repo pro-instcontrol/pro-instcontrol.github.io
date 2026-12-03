@@ -5,15 +5,17 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-03):** *Fundamentals of Industrial Instrumentation* Unit 11
-“Ultrasonic Sensors” (`b176e97c`) was pushed at **11/24 🟠**. The unit covers
-**PDF pp.193–202 = printed pp.173–182**, `PAGES_SRC = 10`, with offset
-**printed = PDF − 20**. Content: 3 learning objectives, 12 `h4`, 14 vector figures,
-23 displayed equation lines, 1 table, 0 problems and 0 references.
-`check_links.py` broken 0; unit QA PASS EN/VI for Units 1–11; `sitemap.xml` has 1,430 URLs
-with 1,415 language siblings. Live EN/VI pages, TOC rows, `11 of 24` / `11/24` badges and
+**Latest publication (2026-12-03):** *Fundamentals of Industrial Instrumentation* Unit 12
+“Measurement of Magnetic Field” (`e2f4b668`) was pushed at **12/24 🟠**. The unit covers
+**PDF pp.203–208 = printed pp.183–188**, `PAGES_SRC = 6`, with offset
+**printed = PDF − 20**. Content: 2 learning objectives, 12 `h4`, 5 vector figures,
+6 displayed equation lines, 0 tables, 3 problems and 0 references.
+`check_links.py` broken 0; unit QA PASS EN/VI for Units 1–12; `sitemap.xml` has 1,432 URLs
+with 1,417 language siblings. Live EN/VI pages, TOC rows, `12 of 24` / `12/24` badges and
 8 sitemap entries verified after Pages propagation.
-Prior publication (2026-12-03): FII Unit 10 “Piezoelectric Sensors” (`b789afcf`)
+Prior publication (2026-12-03): FII Unit 11 “Ultrasonic Sensors” (`b176e97c`)
+at **11/24 🟠** (PDF pp.193–202 = printed pp.173–182, 3 goals, 12 `h4`, 14 figures,
+23 equations, 1 table); before that FII Unit 10 “Piezoelectric Sensors” (`b789afcf`)
 at **10/24 🟠** (PDF pp.181–192 = printed pp.161–172, 3 goals, 17 `h4`, 17 figures,
 20 equations, 0 tables); before that FII Unit 9 “Signal Conditioning Circuits” (`12ddc184`)
 at **9/24 🟠** (PDF pp.155–180 = printed pp.135–160, 4 goals, 33 `h4`, 22 figures,
@@ -45,7 +47,7 @@ printed typo `fevelopment 404`, TOC rows, EN `Fully translated · 39 of 39` and 
 `Đã dịch đầy đủ · 39/39` catalog badges, and 8 sitemap entries.
 Prior HEAD `665c1170` was Unit 38 “Appendix A: Control Equipment Structure”
 (13 source pages, 14 vector figures, 15 `h4`, 3 refs; offset printed = PDF − 16).
-**Next unit:** FII Unit 12 “Measurement of Magnetic Field”, PDF pp.203–208 / printed pp.183–188.
+**Next unit:** FII Unit 13 “Optoelectronic Sensors”, PDF pp.209–222 / printed pp.189–202.
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -3256,5 +3258,37 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   23 equations, 12 `h4`, 1 table, TOC rows, `11 of 24` / `11/24` catalog badges and
   8 live sitemap entries. **FII is 11/24 🟠; next unit is 12 “Measurement of Magnetic
   Field”, PDF pp.203–208 / printed pp.183–188.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 12, 2026-12-03
+- Published `e2f4b668`: “Measurement of Magnetic Field”, **PDF pp.203–208 = printed
+  pp.183–188** (`PAGES_SRC = 6`), offset **printed = PDF − 20**. PDF p.203 is the
+  chapter opener carrying chapter number 12.
+- New files: `work/fii_ch12_brief.md`, one figure supplier `build/fiifig12.py`,
+  two prose modules `build/fii_ch12a/b.py`, shared data `build/fii_ch12_data.py`,
+  integrator `build/fii_ch12.py` and built-page gate `work/qa_fii_unit12.py`.
+  Registration added the Unit 12 slug to `fii_common.SLUGS`, its `done` entry in
+  `reader_book.py`, and moved the `books_site.py` badge to `("progress", 24, 12)`.
+  All built FII units were regenerated so Unit 11 links forward to Unit 12.
+- Content: 2 learning objectives, 12 `h4` (11 numbered sections plus `Problems`),
+  5 XML-valid vector figures and **6 displayed equation lines**; 0 tables,
+  3 end-of-chapter problems and 0 references. Coverage runs from search-coil
+  magnetometry and rotating-coil rms output to Hall-effect transducers, current
+  measurement and Hall sensor applications.
+- Fidelity: the printed permeability value `4Ω × 10−7 H/m` is retained, as are
+  `φ = A cosα B`, `(1/√2)NABω`, `E_H = K_H IB/t`, the lowercase `hall co-efficient`
+  and problem 3's sign and unit separator. Equations were transcribed from page
+  renders because the text layer flattens every displayed expression.
+- QA: `python build/reader_fii.py` rebuilt all twelve built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py` and `work/qa_fii_unit12.py`
+  all PASS — broken 0; Unit 12 figs 1–5, 5 valid SVGs with localized captions, 6
+  equations, 12 `h4`, 2 goals, 3 problem labels, 0 tables, 12/24 progress badge,
+  8 sitemap entries, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN;
+  sitemap 1,432 URLs and 1,417 language siblings. A first built-page QA caught
+  Vietnamese text in four EN `h4` bilingual spans; those calls were corrected.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 11 build;
+  after propagation both returned HTTP 200 with 5 correctly captioned figures each,
+  6 equations, 12 `h4`, 3 problems, TOC rows, `12 of 24` / `12/24` catalog badges and
+  8 live sitemap entries. **FII is 12/24 🟠; next unit is 13 “Optoelectronic Sensors”,
+  PDF pp.209–222 / printed pp.189–202.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
