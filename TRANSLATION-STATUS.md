@@ -9649,5 +9649,34 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   `&` / Spanish / VI-in-EN; sitemap 1,410 URLs and 1,395 language siblings.
 - Live: the push to `origin main` succeeded, but the outbound deep-URL check
   was blocked by the environment, so live EN/VI verification is pending.
-  **FII is 1/24 🟠; next unit is 2 “Dynamic Characteristics”, PDF pp.27–38 /
-  printed pp.7–18.**
+  **FII was 1/24 🟠; next unit was 2 “Dynamic Characteristics”.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 2, 2026-12-02
+- Published `3b95a9a0`: “Dynamic Characteristics”, **PDF pp.27–38 = printed
+  pp.7–18** (`PAGES_SRC = 12`), offset **printed = PDF − 20**. PDF p.27 is the
+  chapter opener carrying chapter number 2; PDF p.28 carries printed p.8.
+- New files: `work/fii_ch02_survey.md`, `work/fii_ch02_text.txt`,
+  `build/fiifig02.py`, `build/fii_ch02.py` and `work/qa_fii_unit02.py`.
+  Registration added the Unit 2 slug to `fii_common.SLUGS`, its `done` entry
+  in `reader_book.py`, and moved the `books_site.py` badge from
+  `("progress", 24, 1)` to `("progress", 24, 2)`.
+- Content: 5 learning objectives, 13 `h4` (2.1, 2.2, 2.3, 2.3.1–2.3.3,
+  2.4, 2.4.1–2.4.5 and Problems), 8 bilingual vector figures, **50 displayed
+  equation groups**, 6 translated end-of-chapter problems, 0 tables and
+  0 references. Figures 2.5 and 2.8 keep both printed panels under one
+  figure number; response curves are computed from the governing relations.
+- Fidelity: page crops resolved two ambiguous transcriptions — the ramp
+  solution contains `τ e^(−t/τ)`, not `t e^(−t/τ)`, and dynamic error is
+  printed as `dₑ = (y/K)/x − 1`. Over-damped exponent signs, three damping
+  cases, all printed numerical problem values and label sets were preserved.
+- QA: `python build/reader_fii.py` rebuilt both built units so Unit 1 links
+  forward to Unit 2; `reader_book.py fii`, `books_site.py`, `make_sitemap.py`,
+  `check_links.py`, `work/qa_fii_unit02.py` and `work/qa_fii_unit01.py`
+  all PASS — broken 0; Unit 2 figs 1–8, 8 XML-valid SVGs, 50 equations,
+  13 `h4`, 5 goals, 6 problems, 2 notes, 2/24 progress badge, 8 sitemap
+  entries, 0 CJK / bare `&` / Spanish / VI-in-EN; sitemap 1,412 URLs and
+  1,397 language siblings.
+- Live: the push to `origin main` succeeded, but outbound deep-URL checking
+  remained blocked by the environment, so live verification is pending.
+  **FII is 2/24 🟠; next unit is 3 “Strain, Load, and Torque Measurement”,
+  PDF pp.39–58 / printed pp.19–38.**

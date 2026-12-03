@@ -5,15 +5,16 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-02):** *Fundamentals of Industrial Instrumentation* Unit 1
-“Introduction” (`24c66858`) was pushed at **1/24 🟠**, opening the newly registered reader.
-The unit covers **PDF pp.21–26 = printed pp.1–6**, `PAGES_SRC = 6`, with offset
-**printed = PDF − 20**. Content: 9 highlights, 20 `h4`, 4 vector figures,
-11 displayed equations, 0 tables and 0 references; the power-drain expression
-remains inline as printed. `check_links.py` broken 0; unit QA PASS EN/VI;
-`sitemap.xml` has 1,410 URLs with 1,395 language siblings. Live deep-URL
-verification was blocked by the environment after the push, so it is pending.
-Prior publication (2026-12-02): *A Guide to the Automation Body of Knowledge* Unit 39
+**Latest publication (2026-12-02):** *Fundamentals of Industrial Instrumentation* Unit 2
+“Dynamic Characteristics” (`3b95a9a0`) was pushed at **2/24 🟠**. The unit covers
+**PDF pp.27–38 = printed pp.7–18**, `PAGES_SRC = 12`, with offset **printed = PDF − 20**.
+Content: 5 learning objectives, 13 `h4`, 8 vector figures, 50 displayed equation
+groups, 6 translated end-of-chapter problems, 0 tables and 0 references.
+`check_links.py` broken 0; unit QA PASS EN/VI; `sitemap.xml` has 1,412 URLs with
+1,397 language siblings. Live deep-URL verification remains blocked by the environment.
+Prior publication (2026-12-02): FII Unit 1 “Introduction” (`24c66858`) at **1/24 🟠**
+(PDF pp.21–26 = printed pp.1–6, 4 figures, 11 displayed equations, 20 `h4`).
+Before that: *A Guide to the Automation Body of Knowledge* Unit 39
 “Index” (`0120517c`) was pushed at **39/39 🟢**, completing the ABOK reader and the entire
 queued EN/VI campaign at that time. The unit covers **PDF pp.476–498 = printed pp.497–519**, `PAGES_SRC = 23`,
 with offset **printed = PDF + 21**; the PDF stores the Index before Appendix A while the printed
@@ -26,7 +27,7 @@ printed typo `fevelopment 404`, TOC rows, EN `Fully translated · 39 of 39` and 
 `Đã dịch đầy đủ · 39/39` catalog badges, and 8 sitemap entries.
 Prior HEAD `665c1170` was Unit 38 “Appendix A: Control Equipment Structure”
 (13 source pages, 14 vector figures, 15 `h4`, 3 refs; offset printed = PDF − 16).
-**Next unit:** FII Unit 2 “Dynamic Characteristics”, PDF pp.27–38 / printed pp.7–18.
+**Next unit:** FII Unit 3 “Strain, Load, and Torque Measurement”, PDF pp.39–58 / printed pp.19–38.
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -671,7 +672,7 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
    tables / 897 rows, Ch.14 added 16 / 521, and Ch.15 added 19 / 1,108 (all three 0 figs).
    **Book complete 15/15.**
 5. ~~Register candidate Book 11~~ — *Fundamentals of Industrial Instrumentation* (348 pp,
-   2.5 MB) is now registered as `fii` at **1/24 🟠**; Unit 2 is next.
+   2.5 MB) is now registered as `fii` at **2/24 🟠**; Unit 3 is next.
 6. **Register candidate Book 12** — *A Guide to the Automation Body of Knowledge*, 2nd ed.
    (511 pp, 34 MB) — located and surveyed, not registered.
 7. ~~Book 9 `ppic` Ch.2 "Advanced Measuring (Instrumentation) Methods for Nuclear Installations"~~
@@ -3002,10 +3003,39 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   so Unit 1 generated broken “next chapter” links to unbuilt Unit 2. It was
   reduced to the one built unit; after rebuilding, `check_links.py` reported
   broken 0. `work/qa_fii_unit01.py` PASS EN/VI — figs 1–4, 4 valid SVGs,
-  11 equations, 20 `h4`, 9 highlights, 2 notes, 1/24 progress badge, 8
+  11 equations, 20 `h4`, 9 highlights, 2 notes, book-wide progress badge, 8
   sitemap entries, 0 CJK / bare `&` / Spanish / VI-in-EN.
 - Published `24c66858` (534 files, 1,551 insertions, 529 deletions). Live
   deep-URL checking was blocked by the environment after the push; local
   build, registration, link and QA gates all passed.
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 2, 2026-12-02
+- Published `3b95a9a0`: “Dynamic Characteristics”, **PDF pp.27–38 = printed
+  pp.7–18** (`PAGES_SRC = 12`), offset **printed = PDF − 20**. PDF p.27 is the
+  chapter opener carrying chapter number 2; PDF p.28 carries printed p.8.
+- New files: `work/fii_ch02_survey.md`, `work/fii_ch02_text.txt`,
+  `build/fiifig02.py` (8 bilingual vector figures), `build/fii_ch02.py` and
+  `work/qa_fii_unit02.py`. Registration added the Unit 2 slug to
+  `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved the
+  `books_site.py` badge to `("progress", 24, 2)`. All built FII units were
+  regenerated so Unit 1 now links forward to Unit 2.
+- Content: 5 learning objectives, 13 `h4`, 8 XML-valid SVGs, **50 displayed
+  equation groups**, 6 translated end-of-chapter problems, 0 tables and
+  0 references. Figures 2.5 and 2.8 each keep both printed panels under one
+  figure number. Curves for step, ramp and frequency responses are computed
+  from their governing relations.
+- Fidelity: high-resolution page crops resolved two ambiguous transcriptions —
+  the ramp term is `τ e^(−t/τ)` rather than `t e^(−t/τ)`, and dynamic error is
+  printed as `dₑ = (y/K)/x − 1`. The over-damped step and ramp exponent signs,
+  three damping cases and all printed numerical problem values were preserved.
+- QA: `python build/reader_fii.py` (both built units), `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py`,
+  `work/qa_fii_unit02.py` and `work/qa_fii_unit01.py` all PASS — broken 0;
+  Unit 2 figs 1–8, 8 valid SVGs, 50 equations, 13 `h4`, 5 goals, 6 problems,
+  2 notes, 2/24 progress badge, 8 sitemap entries, 0 CJK / bare `&` /
+  Spanish / VI-in-EN; sitemap 1,412 URLs and 1,397 language siblings.
+- Live deep-URL verification remains blocked by the environment. **FII is
+  2/24 🟠; next unit is 3 “Strain, Load, and Torque Measurement”, PDF
+  pp.39–58 / printed pp.19–38.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
