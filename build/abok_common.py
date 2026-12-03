@@ -62,6 +62,7 @@ SLUGS["abok"] = {
     36: "ch36-project-management-and-execution",
     37: "ch37-interpersonal-skills",
     38: "ch38-control-equipment-structure",
+    39: "ch39-index",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
