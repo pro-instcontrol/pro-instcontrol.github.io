@@ -39,6 +39,7 @@ SLUGS["fii"] = {
     13: "ch13-optoelectronic-sensors",
     14: "ch14-ph-and-viscosity-measurement",
     15: "ch15-dissolved-oxygen-sensors",
+    16: "ch16-gas-chromatography",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
