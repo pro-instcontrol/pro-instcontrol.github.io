@@ -9826,3 +9826,47 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   the two pre-existing Google Fonts URL separators in the shell.
   **FII is 6/24 🟠; next unit is 7 “Flowmeter”, PDF pp.111–144 /
   printed pp.91–124.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 7, 2026-12-02
+- Published `f3804270`: “Flowmeter”, **PDF pp.111–144 = printed pp.91–124**
+  (`PAGES_SRC = 34`), offset **printed = PDF − 20**. PDF p.111 is the chapter opener
+  carrying chapter number 7.
+- Source extraction: the PDF at `D:/Ebooks/Process Control and Automation/` is outside
+  the Python sandbox for this session, so `work/fii_ch07_text.txt` was derived from
+  the previously extracted `work/fii_raw.txt`. `work/fii_ch07_survey.md` records the
+  verified structure. No page renders were available; equations and figures were
+  reconstructed from the text layer and printed equation labels.
+- New files: `build/fii_ch07_data.py` (19 objectives, 78 equations, 12 problems,
+  bilingual notes), `build/fii_ch07.py` plus section modules `fii_ch07a.py`,
+  `fii_ch07b.py`, `fii_ch07c.py`, and vector figures `fiifig07_common.py`,
+  `fiifig07a.py`, `fiifig07b.py`, `fiifig07.py` (37 figures). QA gate is
+  `work/qa_fii_unit07.py`. Registration added the Unit 7 slug to
+  `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved the
+  `books_site.py` badge to `("progress", 24, 7)`. All built FII units were
+  regenerated so Unit 6 links forward to Unit 7.
+- Content: 19 learning objectives, 47 `h4`, 37 XML-valid SVGs, **78 displayed
+  equation lines** (numbered (7.1)–(7.18) plus unnumbered relations), 0 tables,
+  12 problems and 0 references. The scrambled opener and the Fig. 7.16/7.15 and
+  Fig. 7.37/7.36 caption order were restored to printed order.
+- Fidelity: printed quirks preserved in English include `discharge co-efficient`,
+  `Reynold number`, `flow straightners`, `polyterafluroethylene (PTFE)`,
+  `axisystemetic profiles`, `Current diagram of constant temperature type`,
+  `For an example` and `upto`. All 12 problem data sets were retained with their
+  numbers and units.
+- QA: `python build/reader_fii.py` rebuilt all seven built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py`, and QA gates for Units 1–7
+  all PASS — broken 0; Unit 7 figs 1–37, 37 valid SVGs, 37 captions, 78 equations,
+  47 `h4`, 19 goals, 12 problems, 2 notes, 7/24 progress badge, 8 sitemap entries,
+  0 CJK / bare `&` / Spanish / VI-in-EN; sitemap 1,422 URLs and 1,407 language
+  siblings. The Unit 6 gate was made progress-neutral because the catalog badge
+  advanced to 7/24. Full EN/VI pages and the figure sheet were visually checked
+  via local HTTP server screenshots.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 6 build;
+  both returned HTTP 200 after one propagation check. Live EN/VI pages contain
+  37 unique `fig-N` figures with localized captions, 78 equations, 47 `h4`, 0 CJK,
+  0 Spanish guard hits and 0 Vietnamese leakage into English prose. Both TOCs list
+  Unit 7, catalog badges show `7 of 24` / `7/24`, and the live sitemap has 2 `<loc>`
+  entries plus 6 hreflang alternates for Unit 7. The only live bare ampersands are
+  the two pre-existing Google Fonts URL separators in the shell.
+  **FII is 7/24 🟠; next unit is 8 “Flapper–Nozzle System”, PDF pp.145–154 /
+  printed pp.125–134.**
