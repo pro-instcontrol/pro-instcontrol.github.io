@@ -35,6 +35,7 @@ SLUGS["fii"] = {
     9: "ch09-signal-conditioning-circuits",
     10: "ch10-piezoelectric-sensors",
     11: "ch11-ultrasonic-sensors",
+    12: "ch12-measurement-of-magnetic-field",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
