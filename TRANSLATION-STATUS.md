@@ -9617,3 +9617,37 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   pages show `Printed p. 497` / `Trang in 497`, `fevelopment 404`, TOC rows,
   EN `Fully translated · 39 of 39` and VI `Đã dịch đầy đủ · 39/39` badges,
   and 8 sitemap entries. **ABOK is 39/39 🟢; all queued work is complete.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 1, 2026-12-02
+- Published `24c66858`: “Introduction”, **PDF pp.21–26 = printed pp.1–6**
+  (`PAGES_SRC = 6`), with offset **printed = PDF − 20**. The previously surveyed
+  348-page Wiley India textbook is now registered as `fii` at **1/24 🟠**.
+- New files: `work/fii_survey.md`, `work/fii_raw.txt`,
+  `work/fii_ch01_text.txt`, `build/fii_common.py`, `build/reader_fii.py`,
+  `build/fiifig01.py`, `build/fii_ch01.py` and `work/qa_fii_unit01.py`.
+  Registration added `BOOKS["fii"]`, `books_site.py` badge `("progress", 24, 1)`
+  and the book slug map, plus work id 299 in `library/catalog.json`.
+- Content: 9 highlights, 20 `h4` (1.1, 1.2, 1.3, 1.3.1–1.3.15 and
+  1.3.15.1–1.3.15.2), 4 bilingual vector figures, 11 displayed equations,
+  0 tables and 0 references. Preserved printed values `3–15 psi`, `4–20 mA`,
+  `30°C`, `29°C`, `31°C`, `0.5°C`, `± 1%`, `100 Ω`, `5%`, `95 Ω`, `105 Ω`,
+  `0.2°C`, `1 V`, `30 V`, `31 V`, `Volts/°C` and the printed caption
+  `Figure 1.2 Measured quantity.`
+- Survey correction: the page render for printed p.5 shows the power-drain
+  expression `pi,d = xi1² / zi` inline in its sentence, not as a displayed
+  block. The source note and QA gate were corrected from 12 equations / 19
+  `h4` to **11 equations / 20 `h4`**; `work/fii_survey.md` was updated too.
+- Build fix: `fii_common.SLUGS` initially registered all 24 editorial units,
+  which made Unit 1 link forward to unbuilt Unit 2 and produced 2 broken
+  local references. Reducing the map to the single built unit fixed it.
+  Another fix replaced `F.fig(...)` with the `fig(...)` imported from
+  `fii_common`; the figure module supplies only `fig_f01NN()` functions.
+- QA: `python build/reader_fii.py 1`, `reader_book.py fii`, `books_site.py`,
+  `make_sitemap.py`, `check_links.py` and `work/qa_fii_unit01.py` all PASS —
+  broken 0; figs 1–4 with 4 XML-valid SVGs, 11 equations, 20 `h4`, 9
+  highlights, 2 notes, 1/24 progress badge, 8 sitemap entries, 0 CJK / bare
+  `&` / Spanish / VI-in-EN; sitemap 1,410 URLs and 1,395 language siblings.
+- Live: the push to `origin main` succeeded, but the outbound deep-URL check
+  was blocked by the environment, so live EN/VI verification is pending.
+  **FII is 1/24 🟠; next unit is 2 “Dynamic Characteristics”, PDF pp.27–38 /
+  printed pp.7–18.**

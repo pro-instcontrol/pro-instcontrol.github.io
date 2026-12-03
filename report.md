@@ -5,9 +5,17 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-02):** *A Guide to the Automation Body of Knowledge* Unit 39
+**Latest publication (2026-12-02):** *Fundamentals of Industrial Instrumentation* Unit 1
+“Introduction” (`24c66858`) was pushed at **1/24 🟠**, opening the newly registered reader.
+The unit covers **PDF pp.21–26 = printed pp.1–6**, `PAGES_SRC = 6`, with offset
+**printed = PDF − 20**. Content: 9 highlights, 20 `h4`, 4 vector figures,
+11 displayed equations, 0 tables and 0 references; the power-drain expression
+remains inline as printed. `check_links.py` broken 0; unit QA PASS EN/VI;
+`sitemap.xml` has 1,410 URLs with 1,395 language siblings. Live deep-URL
+verification was blocked by the environment after the push, so it is pending.
+Prior publication (2026-12-02): *A Guide to the Automation Body of Knowledge* Unit 39
 “Index” (`0120517c`) was pushed at **39/39 🟢**, completing the ABOK reader and the entire
-queued EN/VI campaign. The unit covers **PDF pp.476–498 = printed pp.497–519**, `PAGES_SRC = 23`,
+queued EN/VI campaign at that time. The unit covers **PDF pp.476–498 = printed pp.497–519**, `PAGES_SRC = 23`,
 with offset **printed = PDF + 21**; the PDF stores the Index before Appendix A while the printed
 TOC places the appendix first. Content: 0 highlights, 0 figures, 0 HTML tables,
 0 equations, 0 footnotes and 0 references; **1,004 bilingual index entries** are grouped into
@@ -18,7 +26,7 @@ printed typo `fevelopment 404`, TOC rows, EN `Fully translated · 39 of 39` and 
 `Đã dịch đầy đủ · 39/39` catalog badges, and 8 sitemap entries.
 Prior HEAD `665c1170` was Unit 38 “Appendix A: Control Equipment Structure”
 (13 source pages, 14 vector figures, 15 `h4`, 3 refs; offset printed = PDF − 16).
-**No further units are queued.**
+**Next unit:** FII Unit 2 “Dynamic Characteristics”, PDF pp.27–38 / printed pp.7–18.
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -662,8 +670,8 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
    `89e84b27` (52 + 27 + 18 + 9 + 14 + 11 + 7 + 53 + 3 + 5 figs, broken 0); Ch.13 added 10 data
    tables / 897 rows, Ch.14 added 16 / 521, and Ch.15 added 19 / 1,108 (all three 0 figs).
    **Book complete 15/15.**
-5. **Register candidate Book 11** — *Fundamentals of Industrial Instrumentation* (348 pp,
-   2.5 MB) — located and surveyed, not registered.
+5. ~~Register candidate Book 11~~ — *Fundamentals of Industrial Instrumentation* (348 pp,
+   2.5 MB) is now registered as `fii` at **1/24 🟠**; Unit 2 is next.
 6. **Register candidate Book 12** — *A Guide to the Automation Body of Knowledge*, 2nd ed.
    (511 pp, 34 MB) — located and surveyed, not registered.
 7. ~~Book 9 `ppic` Ch.2 "Advanced Measuring (Instrumentation) Methods for Nuclear Installations"~~
@@ -2968,6 +2976,36 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   after propagation; live EN/VI pages show `Printed p. 497` / `Trang in 497`,
   `fevelopment 404`, TOC rows, EN `Fully translated · 39 of 39` and VI
   `Đã dịch đầy đủ · 39/39` badges. **ABOK is 39/39 🟢 and the whole campaign
-  is complete; no further units are queued.**
+  was complete at that point; no further units were queued.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 1, 2026-12-02
+- Registered the previously surveyed 348-page Wiley India textbook as `fii`
+  (work id 299, 24 editorial units). Three-point registration added
+  `BOOKS["fii"]` in `reader_book.py`, `books_site.py` badge
+  `("progress", 24, 1)` plus the book slug map, and `build/fii_common.py`.
+- Source: `work/fii_survey.md`, `work/fii_raw.txt`, `work/fii_ch01_text.txt`;
+  printed p.1 = PDF p.21, so **printed = PDF − 20**. Unit 1 is
+  **PDF pp.21–26 = printed pp.1–6** with `PAGES_SRC = 6`.
+- New files: `build/fii_common.py`, `build/reader_fii.py`,
+  `build/fiifig01.py` (4 bilingual vector figures), `build/fii_ch01.py`,
+  `work/qa_fii_unit01.py`. Content: 9 highlights, 20 `h4`, 4 XML-valid SVGs,
+  11 displayed equations, 0 tables, 0 references. Preserved printed values
+  `3–15 psi`, `4–20 mA`, `30°C`, `29°C`, `31°C`, `0.5°C`, `± 1%`, `100 Ω`,
+  `5%`, `95 Ω`, `105 Ω`, `0.2°C`, `1 V`, `30 V`, `31 V`, `Volts/°C` and
+  the caption `Figure 1.2 Measured quantity.`
+- Survey correction: the power-drain relation `pi,d = xi1² / zi` is inline in
+  its sentence on printed p.5 (confirmed from the page render), not a
+  displayed block. The chapter therefore has 11 displayed equations and
+  20 `h4` headings, including section 1.3; the QA gate and source note were
+  corrected from the earlier 12/19 estimate.
+- Navigation fix: `fii_common.SLUGS` initially held all 24 editorial slugs,
+  so Unit 1 generated broken “next chapter” links to unbuilt Unit 2. It was
+  reduced to the one built unit; after rebuilding, `check_links.py` reported
+  broken 0. `work/qa_fii_unit01.py` PASS EN/VI — figs 1–4, 4 valid SVGs,
+  11 equations, 20 `h4`, 9 highlights, 2 notes, 1/24 progress badge, 8
+  sitemap entries, 0 CJK / bare `&` / Spanish / VI-in-EN.
+- Published `24c66858` (534 files, 1,551 insertions, 529 deletions). Live
+  deep-URL checking was blocked by the environment after the push; local
+  build, registration, link and QA gates all passed.
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
