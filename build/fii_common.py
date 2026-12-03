@@ -25,6 +25,7 @@ BOOK["fii"] = {
 
 SLUGS["fii"] = {
     1: "ch01-introduction",
+    2: "ch02-dynamic-characteristics",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,

@@ -572,6 +572,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch01-introduction/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch02-dynamic-characteristics/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch02-dynamic-characteristics/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch02-dynamic-characteristics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch02-dynamic-characteristics/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/"/>
@@ -4821,6 +4827,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch01-introduction/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch01-introduction/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch01-introduction/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch02-dynamic-characteristics/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch02-dynamic-characteristics/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch02-dynamic-characteristics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch02-dynamic-characteristics/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/</loc>

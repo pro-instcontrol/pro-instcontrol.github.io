@@ -1453,6 +1453,7 @@ BOOKS = {
         },
         "done": {
             1: "ch01-introduction",
+            2: "ch02-dynamic-characteristics",
         },
         "copyright_en": "Original work © 2011 Wiley India Pvt. Ltd.",
         "copyright_vi": "Bản gốc © 2011 Wiley India Pvt. Ltd.",
