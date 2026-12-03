@@ -10024,3 +10024,28 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   6 equations, 12 `h4`, 3 problems, TOC rows, `12 of 24` / `12/24` catalog badges
   and 8 live sitemap entries. **FII is 12/24 🟠; next unit is 13 “Optoelectronic
   Sensors”, PDF pp.209–222 / printed pp.189–202.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 13, 2026-12-03
+- Published `dd9d490a`: “Optoelectronic Sensors”, **PDF pp.209–222 = printed
+  pp.189–202** (`PAGES_SRC = 14`), offset **printed = PDF − 20**.
+- Resumed from interrupted drafts: `fii_ch13a…d.py` prose and `fiifig13_a/b.py`
+  figures were already present but uncommitted; completed them with the merged
+  `build/fiifig13.py`, `build/fii_ch13_data.py`, `build/fii_ch13.py`, and QA gates
+  `work/qa_fii_fig13.py` / `work/qa_fii_unit13.py`.
+- Content: 6 learning objectives, 15 `h4`, 15 vector figures, 16 displayed
+  equation lines (one printed number `(13.1)`), 0 tables, 0 problems, 0 refs.
+  Preserved `C = 10 pF`, `R = 50 MΩ`, `r = 100 Ω`, `Dart current`, `Cds (cadmium
+  sulphide)`, `Fiber Optic Transmitter`, the Snell-law double equality, `1 m`
+  distributed sensing, and the `±0.02g` / `±2%` / `20 μm` accuracy values.
+- QA: `reader_fii.py` rebuilt all thirteen built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py`, `qa_fii_fig13.py` and
+  `qa_fii_unit13.py` all PASS — broken 0; Unit 13 figs 1–15, 15 localized
+  captions, 16 equations, 15 `h4`, 6 goals, 13/24 badge, 8 sitemap entries,
+  0 CJK / bare `&` / named entities / Spanish / VI-in-EN; sitemap 1,434 URLs and
+  1,419 language siblings. The gate's equation-number check was corrected after
+  it counted three prose mentions of `Eq. (13.1)`.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 12
+  build; after propagation both returned HTTP 200 with 15 correctly captioned
+  figures each, 16 equations, TOC rows, `13 of 24` / `13/24` catalog badges
+  and 8 live sitemap entries. **FII is 13/24 🟠; next unit is 14 “pH and
+  Viscosity Measurement”, PDF pp.223–232 / printed pp.203–212.**

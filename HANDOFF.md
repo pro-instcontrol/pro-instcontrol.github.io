@@ -1,18 +1,21 @@
-# HANDOFF — Campaign state 2026-12-03 (FII Unit 12 published — reader advancing)
+# HANDOFF — Campaign state 2026-12-03 (FII Unit 13 published — reader advancing)
 
 **State now (2026-12-03):** all previously queued EN/VI units remain complete 🟢, and the
 newly registered *Fundamentals of Industrial Instrumentation* (`fii`) reader is
-advancing at **12/24 🟠**. All 15 originally registered reader books are complete
+advancing at **13/24 🟠**. All 15 originally registered reader books are complete
 (flagship Book 6 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8,
 IPC `ipc` 8/8, PPIC `ppic` 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden
 `bcv` 1/1), plus McMillan 22/22 🟢, Hydrocarbon Processing 19/19 🟢 and ABOK 39/39 🟢.
-**Pushed chapter HEAD `e2f4b668`** is FII Unit 12 “Measurement of Magnetic Field”
-(PDF pp.203–208 = printed pp.183–188, `PAGES_SRC = 6`, offset **printed = PDF − 20**;
-2 learning objectives, 12 `h4`, 5 vector figures, 6 displayed equation lines,
-0 tables, 3 problems, 0 refs). `check_links.py` broken 0; unit QA PASS EN/VI for
-Units 1–12; catalog badge `12 of 24` / `12/24`; sitemap 1,432 URLs / 1,417 siblings.
-Styled EN/VI pages and figure sheet passed structural QA; live EN/VI pages verified.
-Prior HEAD `b176e97c` was FII Unit 11 “Ultrasonic Sensors”
+**Pushed chapter HEAD `dd9d490a`** is FII Unit 13 “Optoelectronic Sensors”
+(PDF pp.209–222 = printed pp.189–202, `PAGES_SRC = 14`, offset **printed = PDF − 20**;
+6 learning objectives, 15 `h4`, 15 vector figures, 16 displayed equation lines with
+only `(13.1)` numbered, 0 tables, 0 problems, 0 refs). `check_links.py` broken 0;
+figure QA and unit QA PASS EN/VI; catalog badge `13 of 24` / `13/24`; sitemap 1,434
+URLs / 1,419 siblings. Live EN/VI pages verified.
+Prior HEAD `e2f4b668` was FII Unit 12 “Measurement of Magnetic Field”
+(PDF pp.203–208 = printed pp.183–188, `PAGES_SRC = 6`; 2 learning objectives,
+12 `h4`, 5 vector figures, 6 displayed equations, 0 tables, 3 problems, 0 refs);
+before that `b176e97c` was FII Unit 11 “Ultrasonic Sensors”
 (3 goals, 12 `h4`, 14 vector figures, 23 equations, 1 table, 0 problems, 0 refs);
 before that `b789afcf` was FII Unit 10 “Piezoelectric Sensors”
 (3 goals, 17 `h4`, 17 vector figures, 20 equations, 0 tables, 0 problems, 0 refs);
@@ -35,13 +38,14 @@ Before that `0120517c` completed ABOK at **39/39 🟢** with Unit 39 “Index”
 
 ## Active reader: FII (`fii`)
 - Unit map and source quirks: `work/fii_survey.md`; raw text `work/fii_raw.txt`.
-  Printed p.1 = PDF p.21, so **printed = PDF − 20**. Next is Unit 13
-  “Optoelectronic Sensors”, printed pp.189–202 / PDF pp.209–222.
+  Printed p.1 = PDF p.21, so **printed = PDF − 20**. Next is Unit 14
+  “pH and Viscosity Measurement”, printed pp.203–212 / PDF pp.223–232.
 - Build with `python build/reader_fii.py` (no argument rebuilds every built
   unit and updates forward navigation), then `python build/reader_book.py fii`,
   `python build/books_site.py`, `python build/make_sitemap.py`,
   `python build/check_links.py`, and the matching gate
-  `python work/qa_fii_unit01.py` / `qa_fii_unit02.py` / … / `qa_fii_unit12.py`.
+  `python work/qa_fii_unit01.py` / `qa_fii_unit02.py` / … / `qa_fii_unit13.py`;
+  Unit 13 also has `work/qa_fii_fig13.py` for its 15 vector figures.
 - **Important:** `build/fii_common.py` `SLUGS["fii"]` must contain only units
   that actually have generated pages. All 24 slugs at once create broken
   “next chapter” links from the latest built unit to an unbuilt unit.
@@ -101,8 +105,9 @@ Business Integration” (8 source pages / printed pp. 333–340, 3 vector
 figures, 0 tables, 6 + 2 refs, 1 author bio); before that `63eae9f8` was Unit
 24 “Industrial Networks” (19 source pages / printed pp. 313–331, 13 vector
 figures, 3 tables, 8 refs, 2 author bios).
-**Next unit:** FII Unit 13 “Optoelectronic Sensors”, PDF pp.209–222 / printed pp.189–202.
-All previously queued books are complete; `fii` is the active reader at 12/24.
+**Next unit:** FII Unit 14 “pH and Viscosity Measurement”, PDF pp.223–232 /
+printed pp.203–212.
+All previously queued books are complete; `fii` is the active reader at 13/24.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).
 Before that `fcea673e` was ABOK Unit 8 “Discrete input/output devices and general

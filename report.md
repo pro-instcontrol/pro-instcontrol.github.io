@@ -3291,4 +3291,42 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   8 live sitemap entries. **FII is 12/24 🟠; next unit is 13 “Optoelectronic Sensors”,
   PDF pp.209–222 / printed pp.189–202.**
 
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 13, 2026-12-03
+- Published `dd9d490a`: “Optoelectronic Sensors”, **PDF pp.209–222 = printed
+  pp.189–202** (`PAGES_SRC = 14`), offset **printed = PDF − 20**. PDF p.209 is the
+  chapter opener carrying chapter number 13.
+- New files: `build/fii_ch13a…d.py`, shared data `build/fii_ch13_data.py`,
+  figure suppliers `build/fiifig13_a.py` / `fiifig13_b.py` merged by
+  `build/fiifig13.py`, integrator `build/fii_ch13.py`, and QA gates
+  `work/qa_fii_fig13.py` / `work/qa_fii_unit13.py`. Registration added the Unit 13
+  slug to `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved the
+  `books_site.py` badge to `("progress", 24, 13)`. All built FII units were
+  regenerated so Unit 12 links forward to Unit 13.
+- Content: 6 learning objectives, 15 `h4`, 15 XML-valid vector figures, **16
+  displayed equation lines** (only the first Snell-law line carries printed
+  number `(13.1)`), 0 tables, 0 problems and 0 references. Coverage runs from
+  photoconductivity and photodiode circuits through photocurrent applications,
+  fibre transmission and total internal reflection, fibre optic switches, and
+  intrinsic/extrinsic fibre sensors.
+- Fidelity: retained printed `C = 10 pF`, `R = 50 MΩ`, `r = 100 Ω`, the odd label
+  `Dart current`, `Cds (cadmium sulphide)`, the heading `Fiber Optic Transmitter`,
+  the double equality `sin αc = sin α0 = (n1/n0) sin α1`, `over distances of up
+  to 1 m`, and the accuracy/resolution values `±0.02g` at `±5g`, `±2%` up to
+  `100g`, and `20 μm` from eight strain-gauged cantilever beams. Figure 13.6's
+  printed caption had no period; our caption adds one by house style.
+- QA: `python build/reader_fii.py` rebuilt all thirteen built units;
+  `reader_book.py fii`, `books_site.py`, `make_sitemap.py`, `check_links.py`,
+  `work/qa_fii_fig13.py` and `work/qa_fii_unit13.py` all PASS — broken 0; Unit 13
+  figs 1–15, 15 valid SVGs with localized captions, 16 equations, one `(13.1)`
+  equation number, 15 `h4`, 6 goals, 0 tables, 13/24 badge, 8 sitemap entries,
+  0 CJK / bare `&` / named entities / Spanish / VI-in-EN; sitemap 1,434 URLs and
+  1,419 language siblings. A first page-QA run flagged `Eq. (13.1)` prose
+  mentions as equation numbers; the gate was narrowed to the rendered
+  `<span class="n">(13.1)</span>` marker.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 12
+  build; after propagation both returned HTTP 200 with 15 correctly captioned
+  figures each, 16 equations, TOC rows, `13 of 24` / `13/24` catalog badges and
+  8 live sitemap entries. **FII is 13/24 🟠; next unit is 14 “pH and Viscosity
+  Measurement”, PDF pp.223–232 / printed pp.203–212.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
