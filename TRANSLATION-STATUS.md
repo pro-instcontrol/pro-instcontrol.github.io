@@ -9969,3 +9969,31 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   20 equations, 17 `h4`, TOC rows, `10 of 24` / `10/24` catalog badges and 8 live
   sitemap entries. **FII is 10/24 🟠; next unit is 11 “Ultrasonic Sensors”, PDF
   pp.193–202 / printed pp.173–182.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 11, 2026-12-03
+- Published `b176e97c`: “Ultrasonic Sensors”, **PDF pp.193–202 = printed
+  pp.173–182** (`PAGES_SRC = 10`), offset **printed = PDF − 20**. PDF p.193 is the
+  chapter opener carrying chapter number 11.
+- Source renders `work/fii_unit11_pages/p193.png`–`p202.png` and two contact sheets
+  were used because the text layer flattens fractions, roots and subscripts and
+  emits a control character in the Doppler section. The brief `work/fii_ch11_brief.md`
+  fixed the module map: two figure suppliers (`fiifig11_a/b.py`) merged by
+  `fiifig11.py`, three prose modules (`fii_ch11a…c.py`), shared `fii_ch11_data.py`
+  and integrator `fii_ch11.py`.
+- Content: 3 learning objectives, 12 `h4`, 14 XML-valid vector figures, **23 displayed
+  equation lines** and 1 table (11.1); 0 problems and 0 references. Fig. 11.12 keeps
+  the printed `8.0 MHz ± Δf` against the raw-text duplicate; p.182 keeps `as c ≫ u`;
+  Table 11.1 retains Quartz/Air `1.00` and `1.1 × 10−4`; the velocity notation
+  `ẋ = u = x`, `ZᴹIN`, `αR`, `αT` and `TR` are preserved.
+- QA: `python build/reader_fii.py` rebuilt all eleven built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py` and the new gate
+  `work/qa_fii_unit11.py` all PASS — broken 0; Unit 11 figs 1–14, 14 localized
+  captions, 23 equations, 12 `h4`, 3 goals, 1 table, 11/24 badge, 8 sitemap
+  entries, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN; sitemap 1,430
+  URLs and 1,415 language siblings. A first build failed because `table()` takes
+  three arguments; fixed by unpacking `table(*TABLE111)` in both language bodies.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 10 build;
+  after propagation both returned HTTP 200 with 14 correctly captioned figures each,
+  23 equations, 12 `h4`, 1 table, TOC rows, `11 of 24` / `11/24` catalog badges and
+  8 live sitemap entries. **FII is 11/24 🟠; next unit is 12 “Measurement of Magnetic
+  Field”, PDF pp.203–208 / printed pp.183–188.**
