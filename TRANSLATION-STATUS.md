@@ -9913,3 +9913,30 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   the shell.
   **FII is 8/24 🟠; next unit is 9 “Signal Conditioning Circuits”, PDF
   pp.155–180 / printed pp.135–160.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 9, 2026-12-03
+- Published `12ddc184`: “Signal Conditioning Circuits”, **PDF pp.155–180 = printed
+  pp.135–160** (`PAGES_SRC = 26`), offset **printed = PDF − 20**. PDF p.155 is the
+  chapter opener carrying chapter number 9.
+- Source renders `work/fii_unit09_pages/p155.png`–`p180.png` and three contact sheets
+  were used because the raw text layer scrambles the learning objectives, almost every
+  equation and the circuit labels. The brief `work/fii_ch09_brief.md` fixed the module
+  map: three figure suppliers (`fiifig09_a/b/c.py`) merged by `fiifig09.py`, four prose
+  modules (`fii_ch09a…d.py`), shared `fii_ch09_data.py` and integrator `fii_ch09.py`.
+- Content: 4 learning objectives, 33 `h4`, 22 XML-valid vector figures, **127 displayed
+  equation lines**, 1 transcribed table and 0 problems/references. Table 9.1 keeps all
+  five parameter→resistor rows and `R₆ = 1/(K√b)`. Fig. 9.3 keeps its printed caption
+  `Mixed feedback topology` despite the §9.2.3 heading; Figs 9.10/9.11 keep captions
+  preceding their prose; printed `ωz`, `ωp`, `Qp`, `Qz`, `√b`, `de-multiplexing`,
+  `Sallen-and-Key`, `MOSFET-C` and all `R1`–`R8` / `C1`–`C4` designators are retained.
+- QA: `python build/reader_fii.py` rebuilt all nine built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py` and the new gate
+  `work/qa_fii_unit09.py` all PASS — broken 0; Unit 9 figs 1–22, 22 localized captions,
+  127 equations, 33 `h4`, 4 goals, 1 table, 9/24 badge, 8 sitemap entries, 0 CJK /
+  bare `&` / named entities / Spanish / VI-in-EN; sitemap 1,426 URLs and 1,411 language
+  siblings.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 8 build;
+  after propagation both returned HTTP 200 with 22 correctly captioned figures each,
+  127 equations, 1 table, TOC rows, `9 of 24` / `9/24` catalog badges and 8 live
+  sitemap entries. **FII is 9/24 🟠; next unit is 10 “Piezoelectric Sensors”, PDF
+  pp.181–192 / printed pp.161–172.**

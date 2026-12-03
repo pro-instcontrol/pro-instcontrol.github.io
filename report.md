@@ -5,14 +5,17 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-02):** *Fundamentals of Industrial Instrumentation* Unit 8
-“Flapper-Nozzle System” (`53908af8`) was pushed at **8/24 🟠**. The unit covers
-**PDF pp.145–154 = printed pp.125–134**, `PAGES_SRC = 10`, with offset
-**printed = PDF − 20**. Content: 5 learning objectives, 9 `h4`, 13 vector figures,
-17 displayed equation lines, 0 tables, 0 problems and 0 references.
-`check_links.py` broken 0; unit QA PASS EN/VI for Units 1–8; `sitemap.xml` has 1,424 URLs
-with 1,409 language siblings. Full styled EN/VI pages and the figure sheet passed visual QA.
-Prior publication (2026-12-02): FII Unit 7 “Flowmeter” (`f3804270`)
+**Latest publication (2026-12-03):** *Fundamentals of Industrial Instrumentation* Unit 9
+“Signal Conditioning Circuits” (`12ddc184`) was pushed at **9/24 🟠**. The unit covers
+**PDF pp.155–180 = printed pp.135–160**, `PAGES_SRC = 26`, with offset
+**printed = PDF − 20**. Content: 4 learning objectives, 33 `h4`, 22 vector figures,
+127 displayed equation lines, 1 table, 0 problems and 0 references.
+`check_links.py` broken 0; unit QA PASS EN/VI for Units 1–9; `sitemap.xml` has 1,426 URLs
+with 1,411 language siblings. Live EN/VI pages, TOC rows, `9 of 24` / `9/24` badges and
+8 sitemap entries verified after Pages propagation.
+Prior publication (2026-12-02): FII Unit 8 “Flapper-Nozzle System” (`53908af8`)
+at **8/24 🟠** (PDF pp.145–154 = printed pp.125–134, 5 goals, 9 `h4`, 13 figures,
+17 equations); FII Unit 7 “Flowmeter” (`f3804270`)
 at **7/24 🟠** (PDF pp.111–144 = printed pp.91–124, 19 goals, 47 `h4`, 37 figures,
 78 equations, 12 problems); FII Unit 6 “Pressure Sensors” (`07790e88`)
 at **6/24 🟠** (PDF pp.97–110 = printed pp.77–90, 4 goals, 17 `h4`, 17 figures,
@@ -3151,5 +3154,38 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   are the two pre-existing Google Fonts URL separators in the shell.
   **FII is 5/24 🟠; next unit is 6 “Pressure Sensors”, PDF pp.97–110 /
   printed pp.77–90.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 9, 2026-12-03
+- Published `12ddc184`: “Signal Conditioning Circuits”, **PDF pp.155–180 = printed
+  pp.135–160** (`PAGES_SRC = 26`), offset **printed = PDF − 20**. PDF p.155 is the
+  chapter opener carrying chapter number 9.
+- New files: `work/fii_ch09_brief.md`, `build/fiifig09_common.py`, three figure
+  suppliers `build/fiifig09_a/b/c.py` merged by `build/fiifig09.py`, four prose
+  modules `build/fii_ch09a…d.py`, shared data `build/fii_ch09_data.py`, integrator
+  `build/fii_ch09.py` and built-page gate `work/qa_fii_unit09.py`. Registration added
+  the Unit 9 slug to `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved
+  the `books_site.py` badge to `("progress", 24, 9)`. All built FII units were
+  regenerated so Unit 8 links forward to Unit 9.
+- Content: 4 learning objectives, 33 `h4`, 22 XML-valid vector figures, **127 displayed
+  equation lines**, 1 transcribed table (Table 9.1), 0 problems and 0 references. The
+  text layer scrambles the learning objectives, nearly every equation and all circuit
+  labels; printed order and notation were restored from rendered pages.
+- Fidelity: printed caption `Mixed feedback topology` for Fig. 9.3 is retained despite
+  the §9.2.3 heading `Enhanced Negative Feedback Topology`; Figs 9.10/9.11 keep captions
+  preceding their prose; Table 9.1's spaced caption, five parameter→resistor rows and
+  the relation `R₆ = 1/(K√b)` are retained. Printed symbols `ωz`, `ωp`, `Qp`, `Qz`,
+  `√b`, `de-multiplexing`, `Sallen-and-Key`, `MOSFET-C` and all `R1`–`R8` / `C1`–`C4`
+  designators are preserved.
+- QA: `python build/reader_fii.py` rebuilt all nine built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py` and `work/qa_fii_unit09.py`
+  all PASS — broken 0; Unit 9 figs 1–22, 22 valid SVGs with localized captions, 127
+  equations, 33 `h4`, 4 goals, 1 table, 9/24 progress badge, 8 sitemap entries,
+  0 CJK / bare `&` / named entities / Spanish / VI-in-EN; sitemap 1,426 URLs and 1,411
+  language siblings.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 8 build;
+  after propagation both returned HTTP 200 with 22 correctly captioned figures each,
+  127 equations, 1 table, TOC rows, `9 of 24` / `9/24` catalog badges and 8 live
+  sitemap entries. **FII is 9/24 🟠; next unit is 10 “Piezoelectric Sensors”, PDF
+  pp.181–192 / printed pp.161–172.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
