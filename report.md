@@ -3366,4 +3366,44 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   badges and 8 live sitemap entries. **FII is 14/24 🟠; next unit is 15
   “Dissolved Oxygen Sensors”, PDF pp.233–248 / printed pp.213–228.**
 
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 15, 2026-12-03
+- Published `eca447a5`: “Dissolved Oxygen Sensors”, **PDF pp.233–248 =
+  printed pp.213–228** (`PAGES_SRC = 16`), offset **printed = PDF − 20**. PDF
+  p.233 is the chapter opener carrying chapter number 15; Chapter 16 starts at
+  PDF p.249 / printed p.229.
+- New files: `build/fiifig15_a.py` / `fiifig15_b.py`, merged registry
+  `build/fiifig15.py`, prose modules `build/fii_ch15a.py` / `fii_ch15b.py` /
+  `fii_ch15c.py`, shared data `build/fii_ch15_data.py`, integrator
+  `build/fii_ch15.py`, and QA gates `work/qa_fii_fig15.py` /
+  `work/qa_fii_unit15.py`. Registration added the Unit 15 slug to
+  `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved the
+  `books_site.py` badge to `("progress", 24, 15)`. All built FII units were
+  regenerated so Unit 14 links forward to Unit 15.
+- Content: 7 learning objectives, 21 `h4`, 10 vector figures, **31 displayed
+  equation lines** (20 numbered `(15.1)`–`(15.20)` plus 11 unnumbered reaction
+  and calibration expressions), 0 tables, 0 problems and 0 references. Coverage
+  runs from polarographic and galvanic electrodes through one-/three-layer
+  diffusion models, Clark, Mancy, Mackereth and Borkowski–Johnson electrodes,
+  instrumentation and calibration.
+- Fidelity: retained printed `DO₂`, capital `I_S` in `(15.10)`, the four-line
+  chain under one number `(15.12)`, `≫` in `(15.15)`–`(15.16)`, barred `P` and
+  `T` symbols in `(15.17)`–`(15.20)`, `0.6–0.8 V`, `25 μm Teflon`,
+  `50 μm Teflon`, `0.2–1 μm`, `15% NH₄OH`, `±0.1°C`, `1 × 10⁻¹¹ A`,
+  `7 × 10¹⁰ Ω`, `72 hours`, `22,414(760)/(1000a)`, and the `one-layer` text
+  against the `Single-Layer` heading in §15.5.
+- QA: `python build/reader_fii.py` rebuilt all fifteen built units;
+  `reader_book.py fii`, `books_site.py`, `make_sitemap.py`, `check_links.py`,
+  `work/qa_fii_fig15.py` and `work/qa_fii_unit15.py` all PASS — broken 0;
+  Unit 15 figs 1–10, 10 valid SVGs with localized captions, 31 equations,
+  20 equation numbers, 21 `h4`, 7 goals, 0 tables, 15/24 badge, 8 sitemap
+  entries, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN; sitemap
+  1,438 URLs and 1,423 language siblings. Figure QA initially caught label
+  overlap in Fig. 15.1; axis and panel labels were moved lower, and unsupported
+  subscript markup in SVG labels was replaced with plain `T_m`/`P_e`/`P_m`.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 14
+  build; after propagation both returned HTTP 200 with 10 correctly captioned
+  figures, 31 equations, TOC rows, `15 of 24` / `15/24` catalog badges and 8
+  live sitemap entries. **FII is 15/24 🟠; next unit is 16 “Gas
+  Chromatography”, PDF pp.249–254 / printed pp.229–234.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

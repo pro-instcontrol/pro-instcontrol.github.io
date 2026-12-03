@@ -10077,3 +10077,33 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   figures, 19 equations, 1 table, TOC rows, `14 of 24` / `14/24` catalog
   badges and 8 live sitemap entries. **FII is 14/24 🟠; next unit is 15
   “Dissolved Oxygen Sensors”, PDF pp.233–248 / printed pp.213–228.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 15, 2026-12-03
+- Published `eca447a5`: “Dissolved Oxygen Sensors”, **PDF pp.233–248 =
+  printed pp.213–228** (`PAGES_SRC = 16`), offset **printed = PDF − 20**. PDF
+  p.233 is the chapter opener; Chapter 16 starts at PDF p.249 / printed p.229.
+- New files: `build/fiifig15_a/b.py`, merged `build/fiifig15.py`,
+  `build/fii_ch15a/b/c.py`, `build/fii_ch15_data.py`, `build/fii_ch15.py`, and
+  QA gates `work/qa_fii_fig15.py` / `work/qa_fii_unit15.py`. Registration
+  updated in `fii_common.py`, `reader_book.py` and `books_site.py`
+  (badge 15/24); all built FII units regenerated for forward navigation.
+- Content: 7 objectives, 21 `h4`, 10 vector figures, 31 displayed equation
+  lines (numbered 15.1–15.20 plus 11 unnumbered reaction/calibration
+  expressions), 0 tables/problems/refs. Preserved `DO₂`, capital `I_S` in
+  (15.10), the four-line chain under (15.12), `≫` in (15.15)–(15.16), barred
+  `P`/`T` in (15.17)–(15.20), `0.6–0.8 V`, `25 μm Teflon`, `50 μm Teflon`,
+  `0.2–1 μm`, `15% NH₄OH`, `±0.1°C`, `1 × 10⁻¹¹ A`, `7 × 10¹⁰ Ω`,
+  `72 hours`, `22,414(760)/(1000a)`, and `one-layer` against `Single-Layer`.
+- QA: `reader_fii.py` rebuilt all fifteen built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py`, `qa_fii_fig15.py` and
+  `qa_fii_unit15.py` all PASS — broken 0; Unit 15 figs 1–10, 10 localized
+  captions, 31 equations, 20 equation numbers, 21 `h4`, 7 goals, 15/24 badge,
+  8 sitemap entries, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN;
+  sitemap 1,438 URLs and 1,423 language siblings. Figure QA initially caught
+  Fig. 15.1 label overlap; labels were moved and unsupported `<sub>` inside
+  SVG text was replaced with plain `T_m`/`P_e`/`P_m`.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 14
+  build; after propagation both returned HTTP 200 with 10 correctly captioned
+  figures, 31 equations, TOC rows, `15 of 24` / `15/24` catalog badges and 8
+  live sitemap entries. **FII is 15/24 🟠; next unit is 16 “Gas
+  Chromatography”, PDF pp.249–254 / printed pp.229–234.**
