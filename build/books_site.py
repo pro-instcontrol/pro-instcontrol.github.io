@@ -516,7 +516,7 @@ TRANSLATED = {
     "electrical installations in hazardous areas": ("full", 22, 22),
     "hydrocarbon processing": ("full", 19, 19),
     "automation body of knowledge": ("full", 39, 39),
-    "fundamentals of industrial instrumentation": ("progress", 24, 16),
+    "fundamentals of industrial instrumentation": ("progress", 24, 17),
 }
 
 # level -> (vietnamese format, english format); %d/%d are done/total
