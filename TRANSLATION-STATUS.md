@@ -10049,3 +10049,31 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   figures each, 16 equations, TOC rows, `13 of 24` / `13/24` catalog badges
   and 8 live sitemap entries. **FII is 13/24 🟠; next unit is 14 “pH and
   Viscosity Measurement”, PDF pp.223–232 / printed pp.203–212.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 14, 2026-12-03
+- Published `f0e4fa14`: “pH and Viscosity Measurement”, **PDF pp.223–232 =
+  printed pp.203–212** (`PAGES_SRC = 14` for the previous unit; this unit uses
+  `PAGES_SRC = 10`), offset **printed = PDF − 20**.
+- New files: `build/fii_ch14a/b.py`, `build/fii_ch14_data.py`,
+  `build/fiifig14.py`, `build/fii_ch14.py`, and QA gates
+  `work/qa_fii_fig14.py` / `work/qa_fii_unit14.py`. Registration updated in
+  `fii_common.py`, `reader_book.py` and `books_site.py` (badge 14/24); all
+  built FII units regenerated for forward navigation.
+- Content: 3 learning objectives, 16 `h4`, 10 vector figures, 19 displayed
+  equation lines (11 numbered 14.1–14.11), 1 table with 11 pH values and
+  1 problem. Preserved `R = 8314 J/kgmolK`, `F = 9.647 × 10⁷ C/kgmol`,
+  `V₀ = −1.98 × 10⁻⁴ T in pH units`, `dV/dy` versus `dv/dy`, `Saybolt
+  viscosimeter`, Fig. 14.9 dimensions and the singular `Problem` heading.
+- QA: `reader_fii.py` rebuilt all fourteen built units; `reader_book.py fii`,
+  `books_site.py`, `make_sitemap.py`, `check_links.py`, `qa_fii_fig14.py` and
+  `qa_fii_unit14.py` all PASS — broken 0; Unit 14 figs 1–10, 10 localized
+  captions, 19 equations, 11 equation numbers, 16 `h4`, 3 goals, 1 table /
+  12 `<tr>`, 1 problem label, 14/24 badge, 8 sitemap entries, 0 CJK / bare
+  `&` / named entities / Spanish / VI-in-EN; sitemap 1,436 URLs and 1,421
+  language siblings. The gate's problem check was narrowed after counting
+  the Figure 14.10 caption as a second `Problem 1.` label.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 13
+  build; after propagation both returned HTTP 200 with 10 correctly captioned
+  figures, 19 equations, 1 table, TOC rows, `14 of 24` / `14/24` catalog
+  badges and 8 live sitemap entries. **FII is 14/24 🟠; next unit is 15
+  “Dissolved Oxygen Sensors”, PDF pp.233–248 / printed pp.213–228.**

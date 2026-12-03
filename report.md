@@ -3329,4 +3329,41 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   8 live sitemap entries. **FII is 13/24 🟠; next unit is 14 “pH and Viscosity
   Measurement”, PDF pp.223–232 / printed pp.203–212.**
 
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 14, 2026-12-03
+- Published `f0e4fa14`: “pH and Viscosity Measurement”, **PDF pp.223–232 =
+  printed pp.203–212** (`PAGES_SRC = 10`), offset **printed = PDF − 20**. PDF
+  p.223 is the chapter opener carrying chapter number 14; Chapter 15 starts at
+  PDF p.233 / printed p.213.
+- New files: `build/fii_ch14a.py` / `fii_ch14b.py`, shared data
+  `build/fii_ch14_data.py`, figure supplier `build/fiifig14.py`, integrator
+  `build/fii_ch14.py`, and QA gates `work/qa_fii_fig14.py` /
+  `work/qa_fii_unit14.py`. Registration added the Unit 14 slug to
+  `fii_common.SLUGS`, its `done` entry in `reader_book.py`, and moved the
+  `books_site.py` badge to `("progress", 24, 14)`. All built FII units were
+  regenerated so Unit 13 links forward to Unit 14.
+- Content: 3 learning objectives, 16 `h4`, 10 vector figures, **19 displayed
+  equation lines** (`(14.1)`–`(14.11)` numbered plus eight unnumbered),
+  Table 14.1 with 11 pH values, and one end-of-chapter problem. Coverage runs
+  from pH definition and glass/calomel/combined electrodes through viscosity,
+  rotating concentric cylinders, capillary flow and the Saybolt viscosimeter.
+- Fidelity: retained printed `R = 8314 J/kgmolK`, `F = 9.647 × 10⁷ C/kgmol`,
+  `C_R = 1.0 for 1 N HCl`, `V₀ = −1.98 × 10⁻⁴ T in pH units`, the `dV/dy`
+  against `dv/dy` distinction, `Analog device AD 5449 op-amp`, the spelling
+  `Saybolt viscosimeter`, the Fig. 14.9 dimensions (`8.65 cm for 60 ml`,
+  `2.975`, `8.8 cm`, `0.9 cm`, `2.46 cm`), and the singular `Problem` heading.
+- QA: `python build/reader_fii.py` rebuilt all fourteen built units;
+  `reader_book.py fii`, `books_site.py`, `make_sitemap.py`, `check_links.py`,
+  `work/qa_fii_fig14.py` and `work/qa_fii_unit14.py` all PASS — broken 0;
+  Unit 14 figs 1–10, 10 valid SVGs with localized captions, 19 equations,
+  11 equation numbers, 16 `h4`, 3 goals, 1 table / 12 `<tr>`, 1 problem label,
+  14/24 badge, 8 sitemap entries, 0 CJK / bare `&` / named entities /
+  Spanish / VI-in-EN; sitemap 1,436 URLs and 1,421 language siblings. A first
+  page-QA run counted the Figure 14.10 caption as a second `Problem 1.` label;
+  the gate was narrowed to prose outside captions.
+- Live: deep EN/VI URLs initially returned 404 while Pages served the Unit 13
+  build; after propagation both returned HTTP 200 with 10 correctly captioned
+  figures, 19 equations, 1 table, TOC rows, `14 of 24` / `14/24` catalog
+  badges and 8 live sitemap entries. **FII is 14/24 🟠; next unit is 15
+  “Dissolved Oxygen Sensors”, PDF pp.233–248 / printed pp.213–228.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
