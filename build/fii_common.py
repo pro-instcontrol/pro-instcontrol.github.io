@@ -32,6 +32,7 @@ SLUGS["fii"] = {
     6: "ch06-pressure-sensors",
     7: "ch07-flowmeter",
     8: "ch08-flapper-nozzle-system",
+    9: "ch09-signal-conditioning-circuits",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
