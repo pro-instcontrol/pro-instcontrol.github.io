@@ -1474,6 +1474,7 @@ BOOKS = {
             20: "ch20-solutions-to-problems",
             21: "ch21-objective-type-questions",
             22: "ch22-appendix-i-orifice-venturi-tables",
+            23: "ch23-appendix-ii-thermocouple-tables",
         },
         "copyright_en": "Original work © 2011 Wiley India Pvt. Ltd.",
         "copyright_vi": "Bản gốc © 2011 Wiley India Pvt. Ltd.",
