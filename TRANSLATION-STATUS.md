@@ -10330,3 +10330,27 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 - Live: deep EN/VI URLs initially negative-cached 404 after push; rechecked
   after propagation. **FII is 23/24 🟠; next unit is 24 “Index”, PDF
   pp.343–348 / printed pp.323–328 (final unit).**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 24, 2026-12-03
+- Published `1c207f93`: “Index”, **PDF pp.343–348 = printed pp.323–328**
+  (`PAGES_SRC = 6`), offset printed = PDF − 20. Completes FII at **24/24 🟢**.
+- New files: `work/fii_unit24_pages/p343.png`–`p348.png`,
+  `work/fii_ch24_entries.json`, `work/fii_ch24_survey.md`,
+  `work/fii_ch24_brief.md`, `work/gen_fii_ch24_data.py`,
+  `build/fii_ch24_data.py`, `build/fii_ch24.py` and
+  `work/qa_fii_unit24.py`. Three-point registration: `ch24-index` in
+  `SLUGS`, `BOOKS["fii"]["done"]`, and badge `("full", 24, 24)`.
+- Content: 294 index entries under 24 letters A–Z without Y. Removed one
+  stray `Index` running header from 295 extracted lines. Repaired OCR word
+  splits (`fi lter`, `amplifi er`, `coeffi cient`, `fl ow`, `fi rst`,
+  `fl apper`, `fl ange`, `fi bre`, `refl ection`). Preserved printed
+  en-dash ranges, `219f`, `(I/P)`, `see` cross-references and British
+  spellings in both language views; localized only headings and notes.
+- QA: page gate PASS EN/VI — 1 `h2`, 25 `h3`, 294 `<li>`, 0 `h4`/figures/
+  tables/equations/refs, 0 CJK / bare `&` / named entities / Spanish /
+  VI-in-EN; TOC row, 24-of-24 badge, 8 sitemap entries. `check_links.py`
+  broken 0; sitemap 1,456 URLs with 1,441 language siblings.
+- Live: raw GitHub EN/VI copies returned HTTP 200; deep Pages EN/VI URLs
+  were still negative-cached 404 and the catalog showed `23 of 24` at the
+  time of this status update. Recheck after propagation to confirm the
+  final `24 of 24` / `24/24` badges and both deep URLs.

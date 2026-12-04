@@ -5,14 +5,15 @@
 **Working copy:** `C:\Users\Phamd\WorkBuddy AI\2026-10-29-10-38-18\`
 **Campaign directive (verbatim):** *"always add all figures, split chapters and TOC, links to TOC,
 same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Spanish**.
-**Latest publication (2026-12-03):** *Fundamentals of Industrial Instrumentation* Unit 12
-“Measurement of Magnetic Field” (`e2f4b668`) was pushed at **12/24 🟠**. The unit covers
-**PDF pp.203–208 = printed pp.183–188**, `PAGES_SRC = 6`, with offset
-**printed = PDF − 20**. Content: 2 learning objectives, 12 `h4`, 5 vector figures,
-6 displayed equation lines, 0 tables, 3 problems and 0 references.
-`check_links.py` broken 0; unit QA PASS EN/VI for Units 1–12; `sitemap.xml` has 1,432 URLs
-with 1,417 language siblings. Live EN/VI pages, TOC rows, `12 of 24` / `12/24` badges and
-8 sitemap entries verified after Pages propagation.
+**Latest publication (2026-12-03):** *Fundamentals of Industrial Instrumentation* Unit 24
+“Index” (`1c207f93`) was pushed, completing the reader at **24/24 🟢**. The unit covers
+**PDF pp.343–348 = printed pp.323–328**, `PAGES_SRC = 6`, with offset
+**printed = PDF − 20**. Content: 294 index entries under 24 letter headings, 1 subtitle
+`h3`, 0 figures/tables/equations/refs. `check_links.py` broken 0;
+`work/qa_fii_unit24.py` PASS EN/VI; `sitemap.xml` has 1,456 URLs with 1,441 language
+siblings; catalog badge `24 of 24` / `24/24`; 8 sitemap entries for the unit. Live EN/VI
+deep URLs were being checked after Pages propagation at the time of this status update
+(raw GitHub copies returned HTTP 200).
 Prior publication (2026-12-03): FII Unit 11 “Ultrasonic Sensors” (`b176e97c`)
 at **11/24 🟠** (PDF pp.193–202 = printed pp.173–182, 3 goals, 12 `h4`, 14 figures,
 23 equations, 1 table); before that FII Unit 10 “Piezoelectric Sensors” (`b789afcf`)
@@ -47,7 +48,7 @@ printed typo `fevelopment 404`, TOC rows, EN `Fully translated · 39 of 39` and 
 `Đã dịch đầy đủ · 39/39` catalog badges, and 8 sitemap entries.
 Prior HEAD `665c1170` was Unit 38 “Appendix A: Control Equipment Structure”
 (13 source pages, 14 vector figures, 15 `h4`, 3 refs; offset printed = PDF − 16).
-**Next unit:** FII Unit 13 “Optoelectronic Sensors”, PDF pp.209–222 / printed pp.189–202.
+**Next unit:** none — every queued reader, including FII at 24/24 🟢, is now complete.
 **Status (2026-11-28):** **all 15 originally registered reader books complete and live 🟢**, plus the newly completed McMillan reader at 22/22 🟢 and the new Hydrocarbon Processing reader at 19/19 🟢 (rows below;
 flagship Book 6 *Valve Selection Handbook* 🟢 21/21, Emerson `cvh6` 🟢 15/15, IIH `iih` 🟢 8/8,
 IPC `ipc` 🟢 8/8, PPIC `ppic` 🟢 11/11, Baumann `cvp` 🟢 32/32, R. STAHL ExProtection `expb` 🟢
@@ -3684,5 +3685,34 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
 - Live: deep EN/VI URLs initially negative-cached 404 after push; rechecked
   after propagation. **FII is 23/24 🟠; next unit is 24 “Index”, PDF
   pp.343–348 / printed pp.323–328 (final unit).**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 24, 2026-12-03
+- Published `1c207f93`: “Index”, **PDF pp.343–348 = printed pp.323–328**
+  (`PAGES_SRC = 6`), offset **printed = PDF − 20**. This is the final FII
+  unit; the reader is **24/24 🟢**.
+- New files: `work/fii_unit24_pages/p343.png`–`p348.png`,
+  `work/fii_ch24_entries.json`, `work/fii_ch24_survey.md`,
+  `work/fii_ch24_brief.md`, `work/gen_fii_ch24_data.py`,
+  `build/fii_ch24_data.py`, `build/fii_ch24.py` and
+  `work/qa_fii_unit24.py`. Three-point registration: slug `ch24-index` in
+  `fii_common.SLUGS` and `BOOKS["fii"]["done"]`, badge `("full", 24, 24)`.
+- Content: **294 index entries** under **24 letter headings**
+  `A B C D E F G H I J K L M N O P Q R S T U V W Z`; the stray running
+  header `Index` was removed, leaving 294 from 295 extracted lines. OCR
+  splits such as `fi lter`, `amplifi er`, `coeffi cient`, `fl ow`, `fi rst`,
+  `fl apper`, `fl ange`, `fi bre` and `refl ection` were repaired. Printed
+  quirks retained: en-dash page ranges, `219f`, `(I/P)`, `see`
+  cross-references and British spellings. Terms and page numbers remain in
+  printed English in both views; only headings, intro, key-term note, source
+  note and copyright line are localized in Vietnamese.
+- QA: page gate PASS EN/VI — 1 `h2`, 25 `h3` (Index subtitle plus 24
+  letters), 294 `<li>`, 0 `h4`/figures/tables/equations/refs, 0 CJK / bare
+  `&` / named entities / Spanish / VI-in-EN; TOC row, 24-of-24 badge, 8
+  sitemap entries. `check_links.py` broken 0; sitemap 1,456 URLs with
+  1,441 language siblings.
+- Live: raw GitHub EN/VI copies returned HTTP 200; deep Pages EN/VI URLs
+  were still negative-cached 404 while the catalog showed `23 of 24` at
+  the time of this status update. Recheck after propagation to confirm
+  `24 of 24` / `24/24`.
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

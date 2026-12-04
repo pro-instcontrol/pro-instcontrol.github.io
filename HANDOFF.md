@@ -1,18 +1,21 @@
-# HANDOFF — Campaign state 2026-12-03 (FII Unit 23 published — reader advancing)
+# HANDOFF — Campaign state 2026-12-03 (FII complete at 24/24 🟢)
 
-**State now (2026-12-03):** all previously queued EN/VI units remain complete 🟢, and the
-newly registered *Fundamentals of Industrial Instrumentation* (`fii`) reader is
-advancing at **23/24 🟠**. All 15 originally registered reader books are complete
-(flagship Book 6 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8,
-IPC `ipc` 8/8, PPIC `ppic` 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden
-`bcv` 1/1), plus McMillan 22/22 🟢, Hydrocarbon Processing 19/19 🟢 and ABOK 39/39 🟢.
-**Pushed chapter HEAD `f59cf092`** is FII Unit 23 “Appendix II: Thermocouple
-Tables” (PDF pp.337–342 = printed pp.317–322, `PAGES_SRC = 6`, offset **printed
-= PDF − 20**; 6 type definitions, one 7-column table with 204 temperature
-rows from −270 °C to 1760 °C, 0 figures/equations). `check_links.py` broken
-0; page QA PASS EN/VI; catalog badge `23 of 24` / `23/24 chương`; sitemap
-1,454 URLs with 8 entries for the unit. Live EN/VI pages verified after
-propagation. Prior HEAD `c9c7dc12` was Unit 22 “Appendix I: Tables for Orifice
+**State now (2026-12-03):** every queued EN/VI reader is complete 🟢, including the
+newly registered *Fundamentals of Industrial Instrumentation* (`fii`) at **24/24 🟢**.
+All 15 originally registered reader books are complete (flagship Book 6 *Valve
+Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8, IPC `ipc` 8/8,
+PPIC `ppic` 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden `bcv` 1/1),
+plus McMillan 22/22 🟢, Hydrocarbon Processing 19/19 🟢 and ABOK 39/39 🟢.
+**Pushed chapter HEAD `1c207f93`** is FII Unit 24 “Index” (PDF pp.343–348 =
+printed pp.323–328, `PAGES_SRC = 6`, offset **printed = PDF − 20**; 294 index
+entries under 24 letters A–Z without Y, 0 figures/tables/equations/refs).
+`check_links.py` broken 0; page QA PASS EN/VI; catalog badge `24 of 24` /
+`24/24`; sitemap 1,456 URLs with 8 entries for the unit. Raw GitHub EN/VI
+copies returned HTTP 200; deep Pages URLs were still negative-cached 404 at
+the time of this status update and need one final live recheck. Prior HEAD
+`f59cf092` was Unit 23 “Appendix II: Thermocouple Tables” (PDF pp.337–342 =
+printed pp.317–322, `PAGES_SRC = 6`; 6 type definitions, one 7-column table
+with 204 rows, 0 figures/equations). Before that `c9c7dc12` was Unit 22 “Appendix I: Tables for Orifice
 Meter and Venturimeter” (PDF pp.335–336 = printed pp.315–316, `PAGES_SRC = 2`;
 3 coefficient tables / 13 rows, 1 equation). Before that `21a674cb` was FII
 Unit 21 “Objective Type Questions and Answers” (PDF pp.315–334 = printed
@@ -66,19 +69,19 @@ Before that `0120517c` completed ABOK at **39/39 🟢** with Unit 39 “Index”
 (PDF pp.476–498 = printed pp.497–519, 1,004 bilingual index entries, printed typo
 `fevelopment 404` retained); live EN/VI badges showed `39 of 39` / `39/39`.
 
-## Active reader: FII (`fii`)
+## Completed reader: FII (`fii`) — 24/24 🟢
 - Unit map and source quirks: `work/fii_survey.md`; raw text `work/fii_raw.txt`.
-  Printed p.1 = PDF p.21, so **printed = PDF − 20**. Next and final is Unit 24
-  “Index”, printed pp.323–328 / PDF pp.343–348. Unit 22 occupied only
+  Printed p.1 = PDF p.21, so **printed = PDF − 20**. The final Unit 24 “Index”
+  covered printed pp.323–328 / PDF pp.343–348. Unit 22 occupied only
   PDF pp.335–336 / printed pp.315–316, not the 20-page span previously
-  estimated in this handoff; completing Unit 24 will bring FII to 24/24 🟢.
+  estimated in this handoff. No further units remain queued.
 - Build with `python build/reader_fii.py` (no argument rebuilds every built
   unit and updates forward navigation), then `python build/reader_book.py fii`,
   `python build/books_site.py`, `python build/make_sitemap.py`,
   `python build/check_links.py`, and the matching gate
-  `python work/qa_fii_unit01.py` / `qa_fii_unit02.py` / … / `qa_fii_unit19.py`;
-  Unit 18 also uses `python work/qa_fii_fig18.py`. Units 17 and 19 have no
-  figures, so they need no figure gate.
+  `python work/qa_fii_unit01.py` / `qa_fii_unit02.py` / … / `qa_fii_unit24.py`;
+  Unit 18 also uses `python work/qa_fii_fig18.py`. Units 17, 19, 22, 23 and
+  24 have no figures, so they need no figure gate.
 - **Important:** `build/fii_common.py` `SLUGS["fii"]` must contain only units
   that actually have generated pages. All 24 slugs at once create broken
   “next chapter” links from the latest built unit to an unbuilt unit.
@@ -138,9 +141,9 @@ Business Integration” (8 source pages / printed pp. 333–340, 3 vector
 figures, 0 tables, 6 + 2 refs, 1 author bio); before that `63eae9f8` was Unit
 24 “Industrial Networks” (19 source pages / printed pp. 313–331, 13 vector
 figures, 3 tables, 8 refs, 2 author bios).
-**Next unit:** FII Unit 20 “Solutions to Problems”, PDF pp.269–314 /
+**Historical note:** FII Unit 20 “Solutions to Problems” covered PDF pp.269–314 /
 printed pp.249–294.
-All previously queued books are complete; `fii` is the active reader at 19/24.
+All previously queued books are complete; `fii` is now complete at 24/24 🟢.
 Prior HEAD `ef865637` was ABOK Unit 9 “Discrete and sequencing control”
 (16 source pages / printed pp. 117–132, 12 vector figures, 2 tables, no equations, 13 refs).
 Before that `fcea673e` was ABOK Unit 8 “Discrete input/output devices and general
