@@ -3566,4 +3566,35 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   **FII is 19/24 🟠; next unit is 20 “Solutions to Problems”, PDF pp.269–314 /
   printed pp.249–294.**
 
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 20, 2026-12-03
+- Published `4a9bf36c`: “Solutions to Problems”, **PDF pp.269–314 = printed
+  pp.249–294** (`PAGES_SRC = 46`), offset **printed = PDF − 20**. “Objective
+  Type Questions and Answers” starts at PDF p.315 / printed p.295.
+- New files: shared data `build/fii_ch20_data.py`, eight split prose modules
+  `build/fii_ch20a.py`–`fii_ch20h.py`, integrator `build/fii_ch20.py`, figure
+  supplier `build/fiifig20.py`, and gates `work/qa_fii_fig20.py` /
+  `work/qa_fii_unit20.py`. Registration: Unit 20 slug in `fii_common.SLUGS`,
+  `done` entry in `reader_book.py`, badge `("progress", 24, 20)` in
+  `books_site.py`. All built FII units were regenerated for forward navigation.
+- Content: 8 chapter headings, **32 problems**, 11 redrawn vector figures
+  (3.13, 4.18, 4.19, 4.22, 5.26, 5.27, 6.17, 7.35, 7.36, 7.37, 14.20),
+  350 displayed equations, 37 `(Answer)` markers, 0 tables, 0 refs. Problem
+  numbers restart by chapter in the source and are retained. One duplicated
+  “Chapter 7” heading at the split between modules E/F was removed so the
+  printed eight chapter headings are preserved.
+- Fidelity: retained values and notation including `100°C`, `5 sec`,
+  `τ = 1.66 sec`, `−89%`, `730 rad/sec`, `20 kN`, `120 Ω`,
+  `2 × 10^8 kN/m²`, `A0 = 10^5`, `Ri = 10^6 Ω`, `RF = 2 kΩ`,
+  `R1 = 1 kΩ`, `225 mV`, `10^8 Ω` and `2 × 10^8 Ω`; source spellings
+  `constantan`, `galvanometer`, `Doppler shift ultrasonic flowmeter`,
+  `shielded cable` and `open-loop gain` remain in both views.
+- QA: figure gate PASS for all 11 SVGs (XML valid, in-bounds, non-overlapping
+  bilingual labels); page gate PASS EN/VI — 11 figures, 8 `h4`, 350 equations,
+  32 problems, 0 numbered equations/tables/refs, 0 CJK / bare `&` / named
+  entities / Spanish / VI-in-EN. Build: 24 TOC rows with 20 done, 20/24 badge,
+  sitemap 1,448 URLs, `check_links.py` broken 0, 8 sitemap entries for the unit.
+- Live: deep EN/VI URLs initially negative-cached 404 immediately after push;
+  rechecked after propagation. **FII is 20/24 🟠; next unit is 21 “Objective
+  Type Questions and Answers”, PDF pp.315–334 / printed pp.295–314.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

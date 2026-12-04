@@ -1,18 +1,20 @@
-# HANDOFF — Campaign state 2026-12-03 (FII Unit 19 published — reader advancing)
+# HANDOFF — Campaign state 2026-12-03 (FII Unit 20 published — reader advancing)
 
 **State now (2026-12-03):** all previously queued EN/VI units remain complete 🟢, and the
 newly registered *Fundamentals of Industrial Instrumentation* (`fii`) reader is
-advancing at **19/24 🟠**. All 15 originally registered reader books are complete
+advancing at **20/24 🟠**. All 15 originally registered reader books are complete
 (flagship Book 6 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8,
 IPC `ipc` 8/8, PPIC `ppic` 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden
 `bcv` 1/1), plus McMillan 22/22 🟢, Hydrocarbon Processing 19/19 🟢 and ABOK 39/39 🟢.
-**Pushed chapter HEAD `8453c3e2`** is FII Unit 19 “Bibliography”
-(PDF pp.267–268 = printed pp.247–248, `PAGES_SRC = 2`, offset **printed = PDF − 20**;
-35 numbered references, 0 figures, 0 equations, 0 tables, 0 `h4`,
-0 problems/chapter notes).
-`check_links.py` broken 0; unit QA PASS EN/VI; catalog badge
-`19 of 24` / `19/24 chương`; sitemap 1,446 URLs / 1,431 siblings. Live EN/VI pages verified.
-Prior HEAD `d93c1b95` was FII Unit 18 “Smart Sensors”
+**Pushed chapter HEAD `4a9bf36c`** is FII Unit 20 “Solutions to Problems”
+(PDF pp.269–314 = printed pp.249–294, `PAGES_SRC = 46`, offset **printed = PDF − 20**;
+8 chapter headings, 32 problems, 11 vector figures, 350 displayed equations,
+37 `(Answer)` markers, 0 tables/refs). `check_links.py` broken 0; figure and
+page QA PASS EN/VI; catalog badge `20 of 24` / `20/24 chương`; sitemap 1,448
+URLs with 8 entries for the unit. Live EN/VI pages verified after propagation.
+Prior HEAD `8453c3e2` was FII Unit 19 “Bibliography”
+(PDF pp.267–268 = printed pp.247–248, `PAGES_SRC = 2`; 35 references);
+before that `d93c1b95` was FII Unit 18 “Smart Sensors”
 (PDF pp.261–266 = printed pp.241–246, `PAGES_SRC = 6`; 3 learning objectives,
 8 `h4`, 4 vector figures, 1 displayed equation line, 0 tables/problems/refs);
 before that `8e394c55` was FII Unit 17 “Pollution Measurement”
@@ -58,8 +60,8 @@ Before that `0120517c` completed ABOK at **39/39 🟢** with Unit 39 “Index”
 
 ## Active reader: FII (`fii`)
 - Unit map and source quirks: `work/fii_survey.md`; raw text `work/fii_raw.txt`.
-  Printed p.1 = PDF p.21, so **printed = PDF − 20**. Next is Unit 20
-  “Solutions to Problems”, printed pp.249–294 / PDF pp.269–314.
+  Printed p.1 = PDF p.21, so **printed = PDF − 20**. Next is Unit 21
+  “Objective Type Questions and Answers”, printed pp.295–314 / PDF pp.315–334.
 - Build with `python build/reader_fii.py` (no argument rebuilds every built
   unit and updates forward navigation), then `python build/reader_book.py fii`,
   `python build/books_site.py`, `python build/make_sitemap.py`,

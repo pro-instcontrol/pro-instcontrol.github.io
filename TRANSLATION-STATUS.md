@@ -10232,3 +10232,29 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   rows, `19 of 24` / `19/24 chương` catalog badges and 8 live sitemap entries.
   **FII is 19/24 🟠; next unit is 20 “Solutions to Problems”, PDF pp.269–314 /
   printed pp.249–294.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 20, 2026-12-03
+- Published `4a9bf36c`: “Solutions to Problems”, **PDF pp.269–314 = printed
+  pp.249–294** (`PAGES_SRC = 46`), offset **printed = PDF − 20**. Unit 21,
+  “Objective Type Questions and Answers”, starts at PDF p.315 / printed p.295.
+- New files: `build/fii_ch20_data.py`, `build/fii_ch20a.py`–`fii_ch20h.py`,
+  `build/fii_ch20.py`, `build/fiifig20.py`, `work/qa_fii_fig20.py` and
+  `work/qa_fii_unit20.py`. The draft prose and figure modules were already on
+  disk untracked from an earlier interrupted session; the shell integrator,
+  registration and page gate were added to complete the unit. A duplicated
+  “Chapter 7” heading at the module E/F seam was removed to match the eight
+  printed chapter headings.
+- Content: 8 chapter headings, 32 problems, 11 figures (3.13, 4.18, 4.19,
+  4.22, 5.26, 5.27, 6.17, 7.35, 7.36, 7.37, 14.20), 350 displayed equations,
+  37 `(Answer)` markers, 0 tables, 0 refs, 0 learning objectives. Retained
+  source notation and spelling: `τ = 1.66 sec`, `−89%`, `730 rad/sec`,
+  `2 × 10^8 kN/m²`, `A0 = 10^5`, `225 mV`, `2 × 10^8 Ω`, `constantan`,
+  `galvanometer`, `Doppler shift ultrasonic flowmeter`, `open-loop gain`.
+- QA: figure gate PASS 11/11; page gate PASS EN/VI — 11 figures, 8 `h4`,
+  350 equations, 32 problems, 0 numbered equations/tables/refs, 0 CJK / bare
+  `&` / named entities / Spanish / VI-in-EN. `reader_fii.py` rebuilt all 20
+  built units; `check_links.py` broken 0; sitemap 1,448 URLs with 8 entries
+  for the new unit; badge 20/24; 24 TOC rows with 20 done.
+- Live: deep EN/VI URLs initially negative-cached 404 after push; rechecked
+  after propagation. **FII is 20/24 🟠; next unit is 21 “Objective Type
+  Questions and Answers”, PDF pp.315–334 / printed pp.295–314.**
