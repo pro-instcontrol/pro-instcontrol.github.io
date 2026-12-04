@@ -704,6 +704,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch23-appendix-ii-thermocouple-tables/"/>
   </url>
   <url>
+    <loc>https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch24-index/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch24-index/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch24-index/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch24-index/"/>
+  </url>
+  <url>
     <loc>https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/guide-automation-body-of-knowledge/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/"/>
@@ -5085,6 +5091,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch23-appendix-ii-thermocouple-tables/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch23-appendix-ii-thermocouple-tables/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch23-appendix-ii-thermocouple-tables/"/>
+  </url>
+  <url>
+    <loc>https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch24-index/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch24-index/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://pro-instcontrol.github.io/vi/books/read/fundamentals-industrial-instrumentation/ch24-index/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-instcontrol.github.io/books/read/fundamentals-industrial-instrumentation/ch24-index/"/>
   </url>
   <url>
     <loc>https://pro-instcontrol.github.io/vi/books/read/guide-automation-body-of-knowledge/</loc>

@@ -47,6 +47,7 @@ SLUGS["fii"] = {
     21: "ch21-objective-type-questions",
     22: "ch22-appendix-i-orifice-venturi-tables",
     23: "ch23-appendix-ii-thermocouple-tables",
+    24: "ch24-index",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
