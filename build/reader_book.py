@@ -1473,6 +1473,7 @@ BOOKS = {
             19: "ch19-bibliography",
             20: "ch20-solutions-to-problems",
             21: "ch21-objective-type-questions",
+            22: "ch22-appendix-i-orifice-venturi-tables",
         },
         "copyright_en": "Original work © 2011 Wiley India Pvt. Ltd.",
         "copyright_vi": "Bản gốc © 2011 Wiley India Pvt. Ltd.",
