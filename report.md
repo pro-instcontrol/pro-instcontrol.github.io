@@ -3624,6 +3624,36 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   entries for the unit.
 - Live: deep EN/VI URLs initially negative-cached 404 after push; rechecked
   after propagation. **FII is 21/24 🟠; next unit is 22 “Appendix I: Tables
-  for Orifice Meter and Venturimeter”, PDF pp.335–354 / printed pp.315–334.**
+  for Orifice Meter and Venturimeter”, PDF pp.335–336 / printed pp.315–316.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 22, 2026-12-03
+- Published `c9c7dc12`: “Appendix I: Tables for Orifice Meter and
+  Venturimeter”, **PDF pp.335–336 = printed pp.315–316** (`PAGES_SRC = 2`),
+  offset **printed = PDF − 20**. PDF p.335 carries all content; p.336 is
+  blank; Appendix II begins on PDF p.337 / printed p.317. **The earlier
+  handoff's 20-page estimate for Unit 22 was wrong** — the verified editorial
+  map in `work/fii_survey.md` gives two pages.
+- New files: `build/fii_ch22.py`, `work/fii_ch22_survey.md`,
+  `work/fii_ch22_brief.md`, the two rendered source pages in
+  `work/fii_unit22_pages/`, and gate `work/qa_fii_unit22.py`. Registration:
+  slug `ch22-appendix-i-orifice-venturi-tables`, TOC done entry, badge
+  `("progress", 24, 22)`.
+- Content: **3 coefficient tables / 13 `<tr>`** and **1 unnumbered displayed
+  equation**, `K = Cd/√(1 − β⁴)`. Tables: orifice meter 10 cm pipe (`β =
+  0.5`; K = 0.6631 at 10⁴, 0.6271 at 10⁵), venturimeter discharge
+  coefficients for 2.54/1.27 cm and 5.01/2.54 cm pipe/throat pairs, and
+  orifice meter coefficients for a 0.05m pipe across β = 0.1–0.7. No figures,
+  numbered equations, subsections or refs.
+- Fidelity: corrected OCR `Orifi ce` / `Coeffi cient` to the printed
+  `Orifice` / `Coefficient`; retained `0.05m` with no space, trailing-zero
+  values such as `0.9725`, `0.7630` and `0.6046`, and the printed `Cd`
+  numerator without a subscript.
+- QA: page gate PASS EN/VI — 3 tables, 13 rows, 1 equation, 0 figures/`h4`/
+  refs, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN. Build: 24 TOC
+  rows with 22 done, 22/24 badge, sitemap 1,452 URLs, `check_links.py`
+  broken 0, 8 sitemap entries for the unit.
+- Live: deep EN/VI URLs initially negative-cached 404 after push; rechecked
+  after propagation. **FII is 22/24 🟠; next unit is 23 “Appendix II:
+  Thermocouple Tables”, PDF pp.337–342 / printed pp.317–322.**
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

@@ -10284,4 +10284,27 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   with 21 done.
 - Live: deep EN/VI URLs initially negative-cached 404 after push; rechecked
   after propagation. **FII is 21/24 🟠; next unit is 22 “Appendix I: Tables
-  for Orifice Meter and Venturimeter”, PDF pp.335–354 / printed pp.315–334.**
+  for Orifice Meter and Venturimeter”, PDF pp.335–336 / printed pp.315–316.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 22, 2026-12-03
+- Published `c9c7dc12`: “Appendix I: Tables for Orifice Meter and
+  Venturimeter”, **PDF pp.335–336 = printed pp.315–316** (`PAGES_SRC = 2`),
+  offset printed = PDF − 20. PDF p.335 has all content, p.336 is blank;
+  Appendix II begins on PDF p.337 / printed p.317. Corrected the earlier
+  handoff's erroneous 20-page estimate against `work/fii_survey.md`.
+- New files: `build/fii_ch22.py`, `work/fii_ch22_survey.md`,
+  `work/fii_ch22_brief.md`, `work/fii_unit22_pages/p335.png`/`p336.png` and
+  `work/qa_fii_unit22.py`. Three-point registration; all built units
+  regenerated for forward navigation.
+- Content: 3 tables / 13 `<tr>` and 1 unnumbered equation `K = Cd/√(1 − β⁴)`;
+  0 figures, 0 `h4`, 0 refs, 0 numbered equations. Retained all printed
+  coefficients (`0.6631`, `0.6271`, `0.946`, `0.9725`, `0.977`, `0.6046`,
+  `0.7630`, …), `β = 0.5`, `0.05m`, and the `Cd` numerator without a
+  subscript. Fixed OCR `Orifi ce` / `Coeffi cient` to printed spellings.
+- QA: page gate PASS EN/VI — 3 tables, 13 rows, 1 equation, 0 figures/`h4`/
+  refs, 0 CJK / bare `&` / named entities / Spanish / VI-in-EN.
+  `check_links.py` broken 0; sitemap 1,452 URLs with 8 entries for the unit;
+  badge 22/24; 24 TOC rows with 22 done.
+- Live: deep EN/VI URLs initially negative-cached 404 after push; rechecked
+  after propagation. **FII is 22/24 🟠; next unit is 23 “Appendix II:
+  Thermocouple Tables”, PDF pp.337–342 / printed pp.317–322.**

@@ -1,18 +1,21 @@
-# HANDOFF — Campaign state 2026-12-03 (FII Unit 21 published — reader advancing)
+# HANDOFF — Campaign state 2026-12-03 (FII Unit 22 published — reader advancing)
 
 **State now (2026-12-03):** all previously queued EN/VI units remain complete 🟢, and the
 newly registered *Fundamentals of Industrial Instrumentation* (`fii`) reader is
-advancing at **21/24 🟠**. All 15 originally registered reader books are complete
+advancing at **22/24 🟠**. All 15 originally registered reader books are complete
 (flagship Book 6 *Valve Selection Handbook* 21/21, Emerson `cvh6` 15/15, IIH `iih` 8/8,
 IPC `ipc` 8/8, PPIC `ppic` 11/11, Baumann `cvp` 32/32, R. STAHL `expb` 6/6, Borden
 `bcv` 1/1), plus McMillan 22/22 🟢, Hydrocarbon Processing 19/19 🟢 and ABOK 39/39 🟢.
-**Pushed chapter HEAD `21a674cb`** is FII Unit 21 “Objective Type Questions
-and Answers” (PDF pp.315–334 = printed pp.295–314, `PAGES_SRC = 20`, offset
-**printed = PDF − 20**; 100 questions × 4 options, 17 vector figures,
-100-entry answer key, 0 tables/equations). `check_links.py` broken 0; figure
-and page QA PASS EN/VI; catalog badge `21 of 24` / `21/24 chương`; sitemap
-1,450 URLs with 8 entries for the unit. Live EN/VI pages verified after
-propagation. Prior HEAD `4a9bf36c` was FII Unit 20 “Solutions to Problems”
+**Pushed chapter HEAD `c9c7dc12`** is FII Unit 22 “Appendix I: Tables for
+Orifice Meter and Venturimeter” (PDF pp.335–336 = printed pp.315–316,
+`PAGES_SRC = 2`, offset **printed = PDF − 20**; 3 coefficient tables / 13 rows,
+1 unnumbered equation `K = Cd/√(1 − β⁴)`, 0 figures). `check_links.py` broken
+0; page QA PASS EN/VI; catalog badge `22 of 24` / `22/24 chương`; sitemap
+1,452 URLs with 8 entries for the unit. Live EN/VI pages verified after
+propagation. Prior HEAD `21a674cb` was FII Unit 21 “Objective Type Questions
+and Answers” (PDF pp.315–334 = printed pp.295–314, `PAGES_SRC = 20`; 100
+questions × 4 options, 17 vector figures, 100-entry answer key).
+Before that `4a9bf36c` was FII Unit 20 “Solutions to Problems”
 (PDF pp.269–314 = printed pp.249–294, `PAGES_SRC = 46`; 8 chapter headings,
 32 problems, 11 vector figures, 350 displayed equations, 37 `(Answer)`
 markers); before that `8453c3e2` was Unit 19 “Bibliography”
@@ -63,9 +66,10 @@ Before that `0120517c` completed ABOK at **39/39 🟢** with Unit 39 “Index”
 
 ## Active reader: FII (`fii`)
 - Unit map and source quirks: `work/fii_survey.md`; raw text `work/fii_raw.txt`.
-  Printed p.1 = PDF p.21, so **printed = PDF − 20**. Next is Unit 22
-  “Appendix I: Tables for Orifice Meter and Venturimeter”, printed pp.315–334 /
-  PDF pp.335–354.
+  Printed p.1 = PDF p.21, so **printed = PDF − 20**. Next is Unit 23
+  “Appendix II: Thermocouple Tables”, printed pp.317–322 / PDF pp.337–342.
+  Unit 22 occupied only PDF pp.335–336 / printed pp.315–316, not the 20-page
+  span previously estimated in this handoff.
 - Build with `python build/reader_fii.py` (no argument rebuilds every built
   unit and updates forward navigation), then `python build/reader_book.py fii`,
   `python build/books_site.py`, `python build/make_sitemap.py`,
