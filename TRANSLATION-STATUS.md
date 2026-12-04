@@ -10258,3 +10258,30 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
 - Live: deep EN/VI URLs initially negative-cached 404 after push; rechecked
   after propagation. **FII is 20/24 🟠; next unit is 21 “Objective Type
   Questions and Answers”, PDF pp.315–334 / printed pp.295–314.**
+
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 21, 2026-12-03
+- Published `21a674cb`: “Objective Type Questions and Answers”, **PDF
+  pp.315–334 = printed pp.295–314** (`PAGES_SRC = 20`), offset **printed =
+  PDF − 20**. Appendix I starts on PDF p.335.
+- New files: `build/fii_ch21_data.py`, `build/fii_ch21a.py`–`e.py`,
+  `build/fii_ch21.py`, `build/fiifig21_a.py`, `build/fiifig21_b.py`,
+  `work/fii_ch21_survey.md`, `work/fii_ch21_brief.md`,
+  `work/extract_render_fii21.py`, `work/qa_fii_fig21.py` and
+  `work/qa_fii_unit21.py`. Three-point registration in `fii_common.py`,
+  `reader_book.py` and `books_site.py` (badge 21/24); all built units
+  regenerated for forward navigation.
+- Content: 100 questions with four options each (400 `<li>`), 17 vector
+  figures, 1 `h4` (`Answer` / `Đáp án`) and a 100-entry answer key; 0 tables,
+  numbered equations, objectives or refs. Corrected OCR `l`→`1` confusions
+  against rendered pages while retaining printed `(0) 5` in Q90.
+- Integration fix: figures 11 and 12 (Q39/Q40) were missing from the prose
+  module B split; added both `fig()` calls and the callable shims that the
+  frozen figure tuples require, bringing the page to 17 figures.
+- QA: figure gate PASS 17/17; page gate PASS EN/VI — 17 sequential figures,
+  100 questions, 400 options, 1 `h4`, 0 tables/equations/refs, 0 CJK / bare
+  `&` / named entities / Spanish / VI-in-EN. `check_links.py` broken 0;
+  sitemap 1,450 URLs with 8 entries for the unit; badge 21/24; 24 TOC rows
+  with 21 done.
+- Live: deep EN/VI URLs initially negative-cached 404 after push; rechecked
+  after propagation. **FII is 21/24 🟠; next unit is 22 “Appendix I: Tables
+  for Orifice Meter and Venturimeter”, PDF pp.335–354 / printed pp.315–334.**

@@ -3597,4 +3597,33 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   rechecked after propagation. **FII is 20/24 🟠; next unit is 21 “Objective
   Type Questions and Answers”, PDF pp.315–334 / printed pp.295–314.**
 
+## Book 17 (Fundamentals of Industrial Instrumentation) — Unit 21, 2026-12-03
+- Published `21a674cb`: “Objective Type Questions and Answers”, **PDF
+  pp.315–334 = printed pp.295–314** (`PAGES_SRC = 20`), offset **printed =
+  PDF − 20**. PDF p.335 opens Appendix I.
+- New files: data `build/fii_ch21_data.py`, five question modules
+  `build/fii_ch21a.py`–`e.py`, shell `build/fii_ch21.py`, vector figures
+  `build/fiifig21_a.py` / `build/fiifig21_b.py`, survey `work/fii_ch21_survey.md`,
+  brief `work/fii_ch21_brief.md`, extraction helper
+  `work/extract_render_fii21.py`, and gates `work/qa_fii_fig21.py` /
+  `work/qa_fii_unit21.py`. Registration: slug `ch21-objective-type-questions`,
+  TOC done entry and badge `("progress", 24, 21)`.
+- Content: **100 questions with four (A)–(D) options each (400 options)**,
+  **17 redrawn vector figures**, and the complete **100-entry answer key** on
+  the final printed page. No tables, numbered equations, objectives or
+  subheadings. The printed `Answer` heading is the sole `h4`.
+- Fidelity: corrected OCR `l`→`1` confusions (`l2-bit`, `+l0k`, `Ql00`,
+  `I/(l + τs)`, `8 × l0–3`, `l.l`) against rendered pages, while retaining the
+  printed `(0) 5` option marker in Q90. Preserved `G(s) = K/(s² + √2 s + 1)`,
+  `S = K1ε + K2ε²`, `I = I0e−μd`, `e−2jwH(jw)`, `τd`, and source values such as
+  2 A, 10 Ω, 40 V, 1 μF, ±50 V, 30 V and 1350 rpm.
+- QA: figure gate PASS 17/17; page gate PASS EN/VI — 17 figures with sequential
+  IDs, 100 questions, 400 options, 1 `h4`, 0 tables/equations/refs, 0 CJK /
+  bare `&` / named entities / Spanish / VI-in-EN. Build: 24 TOC rows with 21
+  done, 21/24 badge, sitemap 1,450 URLs, `check_links.py` broken 0, 8 sitemap
+  entries for the unit.
+- Live: deep EN/VI URLs initially negative-cached 404 after push; rechecked
+  after propagation. **FII is 21/24 🟠; next unit is 22 “Appendix I: Tables
+  for Orifice Meter and Venturimeter”, PDF pp.335–354 / printed pp.315–334.**
+
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.
