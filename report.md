@@ -12,8 +12,8 @@ same standard as the last 3 books, do all autonomously"* — EN/VI only, **no Sp
 `h3`, 0 figures/tables/equations/refs. `check_links.py` broken 0;
 `work/qa_fii_unit24.py` PASS EN/VI; `sitemap.xml` has 1,456 URLs with 1,441 language
 siblings; catalog badge `24 of 24` / `24/24`; 8 sitemap entries for the unit. Live EN/VI
-deep URLs were being checked after Pages propagation at the time of this status update
-(raw GitHub copies returned HTTP 200).
+deep URLs returned HTTP 200 after propagation, each with 294 entries; live catalogs show
+`24 of 24` / `24/24` complete badges.
 Prior publication (2026-12-03): FII Unit 11 “Ultrasonic Sensors” (`b176e97c`)
 at **11/24 🟠** (PDF pp.193–202 = printed pp.173–182, 3 goals, 12 `h4`, 14 figures,
 23 equations, 1 table); before that FII Unit 10 “Piezoelectric Sensors” (`b789afcf`)
@@ -3710,9 +3710,10 @@ figures, 76 references and a 26-page review of reactor, fuel-cycle, safeguards a
   `&` / named entities / Spanish / VI-in-EN; TOC row, 24-of-24 badge, 8
   sitemap entries. `check_links.py` broken 0; sitemap 1,456 URLs with
   1,441 language siblings.
-- Live: raw GitHub EN/VI copies returned HTTP 200; deep Pages EN/VI URLs
-  were still negative-cached 404 while the catalog showed `23 of 24` at
-  the time of this status update. Recheck after propagation to confirm
-  `24 of 24` / `24/24`.
+- Live: raw GitHub EN/VI copies returned HTTP 200 immediately; deep Pages
+  EN/VI URLs were negative-cached 404 while the catalog showed `23 of 24`,
+  then returned HTTP 200 after the status-doc push. Both live pages contain
+  1 `h2`, 25 `h3` and 294 `<li>` with the correct first/last entries; live
+  catalogs show `Fully translated · 24 of 24` / `Đã dịch đầy đủ · 24/24`.
 
 See `HANDOFF.md` for the step-by-step continuation recipe and QA gates.

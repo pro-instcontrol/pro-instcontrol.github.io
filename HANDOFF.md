@@ -10,9 +10,10 @@ plus McMillan 22/22 🟢, Hydrocarbon Processing 19/19 🟢 and ABOK 39/39 🟢.
 printed pp.323–328, `PAGES_SRC = 6`, offset **printed = PDF − 20**; 294 index
 entries under 24 letters A–Z without Y, 0 figures/tables/equations/refs).
 `check_links.py` broken 0; page QA PASS EN/VI; catalog badge `24 of 24` /
-`24/24`; sitemap 1,456 URLs with 8 entries for the unit. Raw GitHub EN/VI
-copies returned HTTP 200; deep Pages URLs were still negative-cached 404 at
-the time of this status update and need one final live recheck. Prior HEAD
+`24/24`; sitemap 1,456 URLs with 8 entries for the unit. Raw GitHub copies
+returned HTTP 200 immediately; deep Pages URLs were negative-cached 404
+until after the status-doc push, then both returned 200 with 294 live
+entries and the final `24 of 24` / `24/24` badges. Prior HEAD
 `f59cf092` was Unit 23 “Appendix II: Thermocouple Tables” (PDF pp.337–342 =
 printed pp.317–322, `PAGES_SRC = 6`; 6 type definitions, one 7-column table
 with 204 rows, 0 figures/equations). Before that `c9c7dc12` was Unit 22 “Appendix I: Tables for Orifice

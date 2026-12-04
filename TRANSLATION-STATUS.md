@@ -10350,7 +10350,7 @@ Baumann ch24-32, PPIC ch10-11. Books 11/12 located but unregistered.
   tables/equations/refs, 0 CJK / bare `&` / named entities / Spanish /
   VI-in-EN; TOC row, 24-of-24 badge, 8 sitemap entries. `check_links.py`
   broken 0; sitemap 1,456 URLs with 1,441 language siblings.
-- Live: raw GitHub EN/VI copies returned HTTP 200; deep Pages EN/VI URLs
-  were still negative-cached 404 and the catalog showed `23 of 24` at the
-  time of this status update. Recheck after propagation to confirm the
-  final `24 of 24` / `24/24` badges and both deep URLs.
+- Live: raw GitHub EN/VI copies returned HTTP 200 immediately; deep Pages
+  EN/VI URLs were negative-cached 404 and the catalog showed `23 of 24`,
+  then returned HTTP 200 after the status-doc push with final `24 of 24` /
+  `24/24` badges and 294 `<li>` on each live page.
