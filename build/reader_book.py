@@ -1472,6 +1472,7 @@ BOOKS = {
             18: "ch18-smart-sensors",
             19: "ch19-bibliography",
             20: "ch20-solutions-to-problems",
+            21: "ch21-objective-type-questions",
         },
         "copyright_en": "Original work © 2011 Wiley India Pvt. Ltd.",
         "copyright_vi": "Bản gốc © 2011 Wiley India Pvt. Ltd.",

@@ -44,6 +44,7 @@ SLUGS["fii"] = {
     18: "ch18-smart-sensors",
     19: "ch19-bibliography",
     20: "ch20-solutions-to-problems",
+    21: "ch21-objective-type-questions",
 }
 
 (p, lead, h2, h3, h4, eq, quote, ul, ol, note, refs, table, fig, keyterms,
